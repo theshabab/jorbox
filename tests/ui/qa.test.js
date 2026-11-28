@@ -18,6 +18,7 @@ const SMALL_PHONE = { width: 320, height: 640 };
 const DESKTOP = { width: 1280, height: 860 };
 let fixture;
 let browser;
+let clientNetwork = 0;
 
 before(async () => {
   mkdirSync(artifactDir, { recursive: true });
@@ -46,7 +47,14 @@ after(async () => {
 });
 
 async function open({ viewport = DESKTOP, admin = false, ...options } = {}) {
-  const context = await browser.newContext({ viewport, ...options });
+  // Each context is a separate test player. Give it its own documented test
+  // address so previous cases cannot exhaust its hourly visitor-identity quota.
+  // The backend suite exercises the real per-network limits explicitly.
+  const context = await browser.newContext({
+    viewport,
+    extraHTTPHeaders: { 'CF-Connecting-IP': `192.0.2.${++clientNetwork}` },
+    ...options,
+  });
   if (admin)
     await context.addCookies([
       { name: 'jb_session', value: 'local-ui-test', url: fixture.origin },
