@@ -8,5 +8,7 @@ commit `3f43360` by its original ID, plus new cards (`id: null`):
   were already edited by hand in production.
 
 The seed CSVs are rebuilt from these files. Production is updated separately,
-through the administrator CSV edit/import and review/removal flows, never by
-reseeding. Open questions for the deck owner are in `QUESTIONS.md`.
+through the administrator CSV edit/import and review/removal flows. The manual
+"Reseed production" workflow is only for an untouched database: it refuses if
+votes, suggestions, added cards or edited seed cards exist. See `AGENTS.md` for
+the reseed rule. Open questions for the deck owner are in `QUESTIONS.md`.
