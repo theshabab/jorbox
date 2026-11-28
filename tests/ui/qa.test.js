@@ -50,11 +50,16 @@ async function open({ viewport = DESKTOP, admin = false, ...options } = {}) {
   // Each context is a separate test player. Give it its own documented test
   // address so previous cases cannot exhaust its hourly visitor-identity quota.
   // The backend suite exercises the real per-network limits explicitly.
-  const context = await browser.newContext({
-    viewport,
-    extraHTTPHeaders: { 'CF-Connecting-IP': `192.0.2.${++clientNetwork}` },
-    ...options,
-  });
+  const context = await browser.newContext({ viewport, ...options });
+  await context.addCookies([
+    {
+      name: 'jb_test_network',
+      value: `192.0.2.${++clientNetwork}`,
+      url: fixture.origin,
+      httpOnly: true,
+      sameSite: 'Lax',
+    },
+  ]);
   if (admin)
     await context.addCookies([
       { name: 'jb_session', value: 'local-ui-test', url: fixture.origin },
