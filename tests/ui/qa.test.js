@@ -411,13 +411,32 @@ test('URLs open games directly, survive reloads, and the Back button returns', a
   await page.goBack();
   await page.locator('.playing-card').waitFor();
   assert.equal(new URL(page.url()).pathname, '/play/game9');
+  // Parallel loading speculatively requests the deck before the game list can
+  // reject this ID. Allow only that request's expected 404 console message.
+  const expectedErrors = [];
+  page.on('console', (message) => {
+    if (
+      message.type() === 'error' &&
+      message.location().url ===
+        `${fixture.origin}/api/games/no-such-game/cards` &&
+      /404/.test(message.text())
+    )
+      expectedErrors.push(message.text());
+  });
+  const missingDeck = page.waitForResponse(
+    (response) =>
+      response.url() === `${fixture.origin}/api/games/no-such-game/cards` &&
+      response.status() === 404,
+  );
   await page.goto(`${fixture.origin}/play/no-such-game`);
+  await missingDeck;
   await page
     .getByRole('alert')
     .filter({ hasText: 'That game is not available' })
     .waitFor();
   assert.equal(new URL(page.url()).pathname, '/');
-  assert.deepEqual(problems, []);
+  assert.equal(expectedErrors.length, 1);
+  assert.deepEqual(problems, expectedErrors);
   await close();
 });
 
