@@ -1,0 +1,5569 @@
+{
+ "game": "game6",
+ "name": "Categories Game",
+ "baseCommit": "3f43360",
+ "cards": [
+  {
+   "id": "game6-1",
+   "Description": "Pakistani Cities",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Cities"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-2",
+   "Description": "Prophets Named in the Quran",
+   "action": "edit",
+   "original": {
+    "Description": "Islamic Prophets"
+   },
+   "note": "Debate: The 25 named prophets give a clear list players can check, and it avoids arguments over disputed figures."
+  },
+  {
+   "id": "game6-3",
+   "Description": "Fruits",
+   "action": "keep",
+   "original": {
+    "Description": "Fruits"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-4",
+   "Description": "Vegetables",
+   "action": "keep",
+   "original": {
+    "Description": "Vegetables"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-5",
+   "Description": "Animals",
+   "action": "keep",
+   "original": {
+    "Description": "Animals"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-6",
+   "Description": "Birds",
+   "action": "keep",
+   "original": {
+    "Description": "Birds"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-7",
+   "Description": "Pakistani Dishes",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Dishes"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-8",
+   "Description": "Desserts",
+   "action": "keep",
+   "original": {
+    "Description": "Desserts"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-9",
+   "Description": "Spices",
+   "action": "keep",
+   "original": {
+    "Description": "Spices"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-10",
+   "Description": "Colors",
+   "action": "keep",
+   "original": {
+    "Description": "Colors"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-11",
+   "Description": "Countries",
+   "action": "keep",
+   "original": {
+    "Description": "Countries"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-12",
+   "Description": "Oceans",
+   "action": "remove",
+   "original": {
+    "Description": "Oceans"
+   },
+   "note": "too narrow (5 oceans)"
+  },
+  {
+   "id": "game6-13",
+   "Description": "Mountains and Peaks",
+   "action": "edit",
+   "original": {
+    "Description": "Mountains"
+   },
+   "note": "clearer"
+  },
+  {
+   "id": "game6-14",
+   "Description": "Rivers",
+   "action": "keep",
+   "original": {
+    "Description": "Rivers"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-15",
+   "Description": "Flowers",
+   "action": "keep",
+   "original": {
+    "Description": "Flowers"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-16",
+   "Description": "Trees",
+   "action": "keep",
+   "original": {
+    "Description": "Trees"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-17",
+   "Description": "Sports",
+   "action": "keep",
+   "original": {
+    "Description": "Sports"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-18",
+   "Description": "Cricket Players (Any Country, Any Era)",
+   "action": "edit",
+   "original": {
+    "Description": "Cricket Players"
+   },
+   "note": "Debate: Clarifies scope; covers the removed Pakistani Cricketers duplicate."
+  },
+  {
+   "id": "game6-19",
+   "Description": "Football Clubs",
+   "action": "edit",
+   "original": {
+    "Description": "Football Teams"
+   },
+   "note": "Debate: Challenger's amendment. It makes 'Football Teams' clearer, and leaving out national teams stops the card from becoming the existing 'Countries' card (idx 10)."
+  },
+  {
+   "id": "game6-20",
+   "Description": "Professions",
+   "action": "keep",
+   "original": {
+    "Description": "Professions"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-21",
+   "Description": "School Subjects",
+   "action": "keep",
+   "original": {
+    "Description": "School Subjects"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-22",
+   "Description": "Body Parts",
+   "action": "keep",
+   "original": {
+    "Description": "Body Parts"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-23",
+   "Description": "Clothing Items",
+   "action": "remove",
+   "original": {
+    "Description": "Clothing Items"
+   },
+   "note": "Debate: Duplicate: Men's Clothing, Women's Clothing, Traditional Pakistani Clothes, Footwear, Fashion Accessories and Things You Wear on Your Head already cover its answers."
+  },
+  {
+   "id": "game6-24",
+   "Description": "Household Items",
+   "action": "remove",
+   "original": {
+    "Description": "Household Items"
+   },
+   "note": "Debate: Vague catch-all whose answers are covered by the live Kitchen Utensils, Furniture, Bedroom Items, Living Room Items, Bathroom Items, Cleaning Supplies, Tools and Garden Items cards. I confirmed all of them are still live in game6.json. Clothing Items was removed for the same reason."
+  },
+  {
+   "id": "game6-25",
+   "Description": "Kitchen Utensils",
+   "action": "keep",
+   "original": {
+    "Description": "Kitchen Utensils"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-26",
+   "Description": "Furniture",
+   "action": "keep",
+   "original": {
+    "Description": "Furniture"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-27",
+   "Description": "Electronic Devices",
+   "action": "keep",
+   "original": {
+    "Description": "Electronic Devices"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-28",
+   "Description": "Vehicles",
+   "action": "keep",
+   "original": {
+    "Description": "Vehicles"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-29",
+   "Description": "Pakistani Provinces",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Provinces"
+   },
+   "note": "too narrow (4 provinces)"
+  },
+  {
+   "id": "game6-30",
+   "Description": "Capitals of Countries",
+   "action": "keep",
+   "original": {
+    "Description": "Capitals of Countries"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-31",
+   "Description": "Languages",
+   "action": "keep",
+   "original": {
+    "Description": "Languages"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-32",
+   "Description": "Currencies",
+   "action": "keep",
+   "original": {
+    "Description": "Currencies"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-33",
+   "Description": "Months of Any Calendar (English, Islamic or Desi)",
+   "action": "edit",
+   "original": {
+    "Description": "Months"
+   },
+   "note": "Debate: English months alone are a fixed 12-word recitation. Adding Islamic and desi (Bikrami: Chet, Sawan, Bhadon, Poh...) months gives about 36 answers and absorbs the Islamic Months card."
+  },
+  {
+   "id": "game6-34",
+   "Description": "Days of the Week",
+   "action": "remove",
+   "original": {
+    "Description": "Days of the Week"
+   },
+   "note": "too narrow (7 answers)"
+  },
+  {
+   "id": "game6-35",
+   "Description": "Seasons",
+   "action": "remove",
+   "original": {
+    "Description": "Seasons"
+   },
+   "note": "too narrow (4 seasons)"
+  },
+  {
+   "id": "game6-36",
+   "Description": "Weather Conditions",
+   "action": "keep",
+   "original": {
+    "Description": "Weather Conditions"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-37",
+   "Description": "Emotions",
+   "action": "keep",
+   "original": {
+    "Description": "Emotions"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-38",
+   "Description": "Pakistani Politicians",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Politicians"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-39",
+   "Description": "Historical Figures (Any Country, Any Era)",
+   "action": "edit",
+   "original": {
+    "Description": "Historical Figures"
+   },
+   "note": "Debate: Clarifies scope."
+  },
+  {
+   "id": "game6-40",
+   "Description": "Islamic Scholars",
+   "action": "keep",
+   "original": {
+    "Description": "Islamic Scholars"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-41",
+   "Description": "Companions of the Prophet ﷺ (Sahaba)",
+   "action": "edit",
+   "original": {
+    "Description": "Companions of Prophet Muhammad"
+   },
+   "note": "clearer wording; Debate: Adds the respectful ﷺ after the Prophet's mention and changes nothing else."
+  },
+  {
+   "id": "game6-42",
+   "Description": "Surah Names",
+   "action": "keep",
+   "original": {
+    "Description": "Surah Names"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-43",
+   "Description": "Islamic Terms (Halal, Sunnah, Hijrah, Tawakkul...)",
+   "action": "edit",
+   "original": {
+    "Description": "Islamic Terms"
+   },
+   "note": "Debate: Examples reduce disputes; Zakat omitted to avoid colliding with the Islamic Terms for Giving card."
+  },
+  {
+   "id": "game6-44",
+   "Description": "Famous Masjids in Pakistan",
+   "action": "edit",
+   "original": {
+    "Description": "Masjids in Pakistan"
+   },
+   "note": "clearer; batch02 has similar 'Pakistani Mosques'"
+  },
+  {
+   "id": "game6-45",
+   "Description": "Pakistani Universities",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Universities"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-46",
+   "Description": "Pakistani Brands",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Brands"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-47",
+   "Description": "Pakistani News Channels",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani TV Channels"
+   },
+   "note": "avoid TV entertainment"
+  },
+  {
+   "id": "game6-48",
+   "Description": "Pakistani Newspapers",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Newspapers"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-49",
+   "Description": "Pakistani Poets",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Poets"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-50",
+   "Description": "Urdu Muhavray and Kahawatein (Idioms and Proverbs)",
+   "action": "edit",
+   "original": {
+    "Description": "Urdu Words"
+   },
+   "note": "Debate: For Urdu speakers 'Urdu Words' never runs out, so no one ever fails. Muhavray (idioms) and kahawatein (proverbs) keep the card in Urdu, make it a real challenge and still have many well-known answers. The challenger's amended English gloss matches both terms."
+  },
+  {
+   "id": "game6-51",
+   "Description": "Punjabi Words",
+   "action": "keep",
+   "original": {
+    "Description": "Punjabi Words"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-52",
+   "Description": "Pashto, Sindhi or Balochi Words",
+   "action": "edit",
+   "original": {
+    "Description": "Pashto Words"
+   },
+   "note": "Debate: Each language alone gives mixed groups only a handful of known words; combined they make a playable round."
+  },
+  {
+   "id": "game6-53",
+   "Description": "Sindhi Words",
+   "action": "remove",
+   "original": {
+    "Description": "Sindhi Words"
+   },
+   "note": "Debate: Too narrow alone; merged into the Pashto/Sindhi/Balochi card (P3)."
+  },
+  {
+   "id": "game6-54",
+   "Description": "Balochi Words",
+   "action": "remove",
+   "original": {
+    "Description": "Balochi Words"
+   },
+   "note": "too obscure for most players"
+  },
+  {
+   "id": "game6-55",
+   "Description": "Pakistani Festivals",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Festivals"
+   },
+   "note": "Debate: Overlaps the live 'Pakistani Public Holidays' card (the Eids, 14 August, Milad). Once those are taken, only a handful of well-known answers are left."
+  },
+  {
+   "id": "game6-56",
+   "Description": "Islamic Months",
+   "action": "remove",
+   "original": {
+    "Description": "Islamic Months"
+   },
+   "note": "Debate: Duplicate of the widened Months card (P1), which names the Islamic calendar outright."
+  },
+  {
+   "id": "game6-57",
+   "Description": "Prayer Times",
+   "action": "remove",
+   "original": {
+    "Description": "Prayer Times"
+   },
+   "note": "too narrow (5 prayers); overlaps Types of Salah"
+  },
+  {
+   "id": "game6-58",
+   "Description": "Types of Salah (Namaz)",
+   "action": "edit",
+   "original": {
+    "Description": "Types of Salah"
+   },
+   "note": "Debate: Adds the everyday Urdu word. The answers are accurate and plentiful (the five daily prayers, Jumu'ah, Witr, Taraweeh, Tahajjud, Janazah, Istikhara, Eid...)."
+  },
+  {
+   "id": "game6-59",
+   "Description": "Pillars of Islam",
+   "action": "remove",
+   "original": {
+    "Description": "Pillars of Islam"
+   },
+   "note": "too narrow (5 answers)"
+  },
+  {
+   "id": "game6-60",
+   "Description": "Pillars of Iman",
+   "action": "remove",
+   "original": {
+    "Description": "Pillars of Iman"
+   },
+   "note": "too narrow (6 answers)"
+  },
+  {
+   "id": "game6-61",
+   "Description": "Names of Allah",
+   "action": "keep",
+   "original": {
+    "Description": "Names of Allah"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-62",
+   "Description": "Pakistani Cricketers",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Cricketers"
+   },
+   "note": "duplicate of Cricket Players"
+  },
+  {
+   "id": "game6-63",
+   "Description": "Pakistani Actors",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Actors"
+   },
+   "note": "western/secular (film/TV/music)"
+  },
+  {
+   "id": "game6-64",
+   "Description": "Pakistani Actresses",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Actresses"
+   },
+   "note": "western/secular (film/TV/music)"
+  },
+  {
+   "id": "game6-65",
+   "Description": "Pakistani Singers",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Singers"
+   },
+   "note": "western/secular (film/TV/music)"
+  },
+  {
+   "id": "game6-66",
+   "Description": "Pakistani Songs",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Songs"
+   },
+   "note": "western/secular (film/TV/music)"
+  },
+  {
+   "id": "game6-67",
+   "Description": "Pakistani Dramas",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Dramas"
+   },
+   "note": "western/secular (film/TV/music)"
+  },
+  {
+   "id": "game6-68",
+   "Description": "Bollywood Movies",
+   "action": "remove",
+   "original": {
+    "Description": "Bollywood Movies"
+   },
+   "note": "western/secular (film/TV/music)"
+  },
+  {
+   "id": "game6-69",
+   "Description": "Bollywood Actors",
+   "action": "remove",
+   "original": {
+    "Description": "Bollywood Actors"
+   },
+   "note": "western/secular (film/TV/music)"
+  },
+  {
+   "id": "game6-70",
+   "Description": "Bollywood Actresses",
+   "action": "remove",
+   "original": {
+    "Description": "Bollywood Actresses"
+   },
+   "note": "western/secular (film/TV/music)"
+  },
+  {
+   "id": "game6-71",
+   "Description": "Pakistani Food Streets",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Food Streets"
+   },
+   "note": "too narrow/obscure"
+  },
+  {
+   "id": "game6-72",
+   "Description": "Lahore Landmarks",
+   "action": "keep",
+   "original": {
+    "Description": "Lahore Landmarks"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-73",
+   "Description": "Karachi Landmarks",
+   "action": "keep",
+   "original": {
+    "Description": "Karachi Landmarks"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-74",
+   "Description": "Islamabad Landmarks",
+   "action": "keep",
+   "original": {
+    "Description": "Islamabad Landmarks"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-75",
+   "Description": "Peshawar Landmarks",
+   "action": "remove",
+   "original": {
+    "Description": "Peshawar Landmarks"
+   },
+   "note": "Debate: Too narrow for mixed groups: only about 6 well-known answers. Quetta Landmarks was removed as too narrow for the same reason."
+  },
+  {
+   "id": "game6-76",
+   "Description": "Quetta Landmarks",
+   "action": "remove",
+   "original": {
+    "Description": "Quetta Landmarks"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-77",
+   "Description": "Mithai (Pakistani Sweets)",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Sweets"
+   },
+   "note": "distinguish from Desserts"
+  },
+  {
+   "id": "game6-78",
+   "Description": "Pakistani Snacks",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Snacks"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-79",
+   "Description": "Pakistani Beverages",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Beverages"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-80",
+   "Description": "Tea Varieties",
+   "action": "keep",
+   "original": {
+    "Description": "Tea Varieties"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-81",
+   "Description": "Coffee Types (Espresso, Latte, Cappuccino, Cold Coffee...)",
+   "action": "edit",
+   "original": {
+    "Description": "Coffee Types"
+   },
+   "note": "Debate: Challenger's amendment: examples guide players without widening into general cafe drinks that overlap Pakistani Beverages."
+  },
+  {
+   "id": "game6-82",
+   "Description": "Milk Products",
+   "action": "keep",
+   "original": {
+    "Description": "Milk Products"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-83",
+   "Description": "Grains",
+   "action": "keep",
+   "original": {
+    "Description": "Grains"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-84",
+   "Description": "Pulses (Daals)",
+   "action": "edit",
+   "original": {
+    "Description": "Pulses"
+   },
+   "note": "clearer"
+  },
+  {
+   "id": "game6-85",
+   "Description": "Nuts",
+   "action": "remove",
+   "original": {
+    "Description": "Nuts"
+   },
+   "note": "duplicate of Dry Fruits"
+  },
+  {
+   "id": "game6-86",
+   "Description": "Dry Fruits",
+   "action": "keep",
+   "original": {
+    "Description": "Dry Fruits"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-87",
+   "Description": "Herbs",
+   "action": "keep",
+   "original": {
+    "Description": "Herbs"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-88",
+   "Description": "Vegetables Used in Curry",
+   "action": "remove",
+   "original": {
+    "Description": "Vegetables Used in Curry"
+   },
+   "note": "duplicate of Vegetables"
+  },
+  {
+   "id": "game6-89",
+   "Description": "Meat Types and Cuts (Raan, Nalli, Kaleji...)",
+   "action": "edit",
+   "original": {
+    "Description": "Meat Types"
+   },
+   "note": "Debate: Plain meat types run out after about 8 answers; desi cuts and offal (raan, chaanp, nalli, paya, maghaz, kaleji, gurda, qeema) make it longer and local, and no other card covers cuts."
+  },
+  {
+   "id": "game6-90",
+   "Description": "Fish Types",
+   "action": "keep",
+   "original": {
+    "Description": "Fish Types"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-91",
+   "Description": "Bread Types",
+   "action": "keep",
+   "original": {
+    "Description": "Bread Types"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-92",
+   "Description": "Rice Dishes",
+   "action": "keep",
+   "original": {
+    "Description": "Rice Dishes"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-93",
+   "Description": "Pakistani Breakfast Items",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Breakfast Items"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-94",
+   "Description": "Pakistani Street Food",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Street Food"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-95",
+   "Description": "Iftar Foods",
+   "action": "edit",
+   "original": {
+    "Description": "Ramadan Special Foods"
+   },
+   "note": "clearer"
+  },
+  {
+   "id": "game6-96",
+   "Description": "Eid Dishes",
+   "action": "keep",
+   "original": {
+    "Description": "Eid Dishes"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-97",
+   "Description": "Wedding Menu Items",
+   "action": "keep",
+   "original": {
+    "Description": "Wedding Menu Items"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-98",
+   "Description": "Pakistani Achaar (Pickles)",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Pickles"
+   },
+   "note": "clearer"
+  },
+  {
+   "id": "game6-99",
+   "Description": "Pakistani Chutneys",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Chutneys"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-100",
+   "Description": "Pakistani Salads",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Salads"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-101",
+   "Description": "Cooking Methods",
+   "action": "keep",
+   "original": {
+    "Description": "Cooking Methods"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-102",
+   "Description": "Kitchen Appliances",
+   "action": "keep",
+   "original": {
+    "Description": "Kitchen Appliances"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-103",
+   "Description": "Cooking Oils and Ghee",
+   "action": "edit",
+   "original": {
+    "Description": "Cooking Oils"
+   },
+   "note": "Debate: Ending arguments over whether desi ghee and banaspati count, which are staples of a Pakistani kitchen."
+  },
+  {
+   "id": "game6-104",
+   "Description": "Pakistani Spice Mixes",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Spice Mixes"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-105",
+   "Description": "Traditional Pakistani Clothes",
+   "action": "keep",
+   "original": {
+    "Description": "Traditional Pakistani Clothes"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-106",
+   "Description": "Men's Clothing",
+   "action": "keep",
+   "original": {
+    "Description": "Men's Clothing"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-107",
+   "Description": "Women's Clothing",
+   "action": "keep",
+   "original": {
+    "Description": "Women's Clothing"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-108",
+   "Description": "Children's Clothing",
+   "action": "remove",
+   "original": {
+    "Description": "Children's Clothing"
+   },
+   "note": "too narrow; overlaps Clothing Items"
+  },
+  {
+   "id": "game6-109",
+   "Description": "Footwear",
+   "action": "keep",
+   "original": {
+    "Description": "Footwear"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-110",
+   "Description": "Fashion Accessories",
+   "action": "edit",
+   "original": {
+    "Description": "Accessories"
+   },
+   "note": "clarified"
+  },
+  {
+   "id": "game6-111",
+   "Description": "Jewellery Items",
+   "action": "edit",
+   "original": {
+    "Description": "Jewelry Items"
+   },
+   "note": "Debate: Uses the Pakistani/British spelling, consistent with other cards in the deck."
+  },
+  {
+   "id": "game6-112",
+   "Description": "Fabrics",
+   "action": "keep",
+   "original": {
+    "Description": "Fabrics"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-113",
+   "Description": "Embroidery Types",
+   "action": "keep",
+   "original": {
+    "Description": "Embroidery Types"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-114",
+   "Description": "Pakistani Crafts",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Crafts"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-115",
+   "Description": "Pakistani Art Forms",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Art Forms"
+   },
+   "note": "too narrow; overlaps Pakistani Crafts"
+  },
+  {
+   "id": "game6-116",
+   "Description": "Musical Instruments",
+   "action": "remove",
+   "original": {
+    "Description": "Musical Instruments"
+   },
+   "note": "western/secular (music)"
+  },
+  {
+   "id": "game6-117",
+   "Description": "Pakistani Folk Dances",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Folk Dances"
+   },
+   "note": "western/secular (dancing)"
+  },
+  {
+   "id": "game6-118",
+   "Description": "Pakistani Wedding Traditions",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Wedding Traditions"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-119",
+   "Description": "Pakistani Boys' Names",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Baby Names (Boys)"
+   },
+   "note": "clearer wording"
+  },
+  {
+   "id": "game6-120",
+   "Description": "Pakistani Girls' Names",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Baby Names (Girls)"
+   },
+   "note": "clearer wording"
+  },
+  {
+   "id": "game6-121",
+   "Description": "Family Relations",
+   "action": "keep",
+   "original": {
+    "Description": "Family Relations"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-122",
+   "Description": "Household Chores",
+   "action": "keep",
+   "original": {
+    "Description": "Household Chores"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-123",
+   "Description": "Cleaning Supplies",
+   "action": "keep",
+   "original": {
+    "Description": "Cleaning Supplies"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-124",
+   "Description": "Bathroom Items",
+   "action": "keep",
+   "original": {
+    "Description": "Bathroom Items"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-125",
+   "Description": "Bedroom Items",
+   "action": "keep",
+   "original": {
+    "Description": "Bedroom Items"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-126",
+   "Description": "Living Room Items",
+   "action": "keep",
+   "original": {
+    "Description": "Living Room Items"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-127",
+   "Description": "Garden Items",
+   "action": "keep",
+   "original": {
+    "Description": "Garden Items"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-128",
+   "Description": "Tools",
+   "action": "keep",
+   "original": {
+    "Description": "Tools"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-129",
+   "Description": "Office Supplies",
+   "action": "keep",
+   "original": {
+    "Description": "Office Supplies"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-130",
+   "Description": "School Supplies",
+   "action": "keep",
+   "original": {
+    "Description": "School Supplies"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-131",
+   "Description": "Stationery Items",
+   "action": "remove",
+   "original": {
+    "Description": "Stationery Items"
+   },
+   "note": "duplicate of Office/School Supplies"
+  },
+  {
+   "id": "game6-132",
+   "Description": "Book Genres (Novel, Poetry, Travelogue, Biography...)",
+   "action": "edit",
+   "original": {
+    "Description": "Books Genres"
+   },
+   "note": "grammar; Debate: Challenger's amendment: keeps the clear Book Genres title and adds examples that suit Urdu and English readers."
+  },
+  {
+   "id": "game6-133",
+   "Description": "Pakistani Authors",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Authors"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-134",
+   "Description": "Islamic Books (Quran, Sahih Bukhari, Riyad-us-Saliheen...)",
+   "action": "edit",
+   "original": {
+    "Description": "Islamic Books"
+   },
+   "note": "Debate: Accurate, well-known titles; examples clarify the vague category."
+  },
+  {
+   "id": "game6-135",
+   "Description": "Quran Translations",
+   "action": "remove",
+   "original": {
+    "Description": "Quran Translations"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-136",
+   "Description": "Hadith Collections",
+   "action": "remove",
+   "original": {
+    "Description": "Hadith Collections"
+   },
+   "note": "too narrow; overlaps Islamic Books"
+  },
+  {
+   "id": "game6-137",
+   "Description": "Islamic History Books",
+   "action": "remove",
+   "original": {
+    "Description": "Islamic History Books"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-138",
+   "Description": "Events in Pakistani History (Lahore Resolution, Independence 1947, 1965 War, 1992 World Cup...)",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani History Events"
+   },
+   "note": "wording; Debate: Examples make the card playable; the challenger's version replaces the unfinished 1971 example with clear, well-known events."
+  },
+  {
+   "id": "game6-139",
+   "Description": "Pakistan Movement Leaders (Jinnah, Liaquat Ali Khan, Allama Iqbal...)",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Independence Leaders"
+   },
+   "note": "accurate wording; Debate: Accurate examples clarify scope and match the deck's hint style."
+  },
+  {
+   "id": "game6-140",
+   "Description": "Pakistani National Symbols (Flag, Markhor, Chambeli, Chukar...)",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani National Symbols"
+   },
+   "note": "Debate: Examples clarify the card; challenger's version keeps to official symbols (flag, animal, flower, bird) and avoids overlap with the Monuments card."
+  },
+  {
+   "id": "game6-141",
+   "Description": "Milli Naghmay (Pakistani National Songs)",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani National Songs"
+   },
+   "note": "Restored: allowed by deck owner; Debate: Uses the term players know, makes clear there are many answers rather than just the anthem, and follows the deck's 'Mithai (Pakistani Sweets)' style. The owner allows milli naghmay."
+  },
+  {
+   "id": "game6-142",
+   "Description": "Pakistani Flags and Emblems",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Flags and Emblems"
+   },
+   "note": "duplicate of Pakistani National Symbols"
+  },
+  {
+   "id": "game6-143",
+   "Description": "Military Ranks",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Military Ranks"
+   },
+   "note": "broader, more answers"
+  },
+  {
+   "id": "game6-144",
+   "Description": "Pakistani Government Departments and Bodies (NADRA, WAPDA...)",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Government Departments"
+   },
+   "note": "Debate: The examples show that bodies like NADRA and WAPDA count, not only ministries. Both sides agree, and the merged 'Ministries' card stays removed."
+  },
+  {
+   "id": "game6-145",
+   "Description": "Pakistani Ministries",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Ministries"
+   },
+   "note": "duplicate of Government Departments"
+  },
+  {
+   "id": "game6-146",
+   "Description": "Pakistani Courts",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Courts"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-147",
+   "Description": "Pakistani Laws",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Laws"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-148",
+   "Description": "Pakistani Public Holidays",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Holidays"
+   },
+   "note": "distinguish from Festivals"
+  },
+  {
+   "id": "game6-149",
+   "Description": "Pakistani Cultural Events",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Cultural Events"
+   },
+   "note": "duplicate of Pakistani Festivals"
+  },
+  {
+   "id": "game6-150",
+   "Description": "Pakistani Sports Teams",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Sports Teams"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-151",
+   "Description": "Pakistani Stadiums",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Stadiums"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-152",
+   "Description": "Parks and Gardens in Pakistan (Bagh-e-Jinnah, Jilani Park, Fatima Jinnah Park...)",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Parks"
+   },
+   "note": "wording; Debate: Widens the answer pool; examples are real and clarify the category.; Debate: Replaces the vague 'Jinnah Park' with real, well-known named parks."
+  },
+  {
+   "id": "game6-153",
+   "Description": "Pakistani Museums",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Museums"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-154",
+   "Description": "Pakistani Monuments and Landmarks",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Monuments"
+   },
+   "note": "broader"
+  },
+  {
+   "id": "game6-155",
+   "Description": "Pakistani Archaeological Sites",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Archaeological Sites"
+   },
+   "note": "Debate: Most players can name only 4-6 sites, below what the game needs, and card 153 Pakistani Monuments and Landmarks already takes those answers; the new Forts in Pakistan card replaces it."
+  },
+  {
+   "id": "game6-156",
+   "Description": "Pakistani Hill Stations",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Hill Stations"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-157",
+   "Description": "Famous Beaches (Pakistan or Anywhere in the World)",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Beaches"
+   },
+   "note": "Debate: Pakistani beaches alone give most players fewer than about 8 well-known answers. Widening the card keeps the idea, and it does not overlap the live 'Things at the Beach', which is about objects."
+  },
+  {
+   "id": "game6-158",
+   "Description": "Pakistani Deserts",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Deserts"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-159",
+   "Description": "Pakistani Forests",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Forests"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-160",
+   "Description": "Wild Animals of Pakistan",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Wildlife"
+   },
+   "note": "clearer; Debate: 'Animals Found in Pakistan' nearly duplicates Animals (4). Limiting it to wild animals gives it its own answers: markhor, snow leopard, Indus dolphin, ibex, urial, chinkara, bears, jackal, mugger crocodile."
+  },
+  {
+   "id": "game6-161",
+   "Description": "Pakistani National Parks",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani National Parks"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-162",
+   "Description": "Endangered Species in Pakistan",
+   "action": "remove",
+   "original": {
+    "Description": "Endangered Species in Pakistan"
+   },
+   "note": "too narrow; overlaps Wildlife"
+  },
+  {
+   "id": "game6-163",
+   "Description": "Pakistani Birds",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Birds"
+   },
+   "note": "duplicate of Birds"
+  },
+  {
+   "id": "game6-164",
+   "Description": "Insects",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Insects"
+   },
+   "note": "Pakistani frame unnecessary"
+  },
+  {
+   "id": "game6-165",
+   "Description": "Reptiles",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Reptiles"
+   },
+   "note": "Pakistani frame unnecessary"
+  },
+  {
+   "id": "game6-166",
+   "Description": "Sea Creatures",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Marine Life"
+   },
+   "note": "broader, clearer"
+  },
+  {
+   "id": "game6-167",
+   "Description": "Pakistani Flora",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Flora"
+   },
+   "note": "duplicate of Flowers/Trees"
+  },
+  {
+   "id": "game6-168",
+   "Description": "Crops Grown in Pakistan",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Crops"
+   },
+   "note": "wording"
+  },
+  {
+   "id": "game6-169",
+   "Description": "Pakistani Exports",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Export Products"
+   },
+   "note": "wording"
+  },
+  {
+   "id": "game6-170",
+   "Description": "Pakistani Import Products",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Import Products"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-171",
+   "Description": "Pakistani Industries",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Industries"
+   },
+   "note": "Debate: Near-duplicate of Pakistani Exports (idx 168, game6-169, action edit so still live)."
+  },
+  {
+   "id": "game6-172",
+   "Description": "Pakistani Stock Exchange Companies",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Stock Exchange Companies"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-173",
+   "Description": "Pakistani Banks",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Banks"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-174",
+   "Description": "Pakistani Mobile Networks",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Mobile Networks"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-175",
+   "Description": "Pakistani Internet Providers",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Internet Providers"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-176",
+   "Description": "Pakistani Airlines",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Airlines"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-177",
+   "Description": "Railway Stations in Pakistan",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Railways Stations"
+   },
+   "note": "grammar"
+  },
+  {
+   "id": "game6-178",
+   "Description": "Pakistani Highways",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Highways"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-179",
+   "Description": "Pakistani Canals",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Canals"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-180",
+   "Description": "Dams and Barrages in Pakistan",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Dams"
+   },
+   "note": "wording; Debate: Most people know only a handful of dams. Adding the real Indus barrages (Sukkur, Kotri, Guddu, Taunsa, Chashma, Jinnah, Panjnad) gives enough answers to play."
+  },
+  {
+   "id": "game6-181",
+   "Description": "Pakistani Power Plants",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Power Plants"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-182",
+   "Description": "Famous Pakistani Hospitals",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Hospitals"
+   },
+   "note": "wording"
+  },
+  {
+   "id": "game6-183",
+   "Description": "Pakistani Medical Colleges",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Medical Colleges"
+   },
+   "note": "duplicate of Pakistani Universities"
+  },
+  {
+   "id": "game6-184",
+   "Description": "Pakistani Engineering Universities",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Engineering Universities"
+   },
+   "note": "duplicate of Pakistani Universities"
+  },
+  {
+   "id": "game6-185",
+   "Description": "Pakistani Business Schools",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Business Schools"
+   },
+   "note": "duplicate of Pakistani Universities"
+  },
+  {
+   "id": "game6-186",
+   "Description": "Famous Pakistani Schools and School Chains",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Schools"
+   },
+   "note": "Debate: Stops players reading it as school types and points them to named schools (Beaconhouse, City School, Aitchison and so on). Matches 'Famous Pakistani Hospitals'."
+  },
+  {
+   "id": "game6-187",
+   "Description": "Pakistani Colleges",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Colleges"
+   },
+   "note": "duplicate of Universities/Schools"
+  },
+  {
+   "id": "game6-188",
+   "Description": "Pakistani Research Institutes",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Research Institutes"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-189",
+   "Description": "Pakistani NGOs",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani NGOs"
+   },
+   "note": "duplicate of Pakistani Charities"
+  },
+  {
+   "id": "game6-190",
+   "Description": "Pakistani Charities and Welfare Trusts",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Charities"
+   },
+   "note": "wording; merged NGOs idea"
+  },
+  {
+   "id": "game6-191",
+   "Description": "Pakistani Mosques",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Mosques"
+   },
+   "note": "duplicate of Masjids in Pakistan"
+  },
+  {
+   "id": "game6-192",
+   "Description": "Sufi Shrines in Pakistan",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Shrines"
+   },
+   "note": "clearer"
+  },
+  {
+   "id": "game6-193",
+   "Description": "Pakistani Religious Scholars",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Religious Scholars"
+   },
+   "note": "duplicate of Islamic Scholars"
+  },
+  {
+   "id": "game6-194",
+   "Description": "Pakistani Sufi Saints",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Sufi Saints"
+   },
+   "note": "duplicate of Sufi Shrines"
+  },
+  {
+   "id": "game6-195",
+   "Description": "Pakistani Islamic Organizations",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Islamic Organizations"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-196",
+   "Description": "Pakistani Youth Organizations",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Youth Organizations"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-197",
+   "Description": "Pakistani Women's Organizations",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Women's Organizations"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-198",
+   "Description": "Pakistani Sports Federations",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Sports Federations"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-199",
+   "Description": "Pakistani Media Houses",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Media Houses"
+   },
+   "note": "duplicate of TV Channels/Newspapers"
+  },
+  {
+   "id": "game6-200",
+   "Description": "Pakistani Advertising Agencies",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Advertising Agencies"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-201",
+   "Description": "Pakistani Clothing Brands",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Fashion Designers"
+   },
+   "note": "designers too narrow/celebrity; brands widely known"
+  },
+  {
+   "id": "game6-202",
+   "Description": "Pakistani Makeup Brands",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Makeup Brands"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-203",
+   "Description": "Soap and Shampoo Brands",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Skincare Products"
+   },
+   "note": "few Pakistani skincare brands; broadened"
+  },
+  {
+   "id": "game6-204",
+   "Description": "Pakistani Hair Care Products",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Hair Care Products"
+   },
+   "note": "duplicate of soap/shampoo card"
+  },
+  {
+   "id": "game6-205",
+   "Description": "Perfume and Attar Scents",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Perfumes"
+   },
+   "note": "few known Pakistani perfume brands; reframed"
+  },
+  {
+   "id": "game6-206",
+   "Description": "Pakistani Handicrafts",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Handicrafts"
+   },
+   "note": "duplicate of Pakistani Crafts"
+  },
+  {
+   "id": "game6-207",
+   "Description": "Pakistani Souvenirs",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Souvenirs"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-208",
+   "Description": "Pakistani Traditional Games",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Traditional Games"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-209",
+   "Description": "Pakistani Card Games",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Card Games"
+   },
+   "note": "too narrow; gambling-adjacent"
+  },
+  {
+   "id": "game6-210",
+   "Description": "Board Games",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Board Games"
+   },
+   "note": "few Pakistani-specific board games"
+  },
+  {
+   "id": "game6-211",
+   "Description": "Pakistani Children's Games",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Children's Games"
+   },
+   "note": "duplicate of Pakistani Traditional Games"
+  },
+  {
+   "id": "game6-212",
+   "Description": "Toys",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Toys"
+   },
+   "note": "few Pakistani-specific toys"
+  },
+  {
+   "id": "game6-213",
+   "Description": "Pakistani Cartoons",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Cartoons"
+   },
+   "note": "too narrow; TV/pop culture"
+  },
+  {
+   "id": "game6-214",
+   "Description": "Pakistani Comics",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Comics"
+   },
+   "note": "too obscure"
+  },
+  {
+   "id": "game6-215",
+   "Description": "Pakistani Magazines",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Magazines"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": "game6-216",
+   "Description": "Pakistani Apps and Websites",
+   "action": "edit",
+   "original": {
+    "Description": "Pakistani Websites"
+   },
+   "note": "merged apps and websites"
+  },
+  {
+   "id": "game6-217",
+   "Description": "Pakistani Apps",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Apps"
+   },
+   "note": "merged into Pakistani Apps and Websites"
+  },
+  {
+   "id": "game6-218",
+   "Description": "Pakistani Social Media Influencers",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Social Media Influencers"
+   },
+   "note": "western/secular: celebrity/pop culture"
+  },
+  {
+   "id": "game6-219",
+   "Description": "Pakistani YouTubers",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani YouTubers"
+   },
+   "note": "western/secular: celebrity/pop culture"
+  },
+  {
+   "id": "game6-220",
+   "Description": "Pakistani Bloggers",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Bloggers"
+   },
+   "note": "too obscure; pop culture"
+  },
+  {
+   "id": "game6-221",
+   "Description": "Pakistani Podcasts",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Podcasts"
+   },
+   "note": "too obscure; pop culture"
+  },
+  {
+   "id": "game6-222",
+   "Description": "Pakistani Radio Stations",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Radio Stations"
+   },
+   "note": "music-focused; too narrow"
+  },
+  {
+   "id": "game6-223",
+   "Description": "Pakistani Music Genres",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Music Genres"
+   },
+   "note": "western/secular: music"
+  },
+  {
+   "id": "game6-224",
+   "Description": "Pakistani Qawwali Singers",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Qawwali Singers"
+   },
+   "note": "Restored: allowed by deck owner"
+  },
+  {
+   "id": "game6-225",
+   "Description": "Pakistani Naat Khawans",
+   "action": "keep",
+   "original": {
+    "Description": "Pakistani Naat Khawans"
+   },
+   "note": ""
+  },
+  {
+   "id": "game6-226",
+   "Description": "Pakistani Nasheed Artists",
+   "action": "remove",
+   "original": {
+    "Description": "Pakistani Nasheed Artists"
+   },
+   "note": "too narrow"
+  },
+  {
+   "id": null,
+   "Description": "Car Brands",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Mobile Phone Brands",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Green",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Round",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Sweet",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Cold",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Fridge",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Hospital",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Fly",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things With Wheels",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Found in a Masjid",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Pack for Travel",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Gharelu Totkay (Home Remedies Like Haldi Doodh, Shahd, Ajwain, Namak Walay Ghargharay...)",
+   "action": "add",
+   "note": "New card; Debate: Challenger's version uses deck-style parenthetical and natural Roman Urdu examples."
+  },
+  {
+   "id": null,
+   "Description": "Shapes",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Shaadi",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in Ammi's Handbag",
+   "action": "remove",
+   "note": "Debate: Duplicate of the live added card 'Things You Carry in a Handbag or Backpack'; confirmed that card is live (action add)."
+  },
+  {
+   "id": null,
+   "Description": "Things You Hear at a Dhaba",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Cold Drink Brands",
+   "action": "add",
+   "note": "New card; Debate: Separates it from 'Pakistani Beverages'. In Pakistan a 'cold drink' means a soda, and there are plenty of brands to name."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Yellow",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Words That Rhyme With Chai (Urdu or English: Bhai, Sky, Buy...)",
+   "action": "add",
+   "note": "New card; Debate: States that both languages count without giving away answers.; Debate: Keeps the explicit Urdu-or-English rule and gives examples from both languages."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Red",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are White",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Black",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Hot (Not Spicy)",
+   "action": "add",
+   "note": "New card; Debate: Removes the overlap with 'Things That Are Spicy' and follows the deck's existing 'Hard (Not Soft)' pattern."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Sour",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Spicy",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Sticky",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Soft",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Sharp",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Smell Good",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Make Noise",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in Abbu's Car",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things on a Dastarkhwan",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Mela",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Bakery",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Kiryana Store",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Railway Station",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at an Airport",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at the Beach",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Classroom",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a School Bag",
+   "action": "remove",
+   "note": "Debate: Nearly the same card as School Supplies (129). Its other answers are covered by Things in a Lunch Box, Things in a Classroom and Things in an Exam Hall."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Cricket Match",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You See on Umrah",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things We Do in Ramadan",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things We Do on Eid",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Bought on Chand Raat",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Barber Shop",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Medical Store",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Petrol Pump",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Painted on Pakistani Trucks",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Run on Batteries",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things With Buttons",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things With Handles",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Come in Pairs",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things With Holes",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Fold",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Fill With Water",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Need During Load Shedding",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You See or Do When It Rains",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Ammi Says",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Excuses for Being Late",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Questions Relatives Ask",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at Nani's House",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a First Aid Kit",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Made of Wood",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Made of Glass",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Made of Paper",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Aloo",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Anday (Eggs)",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Made With Atta or Maida",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Melt",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things With Stripes",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Have Numbers on Them",
+   "action": "add",
+   "note": "New card; Debate: Clearer wording."
+  },
+  {
+   "id": null,
+   "Description": "Things That Have Teeth",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Tall",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Tiny",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Spin",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things With a Tail",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Throw",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Find in Your Pocket",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Cricket Stadiums Around the World",
+   "action": "add",
+   "note": "New card; Debate: Pakistani grounds alone give too few well-known answers; widening keeps Gaddafi/National/Pindi and adds Lord's, MCG, Sharjah, Dubai, Eden Gardens and others."
+  },
+  {
+   "id": null,
+   "Description": "Biscuit Brands and Types",
+   "action": "add",
+   "note": "New card; Debate: Clarifies brands and kinds both count."
+  },
+  {
+   "id": null,
+   "Description": "Ice Cream Flavours",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Get Sent to Buy From the Dukaan",
+   "action": "remove",
+   "note": "Debate: Near-duplicate of live 261 'Things at a Kiryana Store'; the answers (anday, doodh, double roti, cheeni, chai patti) are the same, so the round plays identically."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Blue",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Brown",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Bounce",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Float",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Bitter",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Salty",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Made of Metal",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Made of Plastic",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Made of Cloth",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Chicken",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Dahi (Yogurt)",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Put in Chaat",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Lunch Box",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Animals Mentioned in the Quran",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Sunnahs of the Prophet ﷺ (Daily Habits)",
+   "action": "add",
+   "note": "New card; Debate: Respectful and clearer."
+  },
+  {
+   "id": null,
+   "Description": "Famous Masjids Around the World",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Teachers Say",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Excuses for Not Doing Homework",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Abbu Says",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Cricket Terms",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Gym",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Car Parts",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You See on a Pakistani Road",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Bus Adda",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Hotel Room",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Zoo",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Playground",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Bank",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things at a Tailor's Shop",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things on a Pakistani Chhat (Rooftop)",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Associate With Pakistani Summer (Aam, Lassi, Load Shedding...)",
+   "action": "add",
+   "note": "New card; Debate: Vague 'Things About' becomes a clear, playable frame with examples."
+  },
+  {
+   "id": null,
+   "Description": "Things You Associate With Pakistani Winter (Gajar Halwa, Razai, Fog...)",
+   "action": "add",
+   "note": "New card; Debate: Same fix as the summer card; parallel wording."
+  },
+  {
+   "id": null,
+   "Description": "Natural Disasters",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in Space",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Desert",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Jungle",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Village (Gaon)",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Illnesses",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Types of Doctors",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Jobs at a School",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "People Who Come to Your Door",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Wake You Up",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things People Lose",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things Siblings Fight Over",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Do When Mehmaan Are Coming",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Good Deeds (Nekiyan)",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Do on Jummah",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Open and Close",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Wear on Your Head",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things the Kabadi Wala Buys",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Keep Getting More Expensive",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Pakistani Mango Varieties",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Types of Kebabs",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Types of Parathas",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Sauces and Chutneys",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Fast Food Items",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Lakes in Pakistan",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Valleys in Pakistan",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Famous World Landmarks",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Oceans, Seas and Gulfs (Arabian Sea, Red Sea, Persian Gulf...)",
+   "action": "add",
+   "note": "New card; Debate: Local examples give the card a clear scope and enough answers."
+  },
+  {
+   "id": null,
+   "Description": "Jobs That Need a Uniform",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in an Exam Hall",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Take on a Picnic",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in an Aeroplane",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Fast",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Slow",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things That Have Seeds",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Peel",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things With Shells",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Baby Animals",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Animal Sounds (the Sound, Not the Animal)",
+   "action": "add",
+   "note": "New card; Debate: Challenger's amendment clarifies without giving away answers."
+  },
+  {
+   "id": null,
+   "Description": "Things You See on 14 August",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things You See During Bakra Eid",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Things in a Science Lab",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Units of Measurement",
+   "action": "add",
+   "note": "New card"
+  },
+  {
+   "id": null,
+   "Description": "Battles in Islamic History (Badr, Uhud, Khandaq, Yarmuk...)",
+   "action": "add",
+   "note": "New card (debate): Accurate, with many well-known answers (Badr, Uhud, Khandaq, Khaibar, Hunain, Yarmouk, Qadisiyyah, Hattin, Ain Jalut). Nothing like it is in the deck.; Debate: Examples clarify the expected answer level; facts are accurate and no depictions are involved."
+  },
+  {
+   "id": null,
+   "Description": "Occasions When We Say a Dua",
+   "action": "add",
+   "note": "New card (debate): An everyday Islamic theme with many answers (eating, sleeping, travelling, leaving home, entering the masjid, after wudu). It is different from Good Deeds and Sunnah Habits."
+  },
+  {
+   "id": null,
+   "Description": "Types of Halwa",
+   "action": "add",
+   "note": "New card (debate): Has about 10 well-known Pakistani answers (gajar, suji, besan, sohan, anday, badam, kaddu, chanay ki daal, habshi). It is not a duplicate of Mithai or Desserts."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Deep-Fried",
+   "action": "add",
+   "note": "New card (debate): A broad, easy card with many answers (pakoray, samosay, jalebi, puri, kachori, fries, fried fish, nimko). It is not a duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things Ammi Saves for Mehmaan",
+   "action": "add",
+   "note": "New card (debate): Relatable desi humour. It asks for items, not actions, so it does not duplicate 'Things You Do When Mehmaan Are Coming'."
+  },
+  {
+   "id": null,
+   "Description": "Things Pakistanis Reuse",
+   "action": "add",
+   "note": "New card (debate): Funny and relatable, with many answers (ice cream tubs, biscuit tins as sewing boxes, shopping bags, jam jars, old shirts as pochay). Nothing like it is in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Rooms and Parts of a House",
+   "action": "add",
+   "note": "New card (debate): Has many answers (sehan, chhat, verandah, drawing room, store, garage, balcony, staircase). The existing room cards ask for objects, not rooms."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Orange",
+   "action": "add",
+   "note": "New card (debate): The colour series has Green, Yellow, Red, White, Black, Blue and Brown but no Orange. Easy answers: kinnow, carrot, papaya, jalebi, marigold, Fanta, tiger."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Heavy",
+   "action": "add",
+   "note": "New card (debate): A new property card with plenty of local answers (gas cylinder, deg, almirah, fridge, sack of wheat, truck). Not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things With Legs (Not Animals)",
+   "action": "add",
+   "note": "New card (debate): The challenger's version of P7. Leaving out animals stops it from turning into the Animals card and keeps the household-object spirit of the With Buttons/Handles/Holes cards: charpai, chair, table, stool, takht, ironing stand, tripod, peerhi."
+  },
+  {
+   "id": null,
+   "Description": "Things With Lids (Dhakkan)",
+   "action": "add",
+   "note": "New card (debate): A household-object card with a local feel (pateela, pressure cooker, tiffin, deg, kettle, achaar jar, thermos). Different from Things You Can Fill With Water."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Shiny",
+   "action": "add",
+   "note": "New card (debate): An easy, funny property card (gold, mirror, bangles, steel utensils, coins, new Eid shoes, a bald head). Not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Restaurants and Food Chains in Pakistan",
+   "action": "add",
+   "note": "New card (debate): The challenger's version of P10. It gives players in every city answers (KFC, McDonald's, Savour Foods, Student Biryani, OPTP, Broadway, Cheezious, Kababjees, Bundu Khan) and drops Monal Islamabad, which was demolished in 2024. Different from Fast Food Items and Pakistani Brands."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Square",
+   "action": "add",
+   "note": "New card (debate): New shape category (deck has only Round and Shapes); many everyday answers like tiles, carrom board, ludo board, chessboard, napkin and window."
+  },
+  {
+   "id": null,
+   "Description": "Things Dadi Says",
+   "action": "add",
+   "note": "New card (debate): Fits the Ammi Says/Abbu Says family-humour series; no Dadi card exists and Dadi lines have their own flavour."
+  },
+  {
+   "id": null,
+   "Description": "Things That Smell Bad",
+   "action": "add",
+   "note": "New card (debate): Counterpart to Things That Smell Good with many clean answers (garbage, rotten eggs, fish market, burnt food, diesel smoke)."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Sunday Bazaar",
+   "action": "add",
+   "note": "New card (debate): Familiar Pakistani market setting; challenger's amendment uses 'Sunday Bazaar', the name used across the country, instead of the regional 'Itwar' with a clumsy gloss."
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Qeema",
+   "action": "add",
+   "note": "New card (debate): Completes the Dishes Made With series; many answers (keema matar, aloo keema, karela keema, keema naan, samosa, kofta, seekh kebab, cutlets)."
+  },
+  {
+   "id": null,
+   "Description": "Excuses for Leaving a Dawat Early",
+   "action": "add",
+   "note": "New card (debate): New local, family-friendly excuses angle that does not duplicate the late/homework excuse cards."
+  },
+  {
+   "id": null,
+   "Description": "Things You Hear at Night",
+   "action": "add",
+   "note": "New card (debate): Sensory category with many answers (crickets, dogs barking, chowkidar's whistle, generator, AC, mosquitoes, horns); distinct from Things You Hear at a Dhaba."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do Before Going to Sleep",
+   "action": "add",
+   "note": "New card (debate): Everyday routine not covered in the deck; many answers including Islamic ones (wudu, Ayat ul Kursi, the Three Quls, dusting the bed)."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Furry or Hairy",
+   "action": "add",
+   "note": "New card (debate): New texture category; many answers (cat, sheep, teddy bear, beard, moustache, carpet, blanket, coconut, kiwi)."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Pink",
+   "action": "add",
+   "note": "New card (debate): The deck has other colour cards but none for pink. Players have many everyday answers: gulab, falooda, Rooh Afza milk, buddhi ke baal, flamingo."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Purple",
+   "action": "add",
+   "note": "New card (debate): No purple card exists. Plenty of local answers: baingan, jamun, falsa, angoor, aloo bukhara, chukandar, kaali gajar."
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Gosht (Mutton or Beef)",
+   "action": "add",
+   "note": "New card (debate): Completes the 'Dishes Made With' set (Aloo, Anday, Chicken, Qeema, Dahi). Huge answer pool: nihari, haleem, paye, korma, karahi, sajji, pulao."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do in the Morning",
+   "action": "add",
+   "note": "New card (debate): Pairs with 'Things You Do Before Going to Sleep' without duplicating it or 'Things That Wake You Up'. Universal answers: Fajr, chai, brushing teeth, paratha."
+  },
+  {
+   "id": null,
+   "Description": "Things That Break Easily",
+   "action": "add",
+   "note": "New card (debate): Fits the deck's object-property cards and overlaps only partly with 'Things Made of Glass'. Answers include anday, crockery, mobile screens, biscuits, pencil lead."
+  },
+  {
+   "id": null,
+   "Description": "Excuses for Not Answering the Phone",
+   "action": "add",
+   "note": "New card (debate): The answers differ from the existing excuse cards (late, homework, dawat) and are relatable and funny: battery dead, phone on silent, in namaz, no signal."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Hard (Not Soft)",
+   "action": "add",
+   "note": "New card (debate): Counterpart to 'Things That Are Soft'. '(Not Soft)' makes the physical meaning clear. The challenger's 'Hard to Touch' would mean 'difficult to touch' and make the card harder to understand."
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Besan (Gram Flour)",
+   "action": "add",
+   "note": "New card (debate): No besan card exists (only Atta or Maida); fits the ingredient series with many answers such as pakoray, kadhi, besan ki roti, ladoo, boondi and cheela."
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Chanay (Chickpeas)",
+   "action": "add",
+   "note": "New card (debate): Not a duplicate. 'Pulses (Daals)' asks for the pulses themselves, while this card asks for dishes: cholay, chana chaat, chana pulao, haleem, hummus and falafel."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Smooth",
+   "action": "add",
+   "note": "New card (debate): Completes the texture set alongside Hard, Soft and Sticky. The answers are clear (marble, glass, tiles, silk, phone screen)."
+  },
+  {
+   "id": null,
+   "Description": "Excuses for Missing School or Office",
+   "action": "add",
+   "note": "New card (debate): Different from the existing excuse cards (being late, homework, dawat, phone). It is relatable and has many answers."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do When You Get Home",
+   "action": "add",
+   "note": "New card (debate): Pairs with the morning routine card and has many everyday answers. No duplicate found in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Rough",
+   "action": "add",
+   "note": "New card (debate): Texture companion to Smooth/Soft/Hard/Sticky; not in deck; many everyday answers (jhaanwa, sandpaper, bark, brick, cracked heels)."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Light (Not Heavy)",
+   "action": "add",
+   "note": "New card (debate): Pairs with 'Things That Are Heavy' and matches the deck's 'Things That Are Hard (Not Soft)' wording; broad answer pool."
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Daal",
+   "action": "add",
+   "note": "New card (debate): Fits the 'Dishes Made With...' series; 'Pulses (Daals)' lists only daal types, not dishes (daal chawal, haleem, khichri, dahi baray, daal gosht, moong daal halwa)."
+  },
+  {
+   "id": null,
+   "Description": "Excuses for Not Lending Someone Money",
+   "action": "add",
+   "note": "New card (debate): Relatable, family-safe and different from the existing excuse cards."
+  },
+  {
+   "id": null,
+   "Description": "Excuses for Not Helping With Housework",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment: broader and more local than room-cleaning (shared rooms, Ammi's chores and errands), and separate from the existing excuse cards and 'Household Chores'."
+  },
+  {
+   "id": null,
+   "Description": "Things You Check Before Leaving the House",
+   "action": "add",
+   "note": "New card (debate): Not in the deck and different from 'Things You Find in Your Pocket' and 'Things People Lose'; enough answers (keys, wallet, phone, gas stove, iron, lights, taps, locks)."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do on a Day Off",
+   "action": "add",
+   "note": "New card (debate): Broad and easy; goes with the morning and get-home routine cards, and nothing like it is in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Wet",
+   "action": "add",
+   "note": "New card (debate): Not in deck. A broad, easy property category (wuzu hands, mop, fresh laundry, fish, sponge) that fits beside Rough/Soft/Sticky/Hard and reaches well beyond the rain card."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Stretchy",
+   "action": "add",
+   "note": "New card (debate): Not in deck. Plenty of everyday answers (rubber band, naala, chewing gum, pizza cheese, balloon, hair tie, socks)."
+  },
+  {
+   "id": null,
+   "Description": "Things That Leave Stains",
+   "action": "add",
+   "note": "New card (debate): Not in deck. Very relatable for Pakistani households (haldi, chai, mehndi, achaar oil, paan, ink, shoe polish)."
+  },
+  {
+   "id": null,
+   "Description": "Things That Leak",
+   "action": "add",
+   "note": "New card (debate): Not in deck. Familiar, funny answers (roof in barsaat, tanki, tap, pen, geyser, AC, runny nose) and no overlap with existing cards."
+  },
+  {
+   "id": null,
+   "Description": "Excuses for Skipping a Walk or Exercise",
+   "action": "add",
+   "note": "New card (debate): None of the deck's several 'Excuses for ...' cards covers exercise. Many funny answers (too hot, smog, ate too much, will start Monday)."
+  },
+  {
+   "id": null,
+   "Description": "Things Made of Clay (Mitti)",
+   "action": "add",
+   "note": "New card (debate): Fits the Things Made of Wood/Glass/Paper/Metal/Plastic/Cloth series and has many everyday answers (matka, surahi, diya, gamla, kulhar, handi, tandoor, eent, gullak)."
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Doodh (Milk)",
+   "action": "add",
+   "note": "New card (debate): Fills a gap in the Dishes Made With ... series. Its answers are dishes, unlike Milk Products (81): kheer, firni, rabri, kulfi, sheer khurma, seviyan, ras malai, custard, doodh patti."
+  },
+  {
+   "id": null,
+   "Description": "Islamic Greetings and Phrases (Assalamu Alaikum, JazakAllah, MashaAllah...)",
+   "action": "add",
+   "note": "New card (debate): Distinct from Islamic Terms (42) and Occasions When We Say a Dua (386). Every player knows many accurate answers (Assalamu Alaikum, MashaAllah, InshaAllah, JazakAllah, SubhanAllah, Alhamdulillah, Astaghfirullah).; Debate: Examples clarify scope and distinguish it from Islamic Terms; accurate and respectful."
+  },
+  {
+   "id": null,
+   "Description": "Things Sold by Pheriwalay (Street Hawkers)",
+   "action": "add",
+   "note": "New card (debate): A familiar local theme with many answers, including non-food goods (balloons, toys, chooriyan). It is distinct from Pakistani Street Food (93) and Sunday Bazaar."
+  },
+  {
+   "id": null,
+   "Description": "Gifts People Bring Back From Umrah or Hajj",
+   "action": "add",
+   "note": "New card (debate): Accurate, well-known answers (Aab-e-Zamzam, khajoor, tasbeeh, jai namaz, attar, topi, miswak, surma). It is different from Things You See on Umrah (268)."
+  },
+  {
+   "id": null,
+   "Description": "Things That Go in Biryani",
+   "action": "add",
+   "note": "New card (debate): A fun ingredient card like Things You Put in Chaat (321), with non-spice answers (aloo, alu bukhara, dahi, piyaz, kewra, zafran) that set it apart from Spices (8)."
+  },
+  {
+   "id": null,
+   "Description": "Things in an Almari (Cupboard)",
+   "action": "add",
+   "note": "New card (debate): A relatable household card with many answers, different from 'Bedroom Items' and not already in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Transparent (See-Through)",
+   "action": "add",
+   "note": "New card (debate): A new property card with many answers. It overlaps only a little with 'Things Made of Glass'."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Long",
+   "action": "add",
+   "note": "New card (debate): An open shape card with many answers, different from 'Tall' and not already in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things Kids Collect",
+   "action": "add",
+   "note": "New card (debate): Nostalgic for families, with enough well-known answers (marbles, stamps, wrappers, cricket cards, coins, stickers); not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things a Baby Needs",
+   "action": "add",
+   "note": "New card (debate): Everyone knows the answers (feeder, Cerelac, jhoola, chusni, pram); not in the deck and different from 'Baby Animals'."
+  },
+  {
+   "id": null,
+   "Description": "Things Shopkeepers Say",
+   "action": "add",
+   "note": "New card (debate): A funny local card with many recognisable lines; not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do on a Long Car Journey",
+   "action": "add",
+   "note": "New card (debate): A relatable family-trip card, different from 'Things You Pack for Travel' and 'Things in Abbu's Car'."
+  },
+  {
+   "id": null,
+   "Description": "Gully Cricket Rules and Sayings",
+   "action": "add",
+   "note": "New card (debate): I took the challenger's amended version: adding the well-known gully rules gives a bigger answer pool than catchphrases alone. It stays different from 'Cricket Terms' and 'Things at a Cricket Match'."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Construction Site",
+   "action": "add",
+   "note": "New card (debate): Not in the deck, and players can name plenty (cement, eent, bajri, sariya, mistri, crane, mixer, helmet). Follows the deck's 'Things at a ...' pattern."
+  },
+  {
+   "id": null,
+   "Description": "Things at a School Sports Day",
+   "action": "add",
+   "note": "New card (debate): A shared Pakistani memory with many answers (sack race, lemon-spoon race, tug of war, march past, medals). 'Sports' and 'Things in a Playground' do not cover it."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Thana (Police Station)",
+   "action": "add",
+   "note": "New card (debate): A new local setting with many answers (FIR, constable, SHO, lockup, wardi, danda). Within the content rules."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Government Office",
+   "action": "add",
+   "note": "New card (debate): Distinct from 143 'Pakistani Government Departments' (department names) and 'Things at a Bank'. Relatable answers (files, stamps, queues, clerk, 'kal aana')."
+  },
+  {
+   "id": null,
+   "Description": "Things in a Hostel",
+   "action": "add",
+   "note": "New card (debate): Not in the deck, and different from 'Bedroom Items' because of the student-life answers (warden, mess, roommate, bunk bed, kettle)."
+  },
+  {
+   "id": null,
+   "Description": "Things in a Shopping Mall",
+   "action": "add",
+   "note": "New card (debate): A common urban setting that is not in the deck, with many answers (escalator, food court, trial room, ATM, parking)."
+  },
+  {
+   "id": null,
+   "Description": "Things You See on a Trip to the Northern Areas",
+   "action": "add",
+   "note": "New card (debate): A very common Pakistani trip. The card asks for things seen (jeeps, glaciers, yaks, landslides, KKH), not the places covered by the 'Valleys', 'Lakes' and 'Hill Stations' cards."
+  },
+  {
+   "id": null,
+   "Description": "Things You Find Under the Sofa or Bed",
+   "action": "add",
+   "note": "New card (debate): No similar card in the deck, and it has many everyday answers (remote, coins, socks, chappal, charger, toys, pen, dust)."
+  },
+  {
+   "id": null,
+   "Description": "Things Students Do the Night Before an Exam",
+   "action": "add",
+   "note": "New card (debate): This card is about what students do, while Things in an Exam Hall lists objects in a place, so they don't overlap. It has many relatable answers."
+  },
+  {
+   "id": null,
+   "Description": "Things Children Are Scared Of",
+   "action": "add",
+   "note": "New card (debate): A broad category that is not in the deck yet. Jinn and ghost answers are allowed by the owner."
+  },
+  {
+   "id": null,
+   "Description": "Video Games and Mobile Games",
+   "action": "add",
+   "note": "New card (debate): The owner allows video games, and Board Games and Pakistani Traditional Games are different categories. Many well-known answers (PUBG, Free Fire, Ludo Star, Candy Crush, FIFA, Minecraft, Subway Surfers, Tekken)."
+  },
+  {
+   "id": null,
+   "Description": "Social Media and Messaging Apps",
+   "action": "add",
+   "note": "New card (debate): The owner allows social media, and the answers differ from Pakistani Apps and Websites (WhatsApp, Facebook, Instagram, TikTok, Snapchat, YouTube, Telegram, X, Imo, Signal, LinkedIn)."
+  },
+  {
+   "id": null,
+   "Description": "Things People Do at a Dawat",
+   "action": "add",
+   "note": "New card (debate): No card covers what people do at a dawat; the existing dawat-related cards list objects, places or excuses. Many relatable answers."
+  },
+  {
+   "id": null,
+   "Description": "Things With Zips",
+   "action": "add",
+   "note": "New card (debate): Fits the deck's cards about object features (Handles, Lids, Buttons) and has plenty of answers (bags, jackets, purses, wallets, suitcases, pencil boxes, cushion covers, tents, jeans, hoodies)."
+  },
+  {
+   "id": null,
+   "Description": "Muslim-Majority Countries",
+   "action": "add",
+   "note": "New card (debate): About 50 answers that suit the audience. It is a narrower, harder version of 'Countries', not a copy of it, and no such card exists."
+  },
+  {
+   "id": null,
+   "Description": "Famous Muslim Rulers and Conquerors",
+   "action": "add",
+   "note": "New card (debate): Many well-known, accurate answers (Salahuddin, Muhammad bin Qasim, Tariq bin Ziyad, Mehmed II, Tipu Sultan, the Mughals, Ghaznavi). Nothing in the deck covers this."
+  },
+  {
+   "id": null,
+   "Description": "Places in Pakistan Ending in -abad",
+   "action": "add",
+   "note": "New card (debate): A fresh word-pattern card with plenty of real answers (Islamabad, Faisalabad, Hyderabad, Abbottabad, Jacobabad, Muzaffarabad, Nazimabad...)."
+  },
+  {
+   "id": null,
+   "Description": "English Words Used in Everyday Urdu",
+   "action": "add",
+   "note": "New card (debate): Hundreds of answers everyone knows, and it fits alongside the Punjabi, Pashto and Sindhi Words cards."
+  },
+  {
+   "id": null,
+   "Description": "Desi Nicknames (Ghar Ke Naam)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment. It keeps the fun idea, follows the deck's 'English (Roman Urdu)' title pattern, and does not give away answers in the title."
+  },
+  {
+   "id": null,
+   "Description": "Things Made in a Tandoor",
+   "action": "add",
+   "note": "New card (debate): Grouping by cooking method mixes breads and meats, so the answers differ enough from Bread Types and Types of Kebabs. There are plenty of answers."
+  },
+  {
+   "id": null,
+   "Description": "Things Made of Leather",
+   "action": "add",
+   "note": "New card (debate): Many everyday answers (khussa, belt, wallet, jacket, cricket ball, sofa), and the material is not yet in the deck's 'Things Made of...' set."
+  },
+  {
+   "id": null,
+   "Description": "Places in and Around Makkah and Madinah",
+   "action": "add",
+   "note": "New card (debate): The challenger's amended wording: well-known holy places with many accurate answers (Kaaba, Masjid al-Haram, Masjid an-Nabawi, Safa, Marwa, Mina, Muzdalifah, Arafat, Jamarat, Quba, Qiblatain, Uhud, Jannat al-Baqi, Cave Hira, Cave Thawr). 'In and Around' keeps answers like Arafat, "
+  },
+  {
+   "id": null,
+   "Description": "Things That Come From Animals (Milk, Wool, Honey...)",
+   "action": "add",
+   "note": "New card (debate): An everyday category with plenty of answers (milk, eggs, wool, leather, honey, silk, ghee, dahi, feathers, pearls), and nothing like it is in the deck.; Debate: Bare card was vague; examples steer to products and separate it from Made of Leather and Animals That Lay Eggs."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Mechanic's Workshop",
+   "action": "add",
+   "note": "New card (debate): A relatable local place in the same style as Barber Shop and Petrol Pump, with answers specific to the setting (chhotu, grease, jack, puncture kit, engine oil). Not a duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Forts in Pakistan",
+   "action": "add",
+   "note": "New card (debate): These real forts give plenty of well-known answers: Lahore, Rohtas, Derawar, Ranikot, Baltit, Altit, Attock, Bala Hisar, Kot Diji, Shigar and Umerkot. It takes the place of the narrow archaeological sites card."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do in a Traffic Jam",
+   "action": "add",
+   "note": "New card (debate): A funny, very Pakistani situation with many answers. It differs from the road and car-journey cards, which are about what you see and how you travel."
+  },
+  {
+   "id": null,
+   "Description": "Vegetables That Grow Underground",
+   "action": "add",
+   "note": "New card (debate): Harder than Vegetables but fair, with more than 8 accurate everyday answers (aloo, gajar, mooli, shalgam, adrak, lehsan, pyaz, chukandar, shakarkandi, arvi, mungphali)."
+  },
+  {
+   "id": null,
+   "Description": "Pets People Keep",
+   "action": "add",
+   "note": "New card (debate): Not in the deck (checked all game6 slices); many everyday answers (cat, parrot, kabootar, rabbit, hen, goat, fish, lovebirds, turtle)."
+  },
+  {
+   "id": null,
+   "Description": "Things Made of Rubber",
+   "action": "add",
+   "note": "New card (debate): Completes the 'Made of' series; plenty of answers (tyre, eraser, balloon, chappal, hose pipe, rubber band, gloves); only a slight overlap with 'Things That Are Stretchy'."
+  },
+  {
+   "id": null,
+   "Description": "Places Where You Wait in a Line",
+   "action": "add",
+   "note": "New card (debate): Relatable Pakistani-life category with many answers (NADRA, bank, ATM, petrol pump, passport office, bakery, hospital, bill counter); no duplicate card."
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Climb",
+   "action": "add",
+   "note": "New card (debate): Matches the 'Things You Can Throw/Peel' pattern; easy, with many answers; no duplicate card."
+  },
+  {
+   "id": null,
+   "Description": "Things Customers Say While Bargaining",
+   "action": "add",
+   "note": "New card (debate): The customer-side partner to 'Things Shopkeepers Say'; funny, culturally fitting, with many common phrases."
+  },
+  {
+   "id": null,
+   "Description": "Things That Make You Sneeze",
+   "action": "add",
+   "note": "New card (debate): Light and playable, with well over 8 common answers (dust, kali mirch, pollen, perfume, tarka smoke, cold, feathers); no duplicate card."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Grey",
+   "action": "add",
+   "note": "New card (debate): The deck has eleven colour cards but none for grey, and grey has many everyday answers (pigeon, elephant, cement, ash, smoke, donkey, steel utensils, clouds). No duplicate in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Animals That Lay Eggs",
+   "action": "add",
+   "note": "New card (debate): Not in the deck. It has many answers beyond Birds (snakes, lizards, turtles, fish, frogs, crocodiles, insects), and they are factually sound."
+  },
+  {
+   "id": null,
+   "Description": "Farm Animals",
+   "action": "add",
+   "note": "New card (debate): Goes with 'Wild Animals of Pakistan', and players will know the answers (cow, buffalo, goat, sheep, hen, donkey, horse, camel, duck, bull, ox). Kept the original wording because the amended 'Animals You See in a Village' would overlap 'Things in a Village (Gaon)' (idx 346)."
+  },
+  {
+   "id": null,
+   "Description": "Things With Spots",
+   "action": "add",
+   "note": "New card (debate): A companion to 'Things With Stripes' (idx 297) with no duplicate in the deck. Its answers are well known (leopard, cheetah, giraffe, ladybird, dice, dominoes, dalmatian, chickenpox, polka-dot fabric)."
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Buy for Under 200 Rupees",
+   "action": "add",
+   "note": "New card (debate): A local everyday category that starts inflation arguments: toffee, matchbox, pencil, eraser, sharpener, pakora, roti, small water bottle, balloon, chewing gum. The reason uses the challenger's cleaned-up wording.; Debate: 100 rupees buys very little today; 200 gives more guessable answers."
+  },
+  {
+   "id": null,
+   "Description": "Foods Pakistani Cities Are Famous For (Sohan Halwa, Chapli Kebab...)",
+   "action": "add",
+   "note": "New card (debate): Very local, and players know many pairs (Multan sohan halwa, Peshawar chapli kebab, Sargodha kinnu, Hyderabad rabri, Gujranwala paye, Kasur methi). Not in the deck.; Debate: Original needed a two-part answer (city plus food); this is a single-answer list. Challenger's wording is cleaner; both examples are real city foods (Multan, Peshawar)."
+  },
+  {
+   "id": null,
+   "Description": "Urdu Words Starting With 'Be' (Like Bekaar)",
+   "action": "add",
+   "note": "New card (debate): Many common answers (bewaqoof, besharam, bechain, beimaan, behosh, beghar, bekhabar, besabar, beparwah); no prefix card exists in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Famous Bazaars and Markets in Pakistan",
+   "action": "add",
+   "note": "New card (debate): Widely known places (Anarkali, Liberty, Bohri Bazaar, Saddar, Tariq Road, Raja Bazaar, Qissa Khwani, Jinnah Super); distinct from card 401, which asks for items at a Sunday Bazaar."
+  },
+  {
+   "id": null,
+   "Description": "Cities in Muslim-Majority Countries (Not Pakistan)",
+   "action": "add",
+   "note": "New card (debate): The challenger's amended wording. It gives world cities in a Muslim-world frame (Makkah, Madinah, Istanbul, Cairo, Dubai, Jakarta, Tehran, Baghdad, Samarkand) and sets a clear rule, so it does not overlap Pakistani Cities or card 459, which asks for countries."
+  },
+  {
+   "id": null,
+   "Description": "Places in Pakistan Ending in -pur",
+   "action": "add",
+   "note": "New card (debate): Companion to the -abad card, with many answers (Bahawalpur, Mirpur, Haripur, Khairpur, Shikarpur, Rajanpur, Khanpur, Dipalpur, Jampur, Liaquatpur)."
+  },
+  {
+   "id": null,
+   "Description": "Motorbike Brands in Pakistan",
+   "action": "add",
+   "note": "New card (debate): Familiar to Pakistani players (Honda, Yamaha, Suzuki, United, Road Prince, Unique, Super Power, Hi-Speed, Super Star, Ravi, Kawasaki); card 226 covers cars only."
+  },
+  {
+   "id": null,
+   "Description": "Famous Sportspeople Who Aren't Cricketers (Pakistan or World)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment. It fills the gap next to Cricket Players, and naming the sports helps players recall hockey, squash, tennis, snooker and athletics stars without using up any names.; Debate: Pakistani non-cricketers are too few for most players; widening to world names gives plenty of guessable answers and removes the awkward hint list."
+  },
+  {
+   "id": null,
+   "Description": "Things That Sting or Bite",
+   "action": "add",
+   "note": "New card (debate): Many everyday answers. It asks about a behaviour, so it does not duplicate Insects or Reptiles."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Golden",
+   "action": "add",
+   "note": "New card (debate): Extends the colour series. It is not in the deck and is different from Yellow and Shiny."
+  },
+  {
+   "id": null,
+   "Description": "Famous Inventions (Telephone, Bulb, Printing Press...)",
+   "action": "add",
+   "note": "New card (debate): A broad general-knowledge card with many answers. It is not in the deck.; Debate: Examples set the scope and make answers easy to judge."
+  },
+  {
+   "id": null,
+   "Description": "Famous Muslim Scientists, Doctors and Thinkers of the Past (Like Ibn Sina)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment. Pakistani school textbooks cover these figures (Al-Khwarizmi, Al-Biruni, Jabir bin Hayyan, Ibn al-Haytham, Al-Razi, Al-Zahrawi, Ibn Khaldun, Omar Khayyam). The wider frame and single example leave enough answers, and the card is distinct from Islamic Schola"
+  },
+  {
+   "id": null,
+   "Description": "Words Ending in -Wala (Doodhwala, Chaiwala...)",
+   "action": "add",
+   "note": "New card (debate): Fun Urdu wordplay with many answers. It matches the spirit of 'Words That Rhyme With Chai' and does not duplicate the Kabadi Wala or Pheriwalay cards."
+  },
+  {
+   "id": null,
+   "Description": "Things in a Library",
+   "action": "add",
+   "note": "New card (debate): A familiar place with many answers. It is not in the deck and is different from School Supplies and the classroom cards."
+  },
+  {
+   "id": null,
+   "Description": "Things You Need for Namaz",
+   "action": "add",
+   "note": "New card (debate): Familiar, no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Hajj Rituals and Terms",
+   "action": "add",
+   "note": "New card (debate): Distinct from Umrah/gifts cards."
+  },
+  {
+   "id": null,
+   "Description": "Things That Have Doors",
+   "action": "add",
+   "note": "New card (debate): Many easy answers, no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things That Have Keys",
+   "action": "add",
+   "note": "New card (debate): Easy and fun, no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things That Need Electricity",
+   "action": "add",
+   "note": "New card (debate): Broad, distinct enough from batteries card."
+  },
+  {
+   "id": null,
+   "Description": "Gemstones",
+   "action": "add",
+   "note": "New card (debate): Tightened wording; not in deck (Jewellery Items covers ornaments only)."
+  },
+  {
+   "id": null,
+   "Description": "Metals",
+   "action": "add",
+   "note": "New card (debate): Materials rather than objects, distinct from Things Made of Metal."
+  },
+  {
+   "id": null,
+   "Description": "Countries in Africa",
+   "action": "add",
+   "note": "New card (debate): Distinct continent geography card with a large answer pool."
+  },
+  {
+   "id": null,
+   "Description": "Countries in Europe",
+   "action": "add",
+   "note": "New card (debate): Not in deck, large and well-known pool."
+  },
+  {
+   "id": null,
+   "Description": "Countries in Asia",
+   "action": "add",
+   "note": "New card (debate): Only partly overlaps Muslim-Majority Countries; easy and fair."
+  },
+  {
+   "id": null,
+   "Description": "Islands of the World",
+   "action": "add",
+   "note": "New card (debate): Not in deck; accurate, fun answer pool."
+  },
+  {
+   "id": null,
+   "Description": "Famous Cities Around the World (Not in Pakistan)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment avoids the capital-or-not disputes and overlap with Pakistani Cities."
+  },
+  {
+   "id": null,
+   "Description": "Famous Scientists (Any Time, Any Country)",
+   "action": "add",
+   "note": "New card (debate): Broader than the Muslim-scientists card; people not things (unlike Famous Inventions)."
+  },
+  {
+   "id": null,
+   "Description": "Parts of a Computer or Laptop",
+   "action": "add",
+   "note": "New card (debate): Parts, not whole devices; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Sources of Energy",
+   "action": "add",
+   "note": "New card (debate): Tightened wording; science-flavoured and relatable."
+  },
+  {
+   "id": null,
+   "Description": "Things That Have an Expiry Date",
+   "action": "add",
+   "note": "New card (debate): Relatable, many answers, distinct from fridge card."
+  },
+  {
+   "id": null,
+   "Description": "Sources of Light",
+   "action": "add",
+   "note": "New card (debate): Not in deck; easy and wide pool."
+  },
+  {
+   "id": null,
+   "Description": "Things in a Museum",
+   "action": "add",
+   "note": "New card (debate): Venue card in the style of Zoo/Library/Bank; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things on a Ship or Boat",
+   "action": "add",
+   "note": "New card (debate): Not in deck; clear answer pool."
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Write On",
+   "action": "add",
+   "note": "New card (debate): Amended to avoid overlap with School/Office Supplies; livelier pool."
+  },
+  {
+   "id": null,
+   "Description": "Types of Shops and Stores",
+   "action": "add",
+   "note": "New card (debate): Deck has specific shops but not shop types; big pool."
+  },
+  {
+   "id": null,
+   "Description": "Types of Buildings",
+   "action": "add",
+   "note": "New card (debate): Plain, fully playable, not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Find at a Dentist's Clinic",
+   "action": "add",
+   "note": "New card (debate): Funny relatable venue card, not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Deserts (Pakistan or Anywhere in the World)",
+   "action": "add",
+   "note": "New card (debate): Amended to widen the pool, mirrors the Famous Beaches card; distinct from Things in a Desert."
+  },
+  {
+   "id": null,
+   "Description": "Vitamins, Minerals and Nutrients",
+   "action": "add",
+   "note": "New card (debate): Uncontroversial school-science staple, not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Hobbies",
+   "action": "add",
+   "note": "New card (debate): Wholesome, universal, wide pool; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Empires and Ancient Civilisations",
+   "action": "add",
+   "note": "New card (debate): General history with proud Muslim answers (Ottoman, Mughal, Abbasid); not a duplicate of Muslim Rulers."
+  },
+  {
+   "id": null,
+   "Description": "Parts of a Plant or Tree",
+   "action": "add",
+   "note": "New card (debate): School-general parts card, same format as Car Parts."
+  },
+  {
+   "id": null,
+   "Description": "Things You Read",
+   "action": "add",
+   "note": "New card (debate): Fun, universal, includes Quran; not covered by Book Genres or Library."
+  },
+  {
+   "id": null,
+   "Description": "Parts of a Bicycle",
+   "action": "add",
+   "note": "New card (debate): Everyone knows these; mirrors Car Parts, not a duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Blessings We Take for Granted",
+   "action": "add",
+   "note": "New card (debate): Shukr theme with easy answers (air, water, sight, health, sleep, rain). No similar card in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things Money Can't Buy",
+   "action": "add",
+   "note": "New card (debate): Anti-consumerist, many guessable answers, not preachy. No duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Be Kind to Your Parents",
+   "action": "add",
+   "note": "New card (debate): Birr al-walidayn; relatable, many answers. Not covered by Family Relations or Things Ammi Says."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Keep Ties With Relatives (Sila Rehmi)",
+   "action": "add",
+   "note": "New card (debate): Duty to relatives over individualism; practical answers; different frame from Questions Relatives Ask."
+  },
+  {
+   "id": null,
+   "Description": "Things You Share With Neighbours",
+   "action": "remove",
+   "note": "Debate: Near-duplicate of live card 'Ways to Be Kind to Your Neighbours (Salam, Sharing Food, Helping...)' (action add in game6.json, so still live). Deck has four neighbour cards, so removing one is safe."
+  },
+  {
+   "id": null,
+   "Description": "Things We Waste (Israf)",
+   "action": "add",
+   "note": "New card (debate): Anti-waste theme; plenty of everyday answers; the parenthetical matches the deck's style, as in Good Deeds (Nekiyan)."
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Give in Charity (Sadaqah)",
+   "action": "add",
+   "note": "New card (debate): Sadaqah theme; accepted with the challenger's reframing to tangible items (food, clothes, water, books, blankets, medicine, school fees), which keeps it distinct from Good Deeds."
+  },
+  {
+   "id": null,
+   "Description": "Things That Test Your Patience",
+   "action": "add",
+   "note": "New card (debate): Sabr theme; used the challenger's version without the Sabr tag to avoid sounding like a lecture. Situations are relatable and not duplicated by the traffic or queue cards."
+  },
+  {
+   "id": null,
+   "Description": "Good Character Traits (Akhlaq)",
+   "action": "add",
+   "note": "New card (debate): Character over appearance; easy, many answers, no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Good Manners (Adab) Children Are Taught",
+   "action": "add",
+   "note": "New card (debate): Family as foundation; the challenger's shorter wording is better. Concrete, playable answers (salam, right hand, respect elders, knock, shukriya)."
+  },
+  {
+   "id": null,
+   "Description": "Foods and Drinks Mentioned in the Quran",
+   "action": "add",
+   "note": "New card (debate): Quran-based and accurate with the challenger's amended set (dates, grapes, figs, olives, pomegranates, honey, milk, onions, lentils, cucumbers, fish, quail, bread). Barley and garlic are excluded as unsafe or disputed. Distinct from the animals card."
+  },
+  {
+   "id": null,
+   "Description": "Foods the Prophet ﷺ Ate or Recommended",
+   "action": "add",
+   "note": "New card (debate): Well-attested hadith foods (dates, milk, honey, barley, olive oil, vinegar, pumpkin, watermelon, cucumber, black seed). Not in the deck and makes no fiqh claims."
+  },
+  {
+   "id": null,
+   "Description": "Famous Muslim Women in History",
+   "action": "add",
+   "note": "New card (debate): Pride in Muslim history; all named women are real and well established. Enough answers (Khadijah, Aisha, Fatimah, Sumayyah, Hafsa, Zainab, Fatima al-Fihri, Razia Sultana, Fatima Jinnah, Rabia Basri). Not a duplicate of the Sahaba card."
+  },
+  {
+   "id": null,
+   "Description": "Great Cities of Muslim History",
+   "action": "add",
+   "note": "New card (debate): History pride with easy answers for Pakistani players (Makkah, Madinah, Baghdad, Cordoba, Cairo, Damascus, Istanbul, Samarkand, Delhi, Lahore). Distinct from the modern Muslim-majority cities card."
+  },
+  {
+   "id": null,
+   "Description": "English Words That Came From Arabic (Sugar, Coffee, Cotton...)",
+   "action": "add",
+   "note": "New card (debate): Muslim contributions, checkable. Safe answers: algebra, sugar, cotton, coffee, zero, sofa, mattress, lemon, magazine, admiral, giraffe, safari, candy, jar, tariff. Alcohol and assassin are excluded. Not a duplicate of English Words Used in Everyday Urdu.; Debate: Examples make the category playable. The challenger's amendment avoids repeating Algebra, which is the example on car"
+  },
+  {
+   "id": null,
+   "Description": "Things Pakistan Inherited From British Rule",
+   "action": "add",
+   "note": "New card (debate): Colonial history at the level of systems and objects (railways, English, courts, civil service, cantonments, clock towers, Mall Roads, canals). The challenger's framing is clearer than 'left behind'. No people are insulted."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Save Money",
+   "action": "add",
+   "note": "New card (debate): Frugality and anti-waste; practical, relatable answers; no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Repair Instead of Replacing",
+   "action": "add",
+   "note": "New card (debate): Anti-disposable culture; many everyday answers (shoes, phone, watch, umbrella, cycle, fan). Distinct from Things Pakistanis Reuse."
+  },
+  {
+   "id": null,
+   "Description": "Fun Things That Cost Nothing",
+   "action": "add",
+   "note": "New card (debate): Happiness without spending; the zero-cost rule keeps it distinct from Things You Do on a Day Off and Things You Take on a Picnic."
+  },
+  {
+   "id": null,
+   "Description": "Things Everyone Rushes to Buy in a Sale",
+   "action": "add",
+   "note": "New card (debate): Affectionate critique of sale-season frenzy; relatable and fun; no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things People Show Off Online",
+   "action": "add",
+   "note": "New card (debate): Habit-level critique of status culture with no individuals named; easy answers; different from the Social Media Apps card."
+  },
+  {
+   "id": null,
+   "Description": "Reasons People Borrow Money",
+   "action": "add",
+   "note": "New card (debate): Debt awareness without fatwa claims (the challenger's neutral wording). Relatable answers (weddings, house, car, school fees, medical bills). Distinct from Excuses for Not Lending Someone Money."
+  },
+  {
+   "id": null,
+   "Description": "Ways We Waste Time",
+   "action": "add",
+   "note": "New card (debate): Time as an amanah; relatable, many answers (scrolling, gaming, gossip, oversleeping). Only slight overlap with the waste card."
+  },
+  {
+   "id": null,
+   "Description": "People You Owe Kindness and Duty To",
+   "action": "add",
+   "note": "New card (debate): Duties over individualism, using the simpler wording instead of 'Huqooq'. Easy people-based answers. It is the one broad duty card, so the similar help-people card was dropped."
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Make at Home Instead of Buying",
+   "action": "add",
+   "note": "New card (debate): Anti-consumerist, practical and fun; many easy answers (dahi, achar, chutney, lassi, roti, jam, ghee, kulfi). Not a duplicate of Gharelu Totkay or the dish cards."
+  },
+  {
+   "id": null,
+   "Description": "Animals That Live in Cold Places",
+   "action": "add",
+   "note": "New card (debate): No cold-climate animal card in the deck; many easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Animals That Work for Humans",
+   "action": "add",
+   "note": "New card (debate): Fresh angle versus Farm Animals; easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Animal Homes (Nest, Den, Burrow, Hive...)",
+   "action": "add",
+   "note": "New card (debate): Not in the deck; plenty of answers (avoid sty).; Debate: Examples clarify players name the home."
+  },
+  {
+   "id": null,
+   "Description": "Animals That Live in Trees",
+   "action": "add",
+   "note": "New card (debate): Fresh habitat angle."
+  },
+  {
+   "id": null,
+   "Description": "Foods Animals Eat (Grass, Bones, Nectar, Seeds...)",
+   "action": "add",
+   "note": "New card (debate): Easy, fun, not in the deck.; Debate: Examples clarify players name foods."
+  },
+  {
+   "id": null,
+   "Description": "Things You Boil",
+   "action": "add",
+   "note": "New card (debate): Not covered by Cooking Methods; easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Things You Eat Raw",
+   "action": "add",
+   "note": "New card (debate): Fresh food angle, no existing card."
+  },
+  {
+   "id": null,
+   "Description": "Things You Hang on a Wall",
+   "action": "add",
+   "note": "New card (debate): Home card with many answers, not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Wash",
+   "action": "add",
+   "note": "New card (debate): Everyday life; distinct from chores/cleaning supplies."
+  },
+  {
+   "id": null,
+   "Description": "Things You Use to Measure",
+   "action": "add",
+   "note": "New card (debate): Instruments, distinct from Units of Measurement."
+  },
+  {
+   "id": null,
+   "Description": "Things People Say When You Ask for Directions",
+   "action": "add",
+   "note": "New card (debate): Relatable travel humour, no existing card."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Motorway Rest Area",
+   "action": "add",
+   "note": "New card (debate): Local travel, distinct from petrol pump and bus adda."
+  },
+  {
+   "id": null,
+   "Description": "Things You Eat With Chai",
+   "action": "add",
+   "note": "New card (debate): Pairing angle not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Eat With Roti or Paratha",
+   "action": "add",
+   "note": "New card (debate): Many easy answers; distinct from chutneys and paratha types."
+  },
+  {
+   "id": null,
+   "Description": "Things Kept in a Store Room",
+   "action": "add",
+   "note": "New card (debate): Challenger's simpler title adopted; fresh room-based card."
+  },
+  {
+   "id": null,
+   "Description": "Things That Happen at a School Assembly",
+   "action": "add",
+   "note": "New card (debate): Local school life, no existing card."
+  },
+  {
+   "id": null,
+   "Description": "Animals Found in Urdu Muhavray and Kahawatein",
+   "action": "add",
+   "note": "New card (debate): Distinct from the muhavray card since answers are animals."
+  },
+  {
+   "id": null,
+   "Description": "Things We Do Before and After a Meal",
+   "action": "add",
+   "note": "New card (debate): Worldview adab and shukr; meal-focused, playable."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Use Leftover Food",
+   "action": "add",
+   "note": "New card (debate): Anti-israf worldview, practical and fun."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Be Kind to Animals",
+   "action": "add",
+   "note": "New card (debate): Well-established worldview theme with easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Questions to Ask Before Buying Something",
+   "action": "remove",
+   "note": "Debate: Abstract and open-ended; no clear set of known items to name quickly."
+  },
+  {
+   "id": null,
+   "Description": "Things an Honest Shopkeeper Does",
+   "action": "remove",
+   "note": "Debate: Subjective with few concrete answers; 'Things Shopkeepers Say' is better."
+  },
+  {
+   "id": null,
+   "Description": "Animals With Horns",
+   "action": "add",
+   "note": "New card (debate): General animals gap; markhor links to Pakistan."
+  },
+  {
+   "id": null,
+   "Description": "Animals That Can Swim",
+   "action": "add",
+   "note": "New card (debate): Includes land animals, so distinct from Sea Creatures."
+  },
+  {
+   "id": null,
+   "Description": "Things You See From a Train Window",
+   "action": "add",
+   "note": "New card (debate): Fresh local travel card, distinct from railway station."
+  },
+  {
+   "id": null,
+   "Description": "Things Kids Do During Summer Holidays",
+   "action": "add",
+   "note": "New card (debate): Local everyday and school angle, not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things Parents Sacrifice for Their Children",
+   "action": "add",
+   "note": "New card (debate): Worldview duty to parents; affectionate and distinct from Ways to Be Kind to Your Parents."
+  },
+  {
+   "id": null,
+   "Description": "Bones in the Human Body",
+   "action": "add",
+   "note": "New card (debate): Not in deck; only generic Body Parts exists. Many well-known answers."
+  },
+  {
+   "id": null,
+   "Description": "Organs Inside the Body",
+   "action": "add",
+   "note": "New card (debate): Distinct from Body Parts; plentiful easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Things Your Body Does Without Being Told (Blinking, Sneezing...)",
+   "action": "add",
+   "note": "New card (debate): Fresh body angle, no duplicate, many easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Things Your Body Does When You Are Nervous",
+   "action": "add",
+   "note": "New card (debate): Relatable and funny, no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things You Take or Do When You Have a Cold or Flu",
+   "action": "add",
+   "note": "New card (debate): Challenger's cleaner cold/flu framing; distinct from Totkay and Illnesses in everyday-life angle."
+  },
+  {
+   "id": null,
+   "Description": "Branches of Science and Study (Physics, Biology...)",
+   "action": "add",
+   "note": "New card (debate): Science gap; not covered by School Subjects or Science Lab."
+  },
+  {
+   "id": null,
+   "Description": "Things That Dissolve in Water",
+   "action": "add",
+   "note": "New card (debate): Easy science card with kitchen answers; no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things We Get From Mines or Digging (Coal, Salt...)",
+   "action": "add",
+   "note": "New card (debate): Clearer wording than original; Thar coal and Khewra salt local angle."
+  },
+  {
+   "id": null,
+   "Description": "Natural Sources of Water",
+   "action": "add",
+   "note": "New card (debate): Nature gap, easy, links to gratitude."
+  },
+  {
+   "id": null,
+   "Description": "Meat-Eating Animals (Carnivores)",
+   "action": "add",
+   "note": "New card (debate): Clearer title from challenger; nature gap."
+  },
+  {
+   "id": null,
+   "Description": "Animals That Come Out at Night",
+   "action": "add",
+   "note": "New card (debate): Nature gap, fun, well known answers."
+  },
+  {
+   "id": null,
+   "Description": "Famous Explorers and Travellers (Ibn Battuta, Marco Polo...)",
+   "action": "add",
+   "note": "New card (debate): History gap, accurate, mixes Muslim and world travellers."
+  },
+  {
+   "id": null,
+   "Description": "Buildings and Gardens Built by the Mughals (Taj Mahal, Shalimar Bagh...)",
+   "action": "add",
+   "note": "New card (debate): Widened Mughal framing avoids simply copying Forts/Monuments cards."
+  },
+  {
+   "id": null,
+   "Description": "Muslim Empires and Dynasties (Umayyad, Ottoman, Mughal...)",
+   "action": "add",
+   "note": "New card (debate): Neutral dynasty framing; worldview history, distinct from rulers list."
+  },
+  {
+   "id": null,
+   "Description": "Things That Muslim Scholars Gave the World (Algebra, Astrolabe...)",
+   "action": "add",
+   "note": "New card (debate): More concrete answers; accurate worldview pride."
+  },
+  {
+   "id": null,
+   "Description": "Ways People Sent Messages Before Mobile Phones",
+   "action": "add",
+   "note": "New card (debate): History of daily life, not in deck, many answers."
+  },
+  {
+   "id": null,
+   "Description": "Things Our Grandparents Used That Kids Have Never Seen",
+   "action": "add",
+   "note": "New card (debate): Local nostalgia, plenty of answers, no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Nations and Peoples Mentioned in the Quran (Aad, Thamud, Bani Israel...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's wording avoids story-vs-people confusion; accurate worldview card.; Debate: Proposer's idx 596 was wrong; the card is 595. 'Peoples' alone reads oddly, and 'Peoples' is more accurate than 'Tribes' for Bani Israel."
+  },
+  {
+   "id": null,
+   "Description": "Signs of Allah in Nature (Rain, Stars, Mountains...)",
+   "action": "add",
+   "note": "New card (debate): Worldview and nature combined, playable and not preachy."
+  },
+  {
+   "id": null,
+   "Description": "Things You Borrow and Must Return",
+   "action": "add",
+   "note": "New card (debate): Concrete, relatable amanat ethics without lecturing."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Calm Down When You Are Angry",
+   "action": "add",
+   "note": "New card (debate): Practical ethics card avoiding disputed rulings; no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Bad Habits of the Tongue (Jhoot, Gheebat, Taana...)",
+   "action": "add",
+   "note": "New card (debate): Lighter framing than 'Sins'; fresh akhlaq angle."
+  },
+  {
+   "id": null,
+   "Description": "Things That Annoy Neighbours",
+   "action": "add",
+   "note": "New card (debate): Affectionate local humour, distinct from Things You Share With Neighbours."
+  },
+  {
+   "id": null,
+   "Description": "Ancient Sites and Ruins (Mohenjo-daro, Pyramids...)",
+   "action": "add",
+   "note": "New card (debate): History gap; no ruins card in deck; Taxila, Harappa, Petra etc. well known."
+  },
+  {
+   "id": null,
+   "Description": "Things That Happen to Your Body as You Get Older",
+   "action": "add",
+   "note": "New card (debate): Human body plus respect for elders; many easy answers, no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Extinct and Prehistoric Animals",
+   "action": "add",
+   "note": "New card (debate): Nature/science gap; dinosaurs, mammoth, dodo are widely known."
+  },
+  {
+   "id": null,
+   "Description": "Things You Hear in an Office Meeting",
+   "action": "add",
+   "note": "New card (debate): No meeting-talk card in deck; many easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Questions Asked in a Job Interview",
+   "action": "add",
+   "note": "New card (debate): Universal work situation, not in deck, many guessable answers."
+  },
+  {
+   "id": null,
+   "Description": "Jobs That Start Very Early in the Morning",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment avoids Fajr-time disputes; distinct from Professions."
+  },
+  {
+   "id": null,
+   "Description": "Monthly Household Bills and Expenses",
+   "action": "add",
+   "note": "New card (debate): Real money gap, very relatable, many answers."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Pay for Something (Cash, Card, JazzCash, Easypaisa...)",
+   "action": "add",
+   "note": "New card (debate): No payment-methods card; local and global answers.; Debate: Local examples make the scope clear and guessable."
+  },
+  {
+   "id": null,
+   "Description": "Traditional Clothes of the Muslim World (Thobe, Abaya...)",
+   "action": "add",
+   "note": "New card (debate): Wider Muslim world angle; distinct from Traditional Pakistani Clothes."
+  },
+  {
+   "id": null,
+   "Description": "Dishes of the Arab World and Turkey",
+   "action": "add",
+   "note": "New card (debate): Deck has only Pakistani dishes; well-known halal answers."
+  },
+  {
+   "id": null,
+   "Description": "Things Sent in a Family WhatsApp Group",
+   "action": "add",
+   "note": "New card (debate): Fresh family and social-media angle, funny and playable."
+  },
+  {
+   "id": null,
+   "Description": "Topics Uncles Argue About",
+   "action": "add",
+   "note": "New card (debate): Affectionate family humour; no uncle card exists; politics and cricket allowed."
+  },
+  {
+   "id": null,
+   "Description": "Things Kids Spend Eidi On",
+   "action": "add",
+   "note": "New card (debate): Local family card distinct from Eid activities and Chand Raat cards."
+  },
+  {
+   "id": null,
+   "Description": "Things You Find in a Mohalla (Neighbourhood)",
+   "action": "add",
+   "note": "New card (debate): Community gap; many everyday answers."
+  },
+  {
+   "id": null,
+   "Description": "Ways People Travel Around Pakistani Cities",
+   "action": "add",
+   "note": "New card (debate): Challenger's rewording avoids a Vehicles duplicate; fresh local-life card."
+  },
+  {
+   "id": null,
+   "Description": "Things People Buy on Qist (Instalments)",
+   "action": "add",
+   "note": "New card (debate): Pakistani money life; amended wording is cleaner."
+  },
+  {
+   "id": null,
+   "Description": "Islamic Terms for Giving (Zakat, Sadaqah, Fitrana...)",
+   "action": "add",
+   "note": "New card (debate): Worldview on giving; amended to well-established terms and avoids aqiqah/kaffara fiqh disputes."
+  },
+  {
+   "id": null,
+   "Description": "Things Families Save Up For",
+   "action": "add",
+   "note": "New card (debate): Worldview and money; distinct from Ways to Save Money and Reasons People Borrow Money."
+  },
+  {
+   "id": null,
+   "Description": "Things a Hajj Pilgrim Packs",
+   "action": "add",
+   "note": "New card (debate): Allowed worship area; well-known answers; distinct from Umrah sightings and gifts."
+  },
+  {
+   "id": null,
+   "Description": "Countries Where Pakistanis Work or Study Abroad",
+   "action": "add",
+   "note": "New card (debate): Fresh family and money angle; many well-known answers."
+  },
+  {
+   "id": null,
+   "Description": "Things Traded Along the Silk Road (Silk, Spices, Tea...)",
+   "action": "add",
+   "note": "New card (debate): General history with Muslim-world trade link; guessable goods; not in deck.; Debate: Corrected idx (622 is Relatives Abroad). Hints make the history card playable."
+  },
+  {
+   "id": null,
+   "Description": "Things Relatives Abroad Bring or Send Home",
+   "action": "add",
+   "note": "New card (debate): Family and community, very relatable; differs from Umrah gifts."
+  },
+  {
+   "id": null,
+   "Description": "Things You Buy Before Ramadan Starts",
+   "action": "add",
+   "note": "New card (debate): Money and community, local; distinct from Things We Do in Ramadan and Iftar Foods."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Crunchy",
+   "action": "add",
+   "note": "New card (debate): Not in deck, many easy local answers, fits the texture run."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Slippery",
+   "action": "add",
+   "note": "New card (debate): Not in deck, easy answers, distinct from Wet/Smooth."
+  },
+  {
+   "id": null,
+   "Description": "Things Made of Stone (Pathar)",
+   "action": "add",
+   "note": "New card (debate): Challenger's narrower amendment accepted: single clear material completing the Made-of series; avoids wrong tandoor/mazar examples and construction overlap."
+  },
+  {
+   "id": null,
+   "Description": "Things in a Sehan (Courtyard)",
+   "action": "add",
+   "note": "New card (debate): Familiar local setting, many answers; sehan only appears as an answer elsewhere, not as a category."
+  },
+  {
+   "id": null,
+   "Description": "Things You Fill In on a Form",
+   "action": "add",
+   "note": "New card (debate): Clear fail point, familiar bureaucracy theme, 8+ answers."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do With Your Hands",
+   "action": "add",
+   "note": "New card (debate): Broad, easy, forgiving; no equivalent in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Hang on a Clothesline",
+   "action": "add",
+   "note": "New card (debate): Many easy everyday answers; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things Sold by the Dozen",
+   "action": "add",
+   "note": "New card (debate): Very Pakistani, many answers; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things Sold by the Kilo",
+   "action": "add",
+   "note": "New card (debate): Everyday bazaar category with many answers; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do With Your Mouth",
+   "action": "add",
+   "note": "New card (debate): Fun, wide open, pairs with the Hands card; clean."
+  },
+  {
+   "id": null,
+   "Description": "Things You See in the Sky",
+   "action": "add",
+   "note": "New card (debate): Easy with many answers; distinct from Things That Fly."
+  },
+  {
+   "id": null,
+   "Description": "Things That Come in Bottles",
+   "action": "add",
+   "note": "New card (debate): Many everyday answers; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Squeeze",
+   "action": "add",
+   "note": "New card (debate): Playful with many answers; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things That Come in Packets",
+   "action": "add",
+   "note": "New card (debate): Everyday items, clean wording; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Put Into a Sandwich or Roll",
+   "action": "add",
+   "note": "New card (debate): Local-twist food card with many answers; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Pour",
+   "action": "add",
+   "note": "New card (debate): Many easy answers, no duplicate in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Chew",
+   "action": "add",
+   "note": "New card (debate): Paan, gum, supari, gannay, saunf, toffee and similar. Clean, and not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Blow",
+   "action": "add",
+   "note": "New card (debate): Balloon, candle, whistle, bubbles, horn, shehnai. Easy, and not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Tie",
+   "action": "add",
+   "note": "New card (debate): Shoelaces, naara, dupatta, turban, rope and more. Has a local frame, and not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Stir or Mix",
+   "action": "add",
+   "note": "New card (debate): Chai, daal, halwa, batter, lassi, paint. Does not duplicate the cooking cards."
+  },
+  {
+   "id": null,
+   "Description": "Things You Cut",
+   "action": "add",
+   "note": "New card (debate): Very guessable, and not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Push or Pull",
+   "action": "add",
+   "note": "New card (debate): Door, thela, trolley, rope, drawer, cart. Everyday, and not a duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do With Your Feet",
+   "action": "add",
+   "note": "New card (debate): Walk, run, kick, jump, pedal, swim. Mirrors the existing Hands card, and not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things Mentioned About Jannah in the Quran (Gardens, Rivers, Fruits...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's wording; Quran-based, many answers, avoids disputes."
+  },
+  {
+   "id": null,
+   "Description": "Winter Clothes (Sweater, Shawl, Muffler...)",
+   "action": "add",
+   "note": "New card (debate): Many everyday answers; drops khussa and accessories to stay distinct."
+  },
+  {
+   "id": null,
+   "Description": "Urdu Words We Say When Surprised (Hai Allah, Arre, Wah...)",
+   "action": "add",
+   "note": "New card (debate): Clear, local, clean scope."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Say Hello in Different Languages (Salam, Bonjour, Hola...)",
+   "action": "add",
+   "note": "New card (debate): Many well-known answers; not a duplicate of Languages.; Debate: Corrected idx (651 is Mountain Passes). Example hints clarify the card."
+  },
+  {
+   "id": null,
+   "Description": "Mountain Passes of Pakistan (Khyber, Bolan, Khunjerab...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's narrowed version; passes alone have enough known answers."
+  },
+  {
+   "id": null,
+   "Description": "Tea Brands in Pakistan",
+   "action": "add",
+   "note": "New card (debate): Brands are not the same as the types in Tea Varieties; many everyday answers."
+  },
+  {
+   "id": null,
+   "Description": "Masala, Cooking Oil and Ghee Brands (National, Shan, Dalda...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's widened version gives 10+ answers and is distinct from the Spice Mixes card.; Debate: Examples make the mixed three-part category clear; real Pakistani brands; card is live in the slice."
+  },
+  {
+   "id": null,
+   "Description": "Milk and Dairy Brands in Pakistan",
+   "action": "add",
+   "note": "New card (debate): Brands differ from Milk Products and Dishes Made With Doodh; familiar to everyone."
+  },
+  {
+   "id": null,
+   "Description": "Home Appliance Brands",
+   "action": "add",
+   "note": "New card (debate): Makers differ from Kitchen Appliances; many known answers."
+  },
+  {
+   "id": null,
+   "Description": "Mobile Networks and Internet Providers in Pakistan",
+   "action": "add",
+   "note": "New card (debate): Adding ISPs fixes the narrowness of the removed networks-only card."
+  },
+  {
+   "id": null,
+   "Description": "Airlines (Pakistani or International)",
+   "action": "add",
+   "note": "New card (debate): Adding international airlines fixes the narrowness of the removed Pakistani Airlines card."
+  },
+  {
+   "id": null,
+   "Description": "Courier and Delivery Services in Pakistan",
+   "action": "add",
+   "note": "New card (debate): Familiar from online shopping; no similar card in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Pakistani Surnames",
+   "action": "add",
+   "note": "New card (debate): Challenger's version drops 'Castes' to avoid a biradari argument and drops answer-giving examples; first-name cards do not cover this."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Flat",
+   "action": "add",
+   "note": "New card (debate): Many easy everyday answers; no flat-property card exists."
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Fish (Machli)",
+   "action": "add",
+   "note": "New card (debate): Fills a gap beside Fish Types; enough well-known answers (fry, tikka, curry, pakoray, fingers, biryani)."
+  },
+  {
+   "id": null,
+   "Description": "Blessed Days and Nights in Islam (Jummah, Shab-e-Qadr, Arafah...)",
+   "action": "add",
+   "note": "New card (debate): Accurate Islamic card with many familiar answers, distinct from Public Holidays."
+  },
+  {
+   "id": null,
+   "Description": "Things Bus Conductors Say",
+   "action": "add",
+   "note": "New card (debate): Local, easy answers, not a duplicate of the Bus Adda place card."
+  },
+  {
+   "id": null,
+   "Description": "Places Where You Must Stay Quiet",
+   "action": "add",
+   "note": "New card (debate): Broad easy answers, not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things With Strings or Dori (Kite, Tasbeeh, Shoelaces...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment avoids the redundant 'Strings or Dori' and matches the deck's English (Urdu) style.; Debate: Corrected idx (666 is the saag dishes). Hints steer away from the obvious musical-instrument answers.; Debate: Removes the awkward double bracket; harmless redundancy."
+  },
+  {
+   "id": null,
+   "Description": "Dishes Made With Palak, Methi or Saag",
+   "action": "add",
+   "note": "New card (debate): Fills a greens gap; many well-known answers."
+  },
+  {
+   "id": null,
+   "Description": "Things Your Doctor Tells You",
+   "action": "add",
+   "note": "New card (debate): Relatable, distinct from Types of Doctors."
+  },
+  {
+   "id": null,
+   "Description": "Things That Make You Cry",
+   "action": "add",
+   "note": "New card (debate): Easy varied answers, not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things That Make You Sleepy",
+   "action": "add",
+   "note": "New card (debate): Relatable and distinct from 'Things You Do Before Going to Sleep'."
+  },
+  {
+   "id": null,
+   "Description": "Things Cooked in a Karahi",
+   "action": "add",
+   "note": "New card (debate): Challenger's wording lets halwa, jalebi and pakoray count and avoids a 'Dishes' mismatch."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do While Waiting for Someone",
+   "action": "add",
+   "note": "New card (debate): Activity-based, distinct from the place-based 'Places Where You Wait in a Line'."
+  },
+  {
+   "id": null,
+   "Description": "Great Poets of the Muslim World (Rumi, Hafiz, Ghalib, Saadi...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amended version; distinct from Pakistani Poets and avoids Iqbal overlap."
+  },
+  {
+   "id": null,
+   "Description": "Parts of a Shirt or Kurta (Collar, Sleeve, Button...)",
+   "action": "add",
+   "note": "New card (debate): Not in deck; 10+ easy answers; fits parts-of cards."
+  },
+  {
+   "id": null,
+   "Description": "Features and Apps on a Smartphone (Camera, Torch, Calculator...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amended heading matches the examples; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Types of Bags (Backpack, Handbag, Suitcase...)",
+   "action": "add",
+   "note": "New card (debate): Not covered by the handbag, school bag or accessories cards; many answers."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Stay Healthy (Walk, Sleep Early, Drink Water...)",
+   "action": "add",
+   "note": "New card (debate): Not in deck; easy answers for everyone."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Be Kind to Your Neighbours (Salam, Sharing Food, Helping...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amended wording matches the deck pattern; asks for conduct, distinct from the share and annoy neighbour cards."
+  },
+  {
+   "id": null,
+   "Description": "Foods People Eat at Sehri (Paratha, Anda, Dahi...)",
+   "action": "add",
+   "note": "New card (debate): Distinct, relatable Ramadan card; not in the deck, and Iftar Foods does not cover it."
+  },
+  {
+   "id": null,
+   "Description": "Subjects Studied in a Madrasa (Tajweed, Hadith, Fiqh...)",
+   "action": "add",
+   "note": "New card (debate): Islamic-knowledge card with accurate, well-known answers; not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Gift Ideas for Eid or a Wedding (Suit Piece, Perfume, Mithai Box...)",
+   "action": "add",
+   "note": "New card (debate): Broad, relatable card; answers are distinct from the Umrah gifts and Eidi cards."
+  },
+  {
+   "id": null,
+   "Description": "Types of Khajoor (Ajwa, Mabroom, Sukkari...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment: naming Khajoor first avoids confusion with calendar dates. Many known varieties and familiar at Iftar. Not in the deck.; Debate: Challenger's amendment: single bracket, no double parentheses, and no calendar-date confusion."
+  },
+  {
+   "id": null,
+   "Description": "Pakistani Ethnic Groups and Communities",
+   "action": "add",
+   "note": "New card (debate): Many well-known answers (Punjabi, Pashtun, Sindhi, Baloch, Saraiki, Muhajir, Kashmiri, Hazara, Gujjar, Kalash, Brahui, Balti). Respectful and not a duplicate, because the Provinces card was removed as too narrow."
+  },
+  {
+   "id": null,
+   "Description": "Pakistan Cricket Captains",
+   "action": "add",
+   "note": "New card (debate): Well over 15 checkable answers (Kardar, Imran, Miandad, Wasim, Waqar, Inzamam, Younis, Misbah, Babar...). It has a clear frame and is a narrower list than Cricket Players. Players are sportsmen, so the content rules are not touched."
+  },
+  {
+   "id": null,
+   "Description": "Types of Pakoray",
+   "action": "add",
+   "note": "New card (debate): More than 8 easy answers (aloo, pyaaz, palak, mirch, gobi, baingan, bread, chicken, fish). Relatable at Iftar and not a duplicate of the Iftar Foods or Snacks cards."
+  },
+  {
+   "id": null,
+   "Description": "Sharbat and Cooling Summer Drinks (Rooh Afza, Sandal, Bael...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment: the frame is limited to sharbat and cooling drinks, so it stays distinct from Pakistani Beverages. Many answers (kewra, falsa, imli, tukhmalanga, kanji, shikanji)."
+  },
+  {
+   "id": null,
+   "Description": "Names and Titles of the Prophet ﷺ (Mustafa, Ahmad, Rasulullah...)",
+   "action": "add",
+   "note": "New card (debate): Accurate, respectful and well established, with 10+ answers familiar from naats. It does not depict the Prophet and does not duplicate the Names of Allah or Sahaba cards."
+  },
+  {
+   "id": null,
+   "Description": "Winter Fruits (Kinnow, Malta, Amrood, Anar...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment: one clear seasonal frame instead of mixing citrus and winter fruits. Many local answers; a useful subset of the generic Fruits card."
+  },
+  {
+   "id": null,
+   "Description": "Types of Biryani and Pulao",
+   "action": "add",
+   "note": "New card (debate): Many popular answers (Sindhi, Bombay, Memoni, Kabuli, Yakhni, Tehri, beef, chicken, egg, aloo). A sub-type list, distinct from Rice Dishes and Things That Go in Biryani."
+  },
+  {
+   "id": null,
+   "Description": "Things Pakistan Is Famous For (Mangoes, K2, Cricket...)",
+   "action": "add",
+   "note": "New card (debate): Broad, easy, patriotic category with many answers; no equivalent in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Chips and Packaged Snack Brands (Kurkure, Lays, Slanty...)",
+   "action": "add",
+   "note": "New card (debate): Well-known brands; distinct from Pakistani Snacks (dishes) and Biscuit Brands."
+  },
+  {
+   "id": null,
+   "Description": "Packaged Juice Brands (Shezan, Slice, Nestle Fruita Vitals...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment: Pakola is a soda, so narrowed to packaged juices with accurate examples."
+  },
+  {
+   "id": null,
+   "Description": "Things Rickshaw Drivers Say",
+   "action": "add",
+   "note": "New card (debate): Fun local category consistent with the Bus Conductors and Shopkeepers cards."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Sabzi Mandi (Vegetable Market)",
+   "action": "add",
+   "note": "New card (debate): Familiar everyday place with many answers; only mild overlap with other market cards."
+  },
+  {
+   "id": null,
+   "Description": "Things Kept in Dadi's Sandooq (Old Trunk)",
+   "action": "add",
+   "note": "New card (debate): Challenger's tighter wording; nostalgic desi category distinct from Things Dadi Says."
+  },
+  {
+   "id": null,
+   "Description": "Things That Grow (Hair, Plants, Nails, Beard...)",
+   "action": "add",
+   "note": "New card (debate): Broad, many easy answers, no live duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things You Can Ride (Camel, Tonga, Horse, Swing...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment steers away from the Vehicles card."
+  },
+  {
+   "id": null,
+   "Description": "Things We Ask Allah For in Dua (Sehat, Rizq, Hidayat...)",
+   "action": "add",
+   "note": "New card (debate): Respectful, many answers, distinct from the occasions-for-dua card."
+  },
+  {
+   "id": null,
+   "Description": "Things That Collect Dust",
+   "action": "add",
+   "note": "New card (debate): Fun everyday category with many answers."
+  },
+  {
+   "id": null,
+   "Description": "Things That Go Up and Down",
+   "action": "add",
+   "note": "New card (debate): Playful, many answers, minimal overlap."
+  },
+  {
+   "id": null,
+   "Description": "Sabzi Dishes (Bhindi Masala, Baingan Bharta, Tinday, Karela...)",
+   "action": "add",
+   "note": "New card (debate): Cooked-dish examples avoid duplicating Vegetables and Sabzi Mandi."
+  },
+  {
+   "id": null,
+   "Description": "Things You Wait For",
+   "action": "add",
+   "note": "New card (debate): Relatable and local; live waiting cards cover places and activities, not things waited for."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Nikkah Ceremony (Maulvi Sahib, Haq Mehr, Qubool Hai...)",
+   "action": "add",
+   "note": "New card (debate): A familiar family occasion with many answers. A grep of game6.json and the slice found no existing nikkah card, and it is distinct from the wedding tradition and menu cards."
+  },
+  {
+   "id": null,
+   "Description": "Acts of Wudu (Wash Hands, Rinse Mouth, Wipe Head...)",
+   "action": "add",
+   "note": "New card (debate): Roughly 10 well-known steps that everyone can answer, and worship themes are allowed. It is not a duplicate of the Namaz objects card. A grep found only wudu mentions in notes and other cards' text."
+  },
+  {
+   "id": null,
+   "Description": "Things in a Courtroom (Adalat)",
+   "action": "add",
+   "note": "New card (debate): Setting card with many answers; different from the institutions-based 'Pakistani Courts' card."
+  },
+  {
+   "id": null,
+   "Description": "Things That Come in Boxes",
+   "action": "add",
+   "note": "New card (debate): Many easy answers; not a duplicate of the bottles/packets cards."
+  },
+  {
+   "id": null,
+   "Description": "Things With Screens",
+   "action": "add",
+   "note": "New card (debate): Broad property card with many answers beyond Electronic Devices (ATM, microwave, washing machine)."
+  },
+  {
+   "id": null,
+   "Description": "Things You Set (Alarm, Table, Timer, Dastarkhwan...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's example-free version matches the Things You Tie/Pour/Cut format; many answers.; Debate: Bare 'Things You Set' is ambiguous; examples make it playable."
+  },
+  {
+   "id": null,
+   "Description": "Summer Fruits",
+   "action": "add",
+   "note": "New card (debate): Distinct seasonal card next to Winter Fruits; many well-known local answers (aam, tarbooz, kharbooza, jamun, falsa, lychee, aloo bukhara)."
+  },
+  {
+   "id": null,
+   "Description": "Sports Equipment (Bat, Racket, Net...)",
+   "action": "add",
+   "note": "New card (debate): Gear is not covered by Sports, Cricket Terms or the Sports Day card; easy, broad answers."
+  },
+  {
+   "id": null,
+   "Description": "Things in a School Canteen (Samosa, Juice, Chips...)",
+   "action": "add",
+   "note": "New card (debate): Relatable to every Pakistani player with many answers; no duplicate in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things People Order Online or by Delivery",
+   "action": "add",
+   "note": "New card (debate): Asks for items, not companies, so it is distinct from Courier and Delivery Services; many everyday answers."
+  },
+  {
+   "id": null,
+   "Description": "Family Functions and Celebrations (Aqiqah, Khatna, Bismillah...)",
+   "action": "add",
+   "note": "New card (debate): Non-wedding family occasions with plenty of known answers. Swapped the Walima example for Khatna and Bismillah, so the examples do not overlap the wedding cards."
+  },
+  {
+   "id": null,
+   "Description": "Airports in Pakistan",
+   "action": "add",
+   "note": "New card (debate): Local, 10+ answers, distinct from Things at an Airport."
+  },
+  {
+   "id": null,
+   "Description": "Things Sold at a Mobile Shop (Charger, Cover, Earphones, Screen Guard...)",
+   "action": "add",
+   "note": "New card (debate): Everyday local setting with many answers; not a duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things on a Dhaba Menu (Daal Fry, Karahi, Paye, Tandoori Roti...)",
+   "action": "add",
+   "note": "New card (debate): Local food frame with many answers; distinct from the Dhaba sounds card."
+  },
+  {
+   "id": null,
+   "Description": "Things You See in a Park",
+   "action": "add",
+   "note": "New card (debate): Easy, broad, not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Dangerous",
+   "action": "add",
+   "note": "New card (debate): Fills a gap in the Things That Are family with many answers."
+  },
+  {
+   "id": null,
+   "Description": "Things Written on a CNIC (Name, Father's Name, Date of Birth...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amended version avoids the thumbprint ambiguity; distinctly Pakistani with 10+ answers."
+  },
+  {
+   "id": null,
+   "Description": "Famous Roads and Chowks in Pakistan (Mall Road, Shahrah-e-Faisal, GT Road...)",
+   "action": "add",
+   "note": "New card (debate): Local geography with many answers; no live duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do With Your Eyes",
+   "action": "add",
+   "note": "New card (debate): Completes the hands/mouth/feet set with many easy answers and no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things You Throw Away",
+   "action": "add",
+   "note": "New card (debate): Relatable household category with many answers; distinct from 'Things You Can Throw' (304) and Israf/Kabadi cards."
+  },
+  {
+   "id": null,
+   "Description": "Things That Hang From a Ceiling (Fan, Light, Jhoomar...)",
+   "action": "add",
+   "note": "New card (debate): Local flavour, many easy answers, distinct from wall and clothesline hanging cards."
+  },
+  {
+   "id": null,
+   "Description": "Things That Have Ears",
+   "action": "add",
+   "note": "New card (debate): Playful lateral category with plenty of everyday answers; matches the Teeth and Tail cards."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do in the Evening",
+   "action": "add",
+   "note": "New card (debate): Not a duplicate of morning, night, bedtime or getting-home cards; many easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Thick",
+   "action": "add",
+   "note": "New card (debate): Fills a gap among adjective cards; many easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Thin",
+   "action": "add",
+   "note": "New card (debate): Pairs with Thick; plenty of answers."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Triangular",
+   "action": "add",
+   "note": "New card (debate): Completes the shapes family (Square exists, no triangle); enough answers."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Dry",
+   "action": "add",
+   "note": "New card (debate): Opposite of Things That Are Wet (idx 426), which is not a duplicate; easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Excuses for Not Attending a Wedding",
+   "action": "add",
+   "note": "New card (debate): Fits the excuses family, distinct from leaving a dawat early and being late; relatable and clean."
+  },
+  {
+   "id": null,
+   "Description": "Things Kids Beg Their Parents to Buy",
+   "action": "add",
+   "note": "New card (debate): Fun, relatable, many answers; distinct from Things Kids Collect and Eidi spending."
+  },
+  {
+   "id": null,
+   "Description": "Things You Say to Politely Refuse More Food at a Dawat",
+   "action": "add",
+   "note": "New card (debate): Distinctly local hospitality humour with many answers; wording long but clear."
+  },
+  {
+   "id": null,
+   "Description": "Things That Make You Laugh",
+   "action": "add",
+   "note": "New card (debate): Many easy clean answers, no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things That Make You Happy",
+   "action": "add",
+   "note": "New card (debate): Wholesome with many answers, no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do to Stay Awake",
+   "action": "add",
+   "note": "New card (debate): Relatable, many answers, distinct from sleep cards."
+  },
+  {
+   "id": null,
+   "Description": "Things You Say on a Phone Call (Hello, Awaz Nahi Aa Rahi...)",
+   "action": "add",
+   "note": "New card (debate): Familiar desi phrases, distinct from phone excuses card."
+  },
+  {
+   "id": null,
+   "Description": "Things You Say to Cheer Someone Up",
+   "action": "add",
+   "note": "New card (debate): Kind, many answers, no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Save Electricity (Switch Off Fan, Use LED...)",
+   "action": "add",
+   "note": "New card (debate): Relevant to Pakistani bills, distinct from save money and electricity cards."
+  },
+  {
+   "id": null,
+   "Description": "Things You Lock (Door, Almari, Bike, Phone...)",
+   "action": "add",
+   "note": "New card (debate): Not in deck, many easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Things You Grind (Masala, Wheat, Haldi, Chutney...)",
+   "action": "add",
+   "note": "New card (debate): Not in deck, local kitchen frame, large answer pool."
+  },
+  {
+   "id": null,
+   "Description": "Things You Catch (Ball, Bus, Cold, Thief...)",
+   "action": "add",
+   "note": "New card (debate): Not in deck, wide answer pool."
+  },
+  {
+   "id": null,
+   "Description": "Things You Listen To (Azaan, Quran Recitation, News, Radio...)",
+   "action": "add",
+   "note": "New card (debate): Intentional listening differs from the place/time-based Hear cards; local, guessable answers."
+  },
+  {
+   "id": null,
+   "Description": "Things That Burn (Wood, Candle, Coal, Loban...)",
+   "action": "add",
+   "note": "New card (debate): No burn/fire card in deck; plentiful answers."
+  },
+  {
+   "id": null,
+   "Description": "Things That Ring (Phone, Doorbell, Alarm, School Bell...)",
+   "action": "add",
+   "note": "New card (debate): Specific enough to differ from Make Noise and Wake You Up."
+  },
+  {
+   "id": null,
+   "Description": "Things You Sit On (Chair, Charpai, Sofa, Moorha...)",
+   "action": "add",
+   "note": "New card (debate): No sitting card in deck; big local pool."
+  },
+  {
+   "id": null,
+   "Description": "Things You Carry in a Handbag or Backpack (Wallet, Keys, Tissues, Tasbeeh...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amended bag frame avoids overlap with the pocket and packing cards. Types of Bags (idx 675) is about bag kinds, not contents."
+  },
+  {
+   "id": null,
+   "Description": "Things You Wrap (Gift, Parcel, Roti, Shawl...)",
+   "action": "add",
+   "note": "New card (debate): Not in deck; completes the verb run with distinct actions from Tie."
+  },
+  {
+   "id": null,
+   "Description": "Things You Roll (Roti, Dice, Ball, Paratha, Carpet...)",
+   "action": "add",
+   "note": "New card (debate): New verb category with many easy answers; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Shake (Hands, Bottle, Tree, Rattle, Lassi...)",
+   "action": "add",
+   "note": "New card (debate): New verb category with many easy answers; handshake touching is allowed."
+  },
+  {
+   "id": null,
+   "Description": "Things You Spread (Chutney, Chadar, Butter, Rumours, Wings...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment accepted: avoids reusing Dastarkhwan from the Set card and the sandwich card overlap."
+  },
+  {
+   "id": null,
+   "Description": "Things You Press (Button, Horn, Garlic, Clothes, Pedal...)",
+   "action": "add",
+   "note": "New card (debate): No Press card; many guessable answers."
+  },
+  {
+   "id": null,
+   "Description": "Things You Kick (Football, Door, Bike Start, Tyre, Stone...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amendment accepted: drops weak 'dust', adds the very Pakistani bike kick-start."
+  },
+  {
+   "id": null,
+   "Description": "Things You Sprinkle (Salt, Chaat Masala, Water, Sugar, Gulab Jal...)",
+   "action": "add",
+   "note": "New card (debate): Familiar kitchen verb category; only slight overlap with Pour/Chaat."
+  },
+  {
+   "id": null,
+   "Description": "Things You Stuff (Samosa, Pillow, Karela, Paratha, Bag...)",
+   "action": "add",
+   "note": "New card (debate): Desi food-heavy verb category with many answers; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Soak (Daal, Rice, Chanay, Badam, Clothes...)",
+   "action": "add",
+   "note": "New card (debate): Everyday kitchen/laundry verb category; not a duplicate of Boil or Wash."
+  },
+  {
+   "id": null,
+   "Description": "Bedtime Stories and Folk Tales (Sheikh Chilli, Mulla Nasruddin, Akbar Birbal, Sindbad...)",
+   "action": "add",
+   "note": "New card (debate): Allowed fairy-tale theme with local frame; no story card exists and no romance examples."
+  },
+  {
+   "id": null,
+   "Description": "Grooming and Dressing Table Items (Kanghi, Surma, Hair Oil, Miswak...)",
+   "action": "add",
+   "note": "New card (debate): No grooming card exists; many familiar answers, only partial overlap with Bathroom Items and Ammi's Handbag."
+  },
+  {
+   "id": null,
+   "Description": "Things You Wear in Summer (Lawn, Cotton Kurta, Chappal, Topi...)",
+   "action": "add",
+   "note": "New card (debate): Distinct seasonal frame that pairs with the added Winter Clothes card; plenty of easy answers."
+  },
+  {
+   "id": null,
+   "Description": "Things Needed to Make Chai (Pateeli, Chhanni, Chai Patti, Elaichi...)",
+   "action": "add",
+   "note": "New card (debate): Very Pakistani and relatable; distinct from tea varieties and pairings. Wording clarified from 'Patti' to 'Chai Patti' to remove ambiguity."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Mehndi Function (Henna Cones, Ubtan, Yellow Dupatta...)",
+   "action": "add",
+   "note": "New card (debate): Local wedding-event category with many answers; no mehndi card exists."
+  },
+  {
+   "id": null,
+   "Description": "Things at a Qasai's (Butcher's) Shop",
+   "action": "add",
+   "note": "New card (debate): Fits the 'Things at a ...' shop series with plenty of answers; distinct from meat cuts."
+  },
+  {
+   "id": null,
+   "Description": "Things to Take When Visiting a Sick Person (Ayadat)",
+   "action": "add",
+   "note": "New card (debate): Islamic and local etiquette theme with many answers (fruit, juice, dua, sadaqah, soup, flowers); not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things Roasted on Coals or an Open Fire (Bhutta, Shakarkandi, Seekh, Tikka...)",
+   "action": "add",
+   "note": "New card (debate): Broadened version stays distinct from the Kebab, Tandoor and Karahi cards.; Debate: Chestnuts is a rare Western item; local examples fit better."
+  },
+  {
+   "id": null,
+   "Description": "Places That Get Very Crowded (Bazaar, Railway Station, Chand Raat Market...)",
+   "action": "add",
+   "note": "New card (debate): Relatable with many answers; differs from the queue and named bazaar cards."
+  },
+  {
+   "id": null,
+   "Description": "Things That Protect You From Sun or Rain (Chhatri, Topi, Raincoat...)",
+   "action": "add",
+   "note": "New card (debate): Local weather-themed category with many answers; differs from the rain-events card."
+  },
+  {
+   "id": null,
+   "Description": "Things That Have Layers (Paratha, Onion, Cake, Earth...)",
+   "action": "add",
+   "note": "New card (debate): Broad everyday answers; used challenger's amendment dropping the weak 'Samosa Patti' example; no layers card exists."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Curly or Twisted (Jalebi, Hair, Rope...)",
+   "action": "add",
+   "note": "New card (debate): Many easy answers (jalebi, imarti, noodles, spring, phone cord); fits the shape series; no duplicate in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Put on Your Face (Cream, Face Wash, Mask, Sunglasses...)",
+   "action": "add",
+   "note": "New card (debate): Everyday, modest, many answers; challenger's amendment removes Surma so it does not echo the Grooming card."
+  },
+  {
+   "id": null,
+   "Description": "Things You Paint (Wall, Nails, Gate, Truck...)",
+   "action": "add",
+   "note": "New card (debate): Many easy answers; only related live card is the narrower 'Things Painted on Pakistani Trucks'."
+  },
+  {
+   "id": null,
+   "Description": "Things Ammi Hides From the Kids (Mithai, Eidi, Remote, Chocolates...)",
+   "action": "add",
+   "note": "New card (debate): Relatable desi category; challenger's amendment avoids overlap with 'Things Ammi Saves for Mehmaan'."
+  },
+  {
+   "id": null,
+   "Description": "Excuses for Not Waking Up for Fajr",
+   "action": "add",
+   "note": "New card (debate): Funny, relatable, allowed worship-related personal question; no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Things You Sign (Cheque, Form, Application, Nikahnama...)",
+   "action": "add",
+   "note": "New card (debate): Everyday category with many well-known answers; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Things With Pages (Book, Copy, Diary, Quran, Calendar...)",
+   "action": "add",
+   "note": "New card (debate): Easy, broad category; different property from 'Things Made of Paper'."
+  },
+  {
+   "id": null,
+   "Description": "Things You Do While Watching a Cricket Match (Shout, Eat Samosay, Bite Nails...)",
+   "action": "add",
+   "note": "New card (debate): Culturally apt, activities rather than objects, distinct from 'Things at a Cricket Match'."
+  },
+  {
+   "id": null,
+   "Description": "Things People Search on Google (Weather, Cricket Score, Recipes, Namaz Timings...)",
+   "action": "add",
+   "note": "New card (debate): Modern and relatable with many answers; no existing search card."
+  },
+  {
+   "id": null,
+   "Description": "Farm Tools and Machines (Hal, Tractor, Daranti, Kassi...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's narrowed wording; checkable answers, not covered by Tools, Crops, or Village cards."
+  },
+  {
+   "id": null,
+   "Description": "Winter Vegetables (Gajar, Gobhi, Matar, Saag, Shalgam...)",
+   "action": "add",
+   "note": "New card (debate): Not in deck; deck has winter fruits and generic Vegetables only; many familiar local answers."
+  },
+  {
+   "id": null,
+   "Description": "Things You Buy Before School Reopens (Bag, Uniform, Copies, Shoes...)",
+   "action": "add",
+   "note": "New card (debate): Relatable; includes clothes and shoes so distinct from School Supplies."
+  },
+  {
+   "id": null,
+   "Description": "Wild Animals of Africa (Lion, Giraffe, Zebra, Rhino...)",
+   "action": "add",
+   "note": "New card (debate): Only Pakistan wild animals and zoo exist; 12+ well-known answers; overlap with Zoo acceptable."
+  },
+  {
+   "id": null,
+   "Description": "Things We Recite or Say After Namaz (Astaghfirullah, Subhanallah, Ayat-ul-Kursi...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's widened wording; accurate, respectful, 8+ distinct answers; distinct from dua occasions and greetings cards."
+  },
+  {
+   "id": null,
+   "Description": "Things Cooked on a Tawa (Roti, Paratha, Anda, Chapli Kebab...)",
+   "action": "add",
+   "note": "New card (debate): No tawa card exists; many familiar answers."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Spend the Last Ten Nights of Ramadan (Tahajjud, Itikaf, Dua...)",
+   "action": "add",
+   "note": "New card (debate): Accurate, worship-related, not in deck; distinct from the broader Ramadan card."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Keep Warm in Winter (Razai, Heater, Chai, Sweater...)",
+   "action": "add",
+   "note": "New card (debate): Actions, not clothes; no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Ways to Beat the Summer Heat (Lassi, Pankha, Ice Golay, Canal Swim...)",
+   "action": "add",
+   "note": "New card (debate): Action-based, many answers; not a duplicate of the drinks card."
+  },
+  {
+   "id": null,
+   "Description": "Documents You Need for Official Work (CNIC, Passport, Domicile, B-Form...)",
+   "action": "add",
+   "note": "New card (debate): Everyday Pakistani knowledge; distinct from CNIC fields and form cards."
+  },
+  {
+   "id": null,
+   "Description": "Desi Slang Words (Yaar, Oye, Scene, Bhai...)",
+   "action": "add",
+   "note": "New card (debate): Fun and guessable; only partial overlap with surprise words."
+  },
+  {
+   "id": null,
+   "Description": "Things Farmers Do During the Year (Ploughing, Sowing, Harvesting...)",
+   "action": "add",
+   "note": "New card (debate): Activities, not tools or crops; no duplicate."
+  },
+  {
+   "id": null,
+   "Description": "Foods Ammi Makes When You Are Sick (Khichdi, Yakhni, Daliya...)",
+   "action": "add",
+   "note": "New card (debate): Relatable, many answers; distinct from the sick-visit and remedies cards."
+  },
+  {
+   "id": null,
+   "Description": "Sections of a Newspaper (Headlines, Sports, Editorial, Rishta Ads...)",
+   "action": "add",
+   "note": "New card (debate): Only newspaper names exist; easy, many answers."
+  },
+  {
+   "id": null,
+   "Description": "Things You Bake (Cake, Naan, Biscuits, Bread...)",
+   "action": "add",
+   "note": "New card (debate): Verb-based card with many answers; different from Things at a Bakery."
+  },
+  {
+   "id": null,
+   "Description": "Things You Dip (Biscuit in Chai, Roti in Salan, Jalebi in Rabri, Samosa in Chutney...)",
+   "action": "add",
+   "note": "New card (debate): Relatable desi card with many answers; not in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Charge (Phone, Laptop, Power Bank, Torch...)",
+   "action": "add",
+   "note": "New card (debate): Verb frame with many answers and load-shedding context; only partly overlaps Things That Need Electricity."
+  },
+  {
+   "id": null,
+   "Description": "Things You Count (Money, Tasbeeh, Sheep, Steps, Days to Eid...)",
+   "action": "add",
+   "note": "New card (debate): Many answers with local flavour; nothing similar in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things You Plant (Seeds, Tree, Flag, Pudina, Gulab...)",
+   "action": "add",
+   "note": "New card (debate): Verb frame asks what a person puts in the ground; distinct from Things That Grow and Crops cards."
+  },
+  {
+   "id": null,
+   "Description": "Things You Sew or Stitch (Kurta, Button, Torn Shirt, Quilt Cover...)",
+   "action": "add",
+   "note": "New card (debate): Different from Things at a Tailor's Shop; about 10 or more answers."
+  },
+  {
+   "id": null,
+   "Description": "Things You Cover (Dish, Head, Mouth When Yawning, Bed, Quran...)",
+   "action": "add",
+   "note": "New card (debate): Many easy answers; covering is different from wrapping."
+  },
+  {
+   "id": null,
+   "Description": "Things You Turn (Tap, Page, Key, Steering Wheel, Knob...)",
+   "action": "add",
+   "note": "New card (debate): Many easy answers; only slight overlap with Things That Open and Close."
+  },
+  {
+   "id": null,
+   "Description": "Toffees, Candies and Chocolates (Mentos, Polo, Candyland, Dairy Milk...)",
+   "action": "add",
+   "note": "New card (debate): Familiar kiryana-store category not covered by an existing card; examples distinguish it from Things That Are Sweet."
+  },
+  {
+   "id": null,
+   "Description": "Soups and Shorba (Chicken Corn, Hot and Sour, Daal Shorba...)",
+   "action": "add",
+   "note": "New card (debate): No soup card exists in the deck or review file; common at dawats with many answers."
+  },
+  {
+   "id": null,
+   "Description": "Hot Drinks for Cold Days (Kehwa, Doodh Patti, Haldi Doodh...)",
+   "action": "add",
+   "note": "New card (debate): Winter favourite with many easy answers, distinct from Tea Varieties and Sharbat cards."
+  },
+  {
+   "id": null,
+   "Description": "Kite Flying Words and Things (Patang, Dor, Manjha, Charkhi, Bo Kata...)",
+   "action": "add",
+   "note": "New card (debate): Fun desi category with plenty of answers; widened to words and things so it is not narrow, and distinct from the Strings or Dori card. Wording adjusted since Bo Kata is a word, not a thing."
+  },
+  {
+   "id": null,
+   "Description": "Pakistani National Heroes (Edhi, Jahangir Khan, Major Aziz Bhatti, Fatima Jinnah...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's version avoids subjective 'proud' wording, contentious examples and celebrity drift; answerable by all ages."
+  },
+  {
+   "id": null,
+   "Description": "Things You Eat With a Spoon (Kheer, Soup, Ice Cream, Custard...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amended version: unambiguous spoon foods, no existing spoon category in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things That Sink",
+   "action": "add",
+   "note": "New card (debate): Many easy answers; not a duplicate of Things That Float."
+  },
+  {
+   "id": null,
+   "Description": "Winter Snacks (Moongphali, Gajak, Rewri, Chikki...)",
+   "action": "add",
+   "note": "New card (debate): Challenger's amended version: Chikki is more familiar than Chilgoza; distinct from generic Pakistani Snacks and Dry Fruits."
+  },
+  {
+   "id": null,
+   "Description": "Things That Are Rectangular",
+   "action": "add",
+   "note": "New card (debate): Completes the shapes series with many easy answers; no duplicate found."
+  },
+  {
+   "id": null,
+   "Description": "Things That Fall (Rain, Leaves, Snow, Prices...)",
+   "action": "add",
+   "note": "New card (debate): Open category with many answers; distinct from Things That Go Up and Down."
+  },
+  {
+   "id": null,
+   "Description": "Things Fixed With Jugaar (Tape, Rubber Band, Safety Pin, Wire...)",
+   "action": "add",
+   "note": "New card (debate): Relatable desi category with many answers; no jugaar card exists in the deck."
+  },
+  {
+   "id": null,
+   "Description": "Things Pakistanis Complain About (Load Shedding, Petrol Prices, Traffic...)",
+   "action": "add",
+   "note": "New card (debate): Funny, everyone has answers; no complaint card in deck. The challenger's C1 is the same card and is not a separate change."
+  },
+  {
+   "id": null,
+   "Description": "Things Sold Outside a Masjid on Jummah (Attar, Topi, Miswak, Tasbeeh...)",
+   "action": "add",
+   "note": "New card (debate): Distinct local scene with enough guessable answers; only 'Things You Do on Jummah' is nearby and it is about actions."
+  },
+  {
+   "id": null,
+   "Description": "Texting Short Forms (LOL, BRB, Plz, JZK, Thx...)",
+   "action": "add",
+   "note": "New card (debate): Clean, common to all players, many answers; not in deck."
+  },
+  {
+   "id": null,
+   "Description": "Examples of Sadaqah Jariyah (Well, School, Masjid, Planting a Tree...)",
+   "action": "add",
+   "note": "New card (debate): Well-established Islamic concept with many guessable answers; distinct from 'Things You Can Give in Charity (Sadaqah)'."
+  },
+  {
+   "id": null,
+   "Description": "Words Related to the Quran (Para, Surah, Ayat, Ruku, Tajweed...)",
+   "action": "add",
+   "note": "New card (debate): Familiar terminology for Pakistani players; distinct from Surah Names and the other Quran cards on foods and nations."
+  },
+  {
+   "id": null,
+   "Description": "Things That Run on Petrol, Diesel or Gas",
+   "action": "add",
+   "note": "New card (debate): Many easy answers (car, rickshaw, generator, stove, geyser); pairs with the electricity card without duplicating Vehicles or Petrol Pump."
+  }
+ ]
+}

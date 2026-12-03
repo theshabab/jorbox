@@ -18,6 +18,7 @@ const SMALL_PHONE = { width: 320, height: 640 };
 const DESKTOP = { width: 1280, height: 860 };
 let fixture;
 let browser;
+let clientNetwork = 0;
 
 before(async () => {
   mkdirSync(artifactDir, { recursive: true });
@@ -46,7 +47,19 @@ after(async () => {
 });
 
 async function open({ viewport = DESKTOP, admin = false, ...options } = {}) {
+  // Each context is a separate test player. Give it its own documented test
+  // address so previous cases cannot exhaust its hourly visitor-identity quota.
+  // The backend suite exercises the real per-network limits explicitly.
   const context = await browser.newContext({ viewport, ...options });
+  await context.addCookies([
+    {
+      name: 'jb_test_network',
+      value: `192.0.2.${++clientNetwork}`,
+      url: fixture.origin,
+      httpOnly: true,
+      sameSite: 'Lax',
+    },
+  ]);
   if (admin)
     await context.addCookies([
       { name: 'jb_session', value: 'local-ui-test', url: fixture.origin },
@@ -122,7 +135,7 @@ test('home lists every game as a tile with its size, without setup notices', asy
   const { page, problems, close } = await open();
   await page.locator('.game-tile').first().waitFor();
   assert.equal(await page.locator('.game-tile').count(), 17);
-  await page.locator('.game-tile').filter({ hasText: '7,775 cards' }).waitFor();
+  await page.locator('.game-tile').filter({ hasText: '6,442 cards' }).waitFor();
   assert.equal(await page.getByText('awaits configuration').count(), 0);
   await axe(page, 'home');
   await shot(page, 'home-desktop');
@@ -229,7 +242,7 @@ test('a reload keeps the shuffled order and position; reshuffle starts again', a
     before,
   );
   await button(page, 'Reshuffle').click();
-  assert.equal(await position(page), '1 / 771');
+  assert.equal(await position(page), '1 / 1,251');
   await close();
 });
 
@@ -398,13 +411,32 @@ test('URLs open games directly, survive reloads, and the Back button returns', a
   await page.goBack();
   await page.locator('.playing-card').waitFor();
   assert.equal(new URL(page.url()).pathname, '/play/game9');
+  // Parallel loading speculatively requests the deck before the game list can
+  // reject this ID. Allow only that request's expected 404 console message.
+  const expectedErrors = [];
+  page.on('console', (message) => {
+    if (
+      message.type() === 'error' &&
+      message.location().url ===
+        `${fixture.origin}/api/games/no-such-game/cards` &&
+      /404/.test(message.text())
+    )
+      expectedErrors.push(message.text());
+  });
+  const missingDeck = page.waitForResponse(
+    (response) =>
+      response.url() === `${fixture.origin}/api/games/no-such-game/cards` &&
+      response.status() === 404,
+  );
   await page.goto(`${fixture.origin}/play/no-such-game`);
+  await missingDeck;
   await page
     .getByRole('alert')
     .filter({ hasText: 'That game is not available' })
     .waitFor();
   assert.equal(new URL(page.url()).pathname, '/');
-  assert.deepEqual(problems, []);
+  assert.equal(expectedErrors.length, 1);
+  assert.deepEqual(problems, expectedErrors);
   await close();
 });
 

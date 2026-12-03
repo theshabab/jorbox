@@ -44,6 +44,7 @@ const VIEWS = [
 export default function App() {
   const [startRoute] = useState(initialRoute);
   const pendingGame = useRef(startRoute.gameId);
+  const pendingDeck = useRef(null);
   const routeSynced = useRef(false);
   const [games, setGames] = useState([]);
   const [selectedGame, setSelectedGame] = useState(null);
@@ -119,6 +120,15 @@ export default function App() {
 
   useEffect(() => {
     let active = true;
+    // A direct deck URL already supplies its ID. Start downloading it alongside
+    // the game list and session instead of adding another network round trip.
+    const id = pendingGame.current;
+    if (id) {
+      const promise = DataManager.fetchGameData(id);
+      pendingDeck.current = { id, promise };
+      // The deck effect handles errors once the game list confirms this ID.
+      promise.catch(() => {});
+    }
     Promise.all([DataManager.fetchGames(), DataManager.fetchSession()])
       .then(([games, session]) => {
         if (!active) return;
@@ -149,7 +159,13 @@ export default function App() {
   useEffect(() => {
     if (!selectedGame) return;
     let active = true;
-    DataManager.fetchGameData(selectedGame.id)
+    const prefetched = pendingDeck.current;
+    pendingDeck.current = null;
+    const request =
+      prefetched?.id === selectedGame.id
+        ? prefetched.promise
+        : DataManager.fetchGameData(selectedGame.id);
+    request
       .then((data) => {
         if (active) {
           setCards(data);

@@ -64,7 +64,7 @@
         "id": "game11",
         "name": "Karobari",
         "csv": "/data/game11.csv",
-        "hasCategories": false
+        "hasCategories": true
     },
     {
         "id": "game12",
@@ -88,7 +88,8 @@
         "id": "game15",
         "name": "Tareekhi",
         "csv": "/data/game15.csv",
-        "hasCategories": true
+        "hasCategories": true,
+        "revealDescription": true
     },
     {
         "id": "game16",

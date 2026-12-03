@@ -1,754 +1,1369 @@
 Name,Description,Category
-Karachi,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Lahore,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Islamabad,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Rawalpindi,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Faisalabad,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Multan,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Peshawar,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Quetta,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Sialkot,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Gujranwala,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Hyderabad,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Abbottabad,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Murree,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Sukkur,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Bahawalpur,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Sargodha,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Gujarat,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Larkana,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Sheikhupura,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Jhelum,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Mardan,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Kasur,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Rahim Yar Khan,Rahim | city | Pakistan | Sindh,Pakistani Cities
-Sahiwal,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Okara,city | Pakistan | Sindh | Punjab,Pakistani Cities
-Biryani,food | rice | meat | curry,Traditional Dishes
-Pulao,food | rice | meat | curry,Traditional Dishes
-Nihari,food | rice | meat | curry,Traditional Dishes
-Haleem,food | rice | meat | curry,Traditional Dishes
-Karahi,food | rice | meat | curry,Traditional Dishes
-Korma,food | rice | meat | curry,Traditional Dishes
-Sajji,food | rice | meat | curry,Traditional Dishes
-Chapli Kabab,Chapli | food | rice | meat,Traditional Dishes
-Seekh Kabab,Seekh | food | rice | meat,Traditional Dishes
-Paye,food | rice | meat | curry,Traditional Dishes
-Halwa Puri,Halwa | food | rice | meat,Traditional Dishes
-Saag,food | rice | meat | curry,Traditional Dishes
-Makki Ki Roti,Makki | food | rice | meat,Traditional Dishes
-Daal Chawal,Daal | food | rice | meat,Traditional Dishes
-Aloo Gosht,Aloo | food | rice | meat,Traditional Dishes
-Koftay,food | rice | meat | curry,Traditional Dishes
-Katakat,food | rice | meat | curry,Traditional Dishes
-Chargha,food | rice | meat | curry,Traditional Dishes
-Tikka,food | rice | meat | curry,Traditional Dishes
-Malai Boti,Malai | food | rice | meat,Traditional Dishes
-Reshmi Kabab,Reshmi | food | rice | meat,Traditional Dishes
-Gola Kabab,Gola | food | rice | meat,Traditional Dishes
-Bihari Kabab,Bihari | food | rice | meat,Traditional Dishes
-Kunna,food | rice | meat | curry,Traditional Dishes
-Bong Paye,Bong | food | rice | meat,Traditional Dishes
-Salt,spice | powder | flavor | cooking,Spices
-Pepper,spice | powder | flavor | cooking,Spices
-Turmeric,spice | powder | flavor | cooking,Spices
-Chili,spice | powder | flavor | cooking,Spices
-Cumin,spice | powder | flavor | cooking,Spices
-Coriander,spice | powder | flavor | cooking,Spices
-Cardamom,spice | powder | flavor | cooking,Spices
-Cinnamon,spice | powder | flavor | cooking,Spices
-Clove,spice | powder | flavor | cooking,Spices
-Nutmeg,spice | powder | flavor | cooking,Spices
-Saffron,spice | powder | flavor | cooking,Spices
-Garlic,spice | powder | flavor | cooking,Spices
-Anise,spice | powder | flavor | cooking,Spices
-Fenugreek,spice | powder | flavor | cooking,Spices
-Mustard Seeds,Mustard | spice | powder | flavor,Spices
-Poppy Seeds,Poppy | spice | powder | flavor,Spices
-Sesame,spice | powder | flavor | cooking,Spices
-Bay Leaf,Bay | spice | powder | flavor,Spices
-Black Salt,Black | spice | powder | flavor,Spices
-Chaat Masala,Chaat | spice | powder | flavor,Spices
-Garam Masala,Garam | spice | powder | flavor,Spices
-Tamarind,spice | powder | flavor | cooking,Spices
-Mint,spice | powder | flavor | cooking,Spices
-Basil,spice | powder | flavor | cooking,Spices
-Mango,fruit | sweet | juice | tree,Fruits
-Apple,fruit | sweet | juice | tree,Fruits
-Banana,fruit | sweet | juice | tree,Fruits
-Orange,fruit | sweet | juice | tree,Fruits
-Grapes,fruit | sweet | juice | tree,Fruits
-Pomegranate,fruit | sweet | juice | tree,Fruits
-Guava,fruit | sweet | juice | tree,Fruits
-Watermelon,fruit | sweet | juice | tree,Fruits
-Melon,fruit | sweet | juice | tree,Fruits
-Apricot,fruit | sweet | juice | tree,Fruits
-Peach,fruit | sweet | juice | tree,Fruits
-Plum,fruit | sweet | juice | tree,Fruits
-Pear,fruit | sweet | juice | tree,Fruits
-Strawberry,fruit | sweet | juice | tree,Fruits
-Cherry,fruit | sweet | juice | tree,Fruits
-Lychee,fruit | sweet | juice | tree,Fruits
-Papaya,fruit | sweet | juice | tree,Fruits
-Pineapple,fruit | sweet | juice | tree,Fruits
-Coconut,fruit | sweet | juice | tree,Fruits
-Date,fruit | sweet | juice | tree,Fruits
-Fig,fruit | sweet | juice | tree,Fruits
-Mulberry,fruit | sweet | juice | tree,Fruits
-Kinnow,fruit | sweet | juice | tree,Fruits
-Falsa,fruit | sweet | juice | tree,Fruits
-Jamun,fruit | sweet | juice | tree,Fruits
-Potato,vegetable | green | salad | cook,Vegetables
-Onion,vegetable | green | salad | cook,Vegetables
-Tomato,vegetable | green | salad | cook,Vegetables
-Garlic,vegetable | green | salad | cook,Vegetables
-Spinach,vegetable | green | salad | cook,Vegetables
-Cauliflower,vegetable | green | salad | cook,Vegetables
-Cabbage,vegetable | green | salad | cook,Vegetables
-Carrot,vegetable | green | salad | cook,Vegetables
-Radish,vegetable | green | salad | cook,Vegetables
-Turnip,vegetable | green | salad | cook,Vegetables
-Peas,vegetable | green | salad | cook,Vegetables
-Okra,vegetable | green | salad | cook,Vegetables
-Eggplant,vegetable | green | salad | cook,Vegetables
-Cucumber,vegetable | green | salad | cook,Vegetables
-Zucchini,vegetable | green | salad | cook,Vegetables
-Pumpkin,vegetable | green | salad | cook,Vegetables
-Bitter Gourd,Bitter | vegetable | green | salad,Vegetables
-Bottle Gourd,Bottle | vegetable | green | salad,Vegetables
-Capsicum,vegetable | green | salad | cook,Vegetables
-Chili,vegetable | green | salad | cook,Vegetables
-Coriander,vegetable | green | salad | cook,Vegetables
-Mint,vegetable | green | salad | cook,Vegetables
-Lemon,vegetable | green | salad | cook,Vegetables
-Beetroot,vegetable | green | salad | cook,Vegetables
-Shalwar,wear | dress | traditional | cloth,Clothing
-Kameez,wear | dress | traditional | cloth,Clothing
-Kurta,wear | dress | traditional | cloth,Clothing
-Dupatta,wear | dress | traditional | cloth,Clothing
-Sari,wear | dress | traditional | cloth,Clothing
-Lehnga,wear | dress | traditional | cloth,Clothing
-Sherwani,wear | dress | traditional | cloth,Clothing
-Waistcoat,wear | dress | traditional | cloth,Clothing
-Turban,wear | dress | traditional | cloth,Clothing
-Scarf,wear | dress | traditional | cloth,Clothing
-Shawl,wear | dress | traditional | cloth,Clothing
-Ajrak,wear | dress | traditional | cloth,Clothing
-Topi,wear | dress | traditional | cloth,Clothing
-Vest,wear | dress | traditional | cloth,Clothing
-Jacket,wear | dress | traditional | cloth,Clothing
-Coat,wear | dress | traditional | cloth,Clothing
-Sweater,wear | dress | traditional | cloth,Clothing
-Socks,wear | dress | traditional | cloth,Clothing
-Gloves,wear | dress | traditional | cloth,Clothing
-Tie,wear | dress | traditional | cloth,Clothing
-Belt,wear | dress | traditional | cloth,Clothing
-Trousers,wear | dress | traditional | cloth,Clothing
-Jeans,wear | dress | traditional | cloth,Clothing
-Shirt,wear | dress | traditional | cloth,Clothing
-Frock,wear | dress | traditional | cloth,Clothing
-Chair,furniture | wood | sit | home,Furniture
-Table,furniture | wood | sit | home,Furniture
-Sofa,furniture | wood | sit | home,Furniture
-Bed,furniture | wood | sit | home,Furniture
-Cupboard,furniture | wood | sit | home,Furniture
-Wardrobe,furniture | wood | sit | home,Furniture
-Cabinet,furniture | wood | sit | home,Furniture
-Desk,furniture | wood | sit | home,Furniture
-Stool,furniture | wood | sit | home,Furniture
-Bench,furniture | wood | sit | home,Furniture
-Bookshelf,furniture | wood | sit | home,Furniture
-Dresser,furniture | wood | sit | home,Furniture
-Mirror,furniture | wood | sit | home,Furniture
-Lamp,furniture | wood | sit | home,Furniture
-Rug,furniture | wood | sit | home,Furniture
-Carpet,furniture | wood | sit | home,Furniture
-Curtain,furniture | wood | sit | home,Furniture
-Mattress,furniture | wood | sit | home,Furniture
-Pillow,furniture | wood | sit | home,Furniture
-Cushion,furniture | wood | sit | home,Furniture
-Blanket,furniture | wood | sit | home,Furniture
-Sheet,furniture | wood | sit | home,Furniture
-Cot,furniture | wood | sit | home,Furniture
-Cradle,furniture | wood | sit | home,Furniture
-Recliner,furniture | wood | sit | home,Furniture
-Spoon,kitchen | cook | metal | utensil,Kitchen Items
-Fork,kitchen | cook | metal | utensil,Kitchen Items
-Knife,kitchen | cook | metal | utensil,Kitchen Items
-Plate,kitchen | cook | metal | utensil,Kitchen Items
-Bowl,kitchen | cook | metal | utensil,Kitchen Items
-Glass,kitchen | cook | metal | utensil,Kitchen Items
-Cup,kitchen | cook | metal | utensil,Kitchen Items
-Mug,kitchen | cook | metal | utensil,Kitchen Items
-Jug,kitchen | cook | metal | utensil,Kitchen Items
-Teapot,kitchen | cook | metal | utensil,Kitchen Items
-Pan,kitchen | cook | metal | utensil,Kitchen Items
-Pot,kitchen | cook | metal | utensil,Kitchen Items
-Cooker,kitchen | metal | utensil | similar,Kitchen Items
-Tawa,kitchen | cook | metal | utensil,Kitchen Items
-Rolling Pin,Rolling | kitchen | cook | metal,Kitchen Items
-Grater,kitchen | cook | metal | utensil,Kitchen Items
-Peeler,kitchen | cook | metal | utensil,Kitchen Items
-Strainer,kitchen | cook | metal | utensil,Kitchen Items
-Sieve,kitchen | cook | metal | utensil,Kitchen Items
-Tongs,kitchen | cook | metal | utensil,Kitchen Items
-Ladle,kitchen | cook | metal | utensil,Kitchen Items
-Tray,kitchen | cook | metal | utensil,Kitchen Items
-Bottle,kitchen | cook | metal | utensil,Kitchen Items
-Jar,kitchen | cook | metal | utensil,Kitchen Items
-Container,kitchen | cook | metal | utensil,Kitchen Items
-Lion,animal | wild | mammal | zoo,Animals
-Tiger,animal | wild | mammal | zoo,Animals
-Elephant,animal | wild | mammal | zoo,Animals
-Horse,animal | wild | mammal | zoo,Animals
-Dog,animal | wild | mammal | zoo,Animals
-Cat,animal | wild | mammal | zoo,Animals
-Cow,animal | wild | mammal | zoo,Animals
-Buffalo,animal | wild | mammal | zoo,Animals
-Goat,animal | wild | mammal | zoo,Animals
-Sheep,animal | wild | mammal | zoo,Animals
-Camel,animal | wild | mammal | zoo,Animals
-Donkey,animal | wild | mammal | zoo,Animals
-Monkey,animal | wild | mammal | zoo,Animals
-Bear,animal | wild | mammal | zoo,Animals
-Deer,animal | wild | mammal | zoo,Animals
-Rabbit,animal | wild | mammal | zoo,Animals
-Fox,animal | wild | mammal | zoo,Animals
-Wolf,animal | wild | mammal | zoo,Animals
-Snake,animal | wild | mammal | zoo,Animals
-Crocodile,animal | wild | mammal | zoo,Animals
-Turtle,animal | wild | mammal | zoo,Animals
-Frog,animal | wild | mammal | zoo,Animals
-Mouse,animal | wild | mammal | zoo,Animals
-Rat,animal | wild | mammal | zoo,Animals
-Squirrel,animal | wild | mammal | zoo,Animals
-Eagle,bird | fly | feather | nest,Birds
-Sparrow,bird | fly | feather | nest,Birds
-Pigeon,bird | fly | feather | nest,Birds
-Parrot,bird | fly | feather | nest,Birds
-Crow,bird | fly | feather | nest,Birds
-Peacock,bird | fly | feather | nest,Birds
-Hen,bird | fly | feather | nest,Birds
-Rooster,bird | fly | feather | nest,Birds
-Duck,bird | fly | feather | nest,Birds
-Swan,bird | fly | feather | nest,Birds
-Owl,bird | fly | feather | nest,Birds
-Hawk,bird | fly | feather | nest,Birds
-Kite,bird | fly | feather | nest,Birds
-Vulture,bird | fly | feather | nest,Birds
-Ostrich,bird | fly | feather | nest,Birds
-Penguin,bird | fly | feather | nest,Birds
-Flamingo,bird | fly | feather | nest,Birds
-Woodpecker,bird | fly | feather | nest,Birds
-Kingfisher,bird | fly | feather | nest,Birds
-Cuckoo,bird | fly | feather | nest,Birds
-Dove,bird | fly | feather | nest,Birds
-Myna,bird | fly | feather | nest,Birds
-Bulbul,bird | fly | feather | nest,Birds
-Chakor,bird | fly | feather | nest,Birds
-Partridge,bird | fly | feather | nest,Birds
-Cricket,sport | game | ball | player,Sports
-Hockey,sport | game | ball | player,Sports
-Football,sport | game | player | similar,Sports
-Tennis,sport | game | ball | player,Sports
-Squash,sport | game | ball | player,Sports
-Badminton,sport | game | ball | player,Sports
-Boxing,sport | game | ball | player,Sports
-Wrestling,sport | game | ball | player,Sports
-Kabaddi,sport | game | ball | player,Sports
-Polo,sport | game | ball | player,Sports
-Golf,sport | game | ball | player,Sports
-Swimming,sport | game | ball | player,Sports
-Running,sport | game | ball | player,Sports
-Cycling,sport | game | ball | player,Sports
-Volleyball,sport | game | player | similar,Sports
-Basketball,sport | game | player | similar,Sports
-Snooker,sport | game | ball | player,Sports
-Table Tennis,Table | sport | game | ball,Sports
-Archery,sport | game | ball | player,Sports
-Shooting,sport | game | ball | player,Sports
-Skiing,sport | game | ball | player,Sports
-Skating,sport | game | ball | player,Sports
-Karate,sport | game | ball | player,Sports
-Judo,sport | game | ball | player,Sports
-Gymnastics,sport | game | ball | player,Sports
-Badshahi Mosque,Badshahi | historic | old | monument,Historical Places
-Minar-e-Pakistan,Minar | historic | old | monument,Historical Places
-Faisal Mosque,Faisal | historic | old | monument,Historical Places
-Lahore Fort,Lahore | historic | old | monument,Historical Places
-Shalimar Gardens,Shalimar | historic | old | monument,Historical Places
-Rohtas Fort,Rohtas | historic | old | monument,Historical Places
-Mohenjo-daro,Mohenjo | historic | old | monument,Historical Places
-Harappa,historic | old | monument | ancient,Historical Places
-Taxila,historic | old | monument | ancient,Historical Places
-Hiran Minar,Hiran | historic | old | monument,Historical Places
-Katas Raj,Katas | historic | old | monument,Historical Places
-Derawar Fort,Derawar | historic | old | monument,Historical Places
-Ranikot Fort,Ranikot | historic | old | monument,Historical Places
-Baltit Fort,Baltit | historic | old | monument,Historical Places
-Altit Fort,Altit | historic | old | monument,Historical Places
-Noor Mahal,Noor | historic | old | monument,Historical Places
-Wazir Khan Mosque,Wazir | historic | old | monument,Historical Places
-Tomb of Jahangir,Tomb | historic | old | monument,Historical Places
-Tomb of Jinnah,Tomb | historic | old | monument,Historical Places
-Ziarat Residency,Ziarat | historic | old | monument,Historical Places
-Khyber Pass,Khyber | historic | old | monument,Historical Places
-Clifton Fort,Clifton | historic | old | monument,Historical Places
-Frere Hall,Frere | historic | old | monument,Historical Places
-Mohatta Palace,Mohatta | historic | old | monument,Historical Places
-Shahi Qila,Shahi | historic | old | monument,Historical Places
-Doctor,job | work | professional | career,Occupations
-Teacher,job | work | professional | career,Occupations
-Pilot,job | work | professional | career,Occupations
-Soldier,job | work | professional | career,Occupations
-Police,job | work | professional | career,Occupations
-Lawyer,job | work | professional | career,Occupations
-Judge,job | work | professional | career,Occupations
-Chef,job | work | professional | career,Occupations
-Farmer,job | work | professional | career,Occupations
-Driver,job | work | professional | career,Occupations
-Tailor,job | work | professional | career,Occupations
-Barber,job | work | professional | career,Occupations
-Carpenter,job | work | professional | career,Occupations
-Plumber,job | work | professional | career,Occupations
-Electrician,job | work | professional | career,Occupations
-Mechanic,job | work | professional | career,Occupations
-Painter,job | work | professional | career,Occupations
-Writer,job | work | professional | career,Occupations
-Artist,job | work | professional | career,Occupations
-Actor,job | work | professional | career,Occupations
-Banker,job | work | professional | career,Occupations
-Accountant,job | work | professional | career,Occupations
-Scientist,job | work | professional | career,Occupations
-Car,vehicle | ride | wheels | travel,Transport
-Bus,vehicle | ride | wheels | travel,Transport
-Truck,vehicle | ride | wheels | travel,Transport
-Bike,vehicle | ride | wheels | travel,Transport
-Cycle,vehicle | ride | wheels | travel,Transport
-Rickshaw,vehicle | ride | wheels | travel,Transport
-Chingchi,vehicle | ride | wheels | travel,Transport
-Train,vehicle | ride | wheels | travel,Transport
-Airplane,vehicle | ride | wheels | travel,Transport
-Boat,vehicle | ride | wheels | travel,Transport
-Ship,vehicle | ride | wheels | travel,Transport
-Van,vehicle | ride | wheels | travel,Transport
-Taxi,vehicle | ride | wheels | travel,Transport
-Scooter,vehicle | ride | wheels | travel,Transport
-Tractor,vehicle | ride | wheels | travel,Transport
-Trolley,vehicle | ride | wheels | travel,Transport
-Ambulance,vehicle | ride | wheels | travel,Transport
-Fire Truck,Fire | vehicle | ride | wheels,Transport
-Police Car,Police | vehicle | ride | wheels,Transport
-Jeep,vehicle | ride | wheels | travel,Transport
-Helicopter,vehicle | ride | wheels | travel,Transport
-Rocket,vehicle | ride | wheels | travel,Transport
-Metro Bus,Metro | vehicle | ride | wheels,Transport
-Orange Line,Orange | vehicle | ride | wheels,Transport
-Tongas,vehicle | ride | wheels | travel,Transport
-Pen,paper | write | school | office,Stationery
-Pencil,paper | write | school | office,Stationery
-Eraser,paper | write | school | office,Stationery
-Sharpener,paper | write | school | office,Stationery
-Ruler,paper | write | school | office,Stationery
-Notebook,paper | write | school | office,Stationery
-Paper,write | school | office | similar,Stationery
-Glue,paper | write | school | office,Stationery
-Scissors,paper | write | school | office,Stationery
-Marker,paper | write | school | office,Stationery
-Highlighter,paper | write | school | office,Stationery
-Stapler,paper | write | school | office,Stationery
-Pin,paper | write | school | office,Stationery
-Clip,paper | write | school | office,Stationery
-Tape,paper | write | school | office,Stationery
-Calculator,paper | write | school | office,Stationery
-Compass,paper | write | school | office,Stationery
-Protractor,paper | write | school | office,Stationery
-File,paper | write | school | office,Stationery
-Folder,paper | write | school | office,Stationery
-Envelope,paper | write | school | office,Stationery
-Diary,paper | write | school | office,Stationery
-Chart,paper | write | school | office,Stationery
-Card,paper | write | school | office,Stationery
-Ink,paper | write | school | office,Stationery
-Red,color | paint | bright | shade,Colors
-Blue,color | paint | bright | shade,Colors
-Green,color | paint | bright | shade,Colors
-Yellow,color | paint | bright | shade,Colors
-Orange,color | paint | bright | shade,Colors
-Purple,color | paint | bright | shade,Colors
-Pink,color | paint | bright | shade,Colors
-Black,color | paint | bright | shade,Colors
-White,color | paint | bright | shade,Colors
-Grey,color | paint | bright | shade,Colors
-Brown,color | paint | bright | shade,Colors
-Maroon,color | paint | bright | shade,Colors
-Turquoise,color | paint | bright | shade,Colors
-Gold,color | paint | bright | shade,Colors
-Silver,color | paint | bright | shade,Colors
-Beige,color | paint | bright | shade,Colors
-Cream,color | paint | bright | shade,Colors
-Indigo,color | paint | bright | shade,Colors
-Violet,color | paint | bright | shade,Colors
-Magenta,color | paint | bright | shade,Colors
-Cyan,color | paint | bright | shade,Colors
-Teal,color | paint | bright | shade,Colors
-Olive,color | paint | bright | shade,Colors
-Navy,color | paint | bright | shade,Colors
-Peach,color | paint | bright | shade,Colors
-Head,body | human | anatomy | organ,Body Parts
-Eye,body | human | anatomy | organ,Body Parts
-Ear,body | human | anatomy | organ,Body Parts
-Nose,body | human | anatomy | organ,Body Parts
-Mouth,body | human | anatomy | organ,Body Parts
-Hand,body | human | anatomy | organ,Body Parts
-Foot,body | human | anatomy | organ,Body Parts
-Leg,body | human | anatomy | organ,Body Parts
-Arm,body | human | anatomy | organ,Body Parts
-Finger,body | human | anatomy | organ,Body Parts
-Thumb,body | human | anatomy | organ,Body Parts
-Knee,body | human | anatomy | organ,Body Parts
-Elbow,body | human | anatomy | organ,Body Parts
-Shoulder,body | human | anatomy | organ,Body Parts
-Neck,body | human | anatomy | organ,Body Parts
-Hair,body | human | anatomy | organ,Body Parts
-Tooth,body | human | anatomy | organ,Body Parts
-Tongue,body | human | anatomy | organ,Body Parts
-Lip,body | human | anatomy | organ,Body Parts
-Chin,body | human | anatomy | organ,Body Parts
-Cheek,body | human | anatomy | organ,Body Parts
-Forehead,body | human | anatomy | organ,Body Parts
-Stomach,body | human | anatomy | organ,Body Parts
-Back,body | human | anatomy | organ,Body Parts
-Chest,body | human | anatomy | organ,Body Parts
-Ring,gold | wear | shiny | precious,Jewelry
-Necklace,gold | wear | shiny | precious,Jewelry
-Bangle,gold | wear | shiny | precious,Jewelry
-Earring,gold | wear | shiny | precious,Jewelry
-Nose Pin,Nose | gold | wear | shiny,Jewelry
-Anklet,gold | wear | shiny | precious,Jewelry
-Bracelet,gold | wear | shiny | precious,Jewelry
-Chain,gold | wear | shiny | precious,Jewelry
-Locket,gold | wear | shiny | precious,Jewelry
-Tiara,gold | wear | shiny | precious,Jewelry
-Crown,gold | wear | shiny | precious,Jewelry
-Diamond,gold | wear | shiny | precious,Jewelry
-Gold,wear | shiny | precious | similar,Jewelry
-Silver,gold | wear | shiny | precious,Jewelry
-Pearl,gold | wear | shiny | precious,Jewelry
-Ruby,gold | wear | shiny | precious,Jewelry
-Emerald,gold | wear | shiny | precious,Jewelry
-Sapphire,gold | wear | shiny | precious,Jewelry
-Choker,gold | wear | shiny | precious,Jewelry
-Jhumka,gold | wear | shiny | precious,Jewelry
-Matha Patti,Matha | gold | wear | shiny,Jewelry
-Brooch,gold | wear | shiny | precious,Jewelry
-Pendant,gold | wear | shiny | precious,Jewelry
-Stud,gold | wear | shiny | precious,Jewelry
-Hoop,gold | wear | shiny | precious,Jewelry
-Sun,natural | outdoor | earth | sky,Nature
-Moon,natural | outdoor | earth | sky,Nature
-Star,natural | outdoor | earth | sky,Nature
-Sky,natural | outdoor | earth | similar,Nature
-Cloud,natural | outdoor | earth | sky,Nature
-Rain,natural | outdoor | earth | sky,Nature
-Snow,natural | outdoor | earth | sky,Nature
-Wind,natural | outdoor | earth | sky,Nature
-Storm,natural | outdoor | earth | sky,Nature
-River,natural | outdoor | earth | sky,Nature
-Sea,natural | outdoor | earth | sky,Nature
-Ocean,natural | outdoor | earth | sky,Nature
-Lake,natural | outdoor | earth | sky,Nature
-Pond,natural | outdoor | earth | sky,Nature
-Mountain,natural | outdoor | earth | sky,Nature
-Hill,natural | outdoor | earth | sky,Nature
-Valley,natural | outdoor | earth | sky,Nature
-Forest,natural | outdoor | earth | sky,Nature
-Tree,natural | outdoor | earth | sky,Nature
-Flower,natural | outdoor | earth | sky,Nature
-Grass,natural | outdoor | earth | sky,Nature
-Leaf,natural | outdoor | earth | sky,Nature
-Sand,natural | outdoor | earth | sky,Nature
-Rock,natural | outdoor | earth | sky,Nature
-Stone,natural | outdoor | earth | sky,Nature
-TV,electric | device | screen | battery,Electronics
-Radio,electric | device | screen | battery,Electronics
-Computer,electric | device | screen | battery,Electronics
-Laptop,electric | device | screen | battery,Electronics
-Mobile,electric | device | screen | battery,Electronics
-Tablet,electric | device | screen | battery,Electronics
-Camera,electric | device | screen | battery,Electronics
-Speaker,electric | device | screen | battery,Electronics
-Headphone,electric | device | screen | battery,Electronics
-Mouse,electric | device | screen | battery,Electronics
-Keyboard,electric | device | screen | battery,Electronics
-Printer,electric | device | screen | battery,Electronics
-Scanner,electric | device | screen | battery,Electronics
-Fan,electric | device | screen | battery,Electronics
-AC,electric | device | screen | battery,Electronics
-Heater,electric | device | screen | battery,Electronics
-Fridge,electric | device | screen | battery,Electronics
-Oven,electric | device | screen | battery,Electronics
-Microwave,electric | device | screen | battery,Electronics
-Iron,electric | device | screen | battery,Electronics
-Blender,electric | device | screen | battery,Electronics
-Toaster,electric | device | screen | battery,Electronics
-Juicer,electric | device | screen | battery,Electronics
-Watch,electric | device | screen | battery,Electronics
-Clock,electric | device | screen | battery,Electronics
-Hammer,tool | metal | work | fix,Tools
-Nail,tool | metal | work | fix,Tools
-Screw,tool | metal | work | fix,Tools
-Screwdriver,tool | metal | work | fix,Tools
-Wrench,tool | metal | work | fix,Tools
-Plier,tool | metal | work | fix,Tools
-Saw,tool | metal | work | fix,Tools
-Drill,tool | metal | work | fix,Tools
-Axe,tool | metal | work | fix,Tools
-Shovel,tool | metal | work | fix,Tools
-Spade,tool | metal | work | fix,Tools
-Rake,tool | metal | work | fix,Tools
-Hoe,tool | metal | work | fix,Tools
-Ladder,tool | metal | work | fix,Tools
-Tape Measure,Tape | tool | metal | work,Tools
-Level,tool | metal | work | fix,Tools
-Chisel,tool | metal | work | fix,Tools
-File,tool | metal | work | fix,Tools
-Clamp,tool | metal | work | fix,Tools
-Vice,tool | metal | work | fix,Tools
-Cutter,tool | metal | work | fix,Tools
-Scissor,tool | metal | work | fix,Tools
-Knife,tool | metal | work | fix,Tools
-Torch,tool | metal | work | fix,Tools
-Brush,tool | metal | work | fix,Tools
-Cotton,cloth | material | soft | weave,Fabrics
-Silk,cloth | material | soft | weave,Fabrics
-Wool,cloth | material | soft | weave,Fabrics
-Lawn,cloth | material | soft | weave,Fabrics
-Linen,cloth | material | soft | weave,Fabrics
-Khaddar,cloth | material | soft | weave,Fabrics
-Velvet,cloth | material | soft | weave,Fabrics
-Chiffon,cloth | material | soft | weave,Fabrics
-Georgette,cloth | material | soft | weave,Fabrics
-Denim,cloth | material | soft | weave,Fabrics
-Leather,cloth | material | soft | weave,Fabrics
-Polyester,cloth | material | soft | weave,Fabrics
-Rayon,cloth | material | soft | weave,Fabrics
-Satin,cloth | material | soft | weave,Fabrics
-Net,cloth | material | soft | weave,Fabrics
-Banarasi,cloth | material | soft | weave,Fabrics
-Jamawar,cloth | material | soft | weave,Fabrics
-Organza,cloth | material | soft | weave,Fabrics
-Pashmina,cloth | material | soft | weave,Fabrics
-Jute,cloth | material | soft | weave,Fabrics
-Nylon,cloth | material | soft | weave,Fabrics
-Spandex,cloth | material | soft | weave,Fabrics
-Fleece,cloth | material | soft | weave,Fabrics
-Corduroy,cloth | material | soft | weave,Fabrics
-Canvas,cloth | material | soft | weave,Fabrics
-Water,drink | liquid | cup | hot,Beverages
-Milk,drink | liquid | cup | hot,Beverages
-Tea,drink | liquid | cup | hot,Beverages
-Coffee,drink | liquid | cup | hot,Beverages
-Juice,drink | liquid | cup | hot,Beverages
-Soda,drink | liquid | cup | hot,Beverages
-Lassi,drink | liquid | cup | hot,Beverages
-Shake,drink | liquid | cup | hot,Beverages
-Smoothie,drink | liquid | cup | hot,Beverages
-Lemonade,drink | liquid | cup | hot,Beverages
-Squash,drink | liquid | cup | hot,Beverages
-Sherbet,drink | liquid | cup | hot,Beverages
-Rooh Afza,Rooh | drink | liquid | cup,Beverages
-Kanji,drink | liquid | cup | hot,Beverages
-Sattu,drink | liquid | cup | hot,Beverages
-Buttermilk,drink | liquid | cup | hot,Beverages
-Green Tea,Green | drink | liquid | cup,Beverages
-Kashmiri Chai,Kashmiri | drink | liquid | cup,Beverages
-Doodh Soda,Doodh | drink | liquid | cup,Beverages
-Cold Drink,Cold | liquid | cup | hot,Beverages
-Energy Drink,Energy | liquid | cup | hot,Beverages
-Soup,drink | liquid | cup | hot,Beverages
-Broth,drink | liquid | cup | hot,Beverages
-Cider,drink | liquid | cup | hot,Beverages
-Cocoa,drink | liquid | cup | hot,Beverages
-Gulab Jamun,Gulab | sweet | sugar | eat,Desserts
-Barfi,sweet | sugar | eat | delicious,Desserts
-Jalebi,sweet | sugar | eat | delicious,Desserts
-Laddu,sweet | sugar | eat | delicious,Desserts
-Halwa,sweet | sugar | eat | delicious,Desserts
-Kheer,sweet | sugar | eat | delicious,Desserts
-Custard,sweet | sugar | eat | delicious,Desserts
-Cake,sweet | sugar | eat | delicious,Desserts
-Pastry,sweet | sugar | eat | delicious,Desserts
-Ice Cream,Ice | sweet | sugar | eat,Desserts
-Chocolate,sweet | sugar | eat | delicious,Desserts
-Cookie,sweet | sugar | eat | delicious,Desserts
-Biscuit,sweet | sugar | eat | delicious,Desserts
-Brownie,sweet | sugar | eat | delicious,Desserts
-Pudding,sweet | sugar | eat | delicious,Desserts
-Trifle,sweet | sugar | eat | delicious,Desserts
-Falooda,sweet | sugar | eat | delicious,Desserts
-Ras Malai,Ras | sweet | sugar | eat,Desserts
-Cham Cham,Cham | sweet | sugar | eat,Desserts
-Sohan Halwa,Sohan | sweet | sugar | eat,Desserts
-Patisa,sweet | sugar | eat | delicious,Desserts
-Kalakand,sweet | sugar | eat | delicious,Desserts
-Zarda,sweet | sugar | eat | delicious,Desserts
-Sheer Khurma,Sheer | sweet | sugar | eat,Desserts
-Sawaiyan,sweet | sugar | eat | delicious,Desserts
-Mother,family | relative | blood | relation,Family Relations
-Father,family | relative | blood | relation,Family Relations
-Brother,family | relative | blood | relation,Family Relations
-Sister,family | relative | blood | relation,Family Relations
-Son,family | relative | blood | relation,Family Relations
-Daughter,family | relative | blood | relation,Family Relations
-Grandfather,family | relative | blood | relation,Family Relations
-Grandmother,family | relative | blood | relation,Family Relations
-Uncle,family | relative | blood | relation,Family Relations
-Aunt,family | relative | blood | relation,Family Relations
-Cousin,family | relative | blood | relation,Family Relations
-Nephew,family | relative | blood | relation,Family Relations
-Niece,family | relative | blood | relation,Family Relations
-Husband,family | relative | blood | relation,Family Relations
-Wife,family | relative | blood | relation,Family Relations
-Father-in-law,Father | family | relative | blood,Family Relations
-Mother-in-law,Mother | family | relative | blood,Family Relations
-Brother-in-law,Brother | family | relative | blood,Family Relations
-Sister-in-law,Sister | family | relative | blood,Family Relations
-Step-mother,Step | family | relative | blood,Family Relations
-Step-father,Step | family | relative | blood,Family Relations
-Grandson,family | relative | blood | relation,Family Relations
-Granddaughter,family | relative | blood | relation,Family Relations
-Ancestor,family | relative | blood | relation,Family Relations
-Relative,family | blood | relation | similar,Family Relations
-Abu Bakr,Abu | companion | Prophet | Caliph,Sahaba
-Umar,companion | Prophet | Caliph | Muslim,Sahaba
-Uthman,companion | Prophet | Caliph | Muslim,Sahaba
-Ali,companion | Prophet | Caliph | Muslim,Sahaba
-Bilal,companion | Prophet | Caliph | Muslim,Sahaba
-Khalid,companion | Prophet | Caliph | Muslim,Sahaba
-Salman,companion | Prophet | Caliph | Muslim,Sahaba
-Abu Huraira,Abu | companion | Prophet | Caliph,Sahaba
-Aisha,companion | Prophet | Caliph | Muslim,Sahaba
-Khadija,companion | Prophet | Caliph | Muslim,Sahaba
-Fatima,companion | Prophet | Caliph | Muslim,Sahaba
-Hassan,companion | Prophet | Caliph | Muslim,Sahaba
-Hussain,companion | Prophet | Caliph | Muslim,Sahaba
-Zaid,companion | Prophet | Caliph | Muslim,Sahaba
-Talha,companion | Prophet | Caliph | Muslim,Sahaba
-Zubair,companion | Prophet | Caliph | Muslim,Sahaba
-Saad,companion | Prophet | Caliph | Muslim,Sahaba
-Abdur Rahman,Abdur | companion | Prophet | Caliph,Sahaba
-Anas,companion | Prophet | Caliph | Muslim,Sahaba
-Abdullah,companion | Prophet | Caliph | Muslim,Sahaba
-Muadh,companion | Prophet | Caliph | Muslim,Sahaba
-Usamah,companion | Prophet | Caliph | Muslim,Sahaba
-Ammar,companion | Prophet | Caliph | Muslim,Sahaba
-Suhaib,companion | Prophet | Caliph | Muslim,Sahaba
-Abu Ubaidah,Abu | companion | Prophet | Caliph,Sahaba
-Hamza,companion | Prophet | Caliph | Muslim,Sahaba
-Abbas,companion | Prophet | Caliph | Muslim,Sahaba
-Jafar,companion | Prophet | Caliph | Muslim,Sahaba
-Adam,prophet | messenger | Allah | revelation,Prophets
-Noah,prophet | messenger | Allah | revelation,Prophets
-Abraham,prophet | messenger | Allah | revelation,Prophets
-Ishmael,prophet | messenger | Allah | revelation,Prophets
-Isaac,prophet | messenger | Allah | revelation,Prophets
-Jacob,prophet | messenger | Allah | revelation,Prophets
-Joseph,prophet | messenger | Allah | revelation,Prophets
-Moses,prophet | messenger | Allah | revelation,Prophets
-Aaron,prophet | messenger | Allah | revelation,Prophets
-David,prophet | messenger | Allah | revelation,Prophets
-Solomon,prophet | messenger | Allah | revelation,Prophets
-Job,prophet | messenger | Allah | revelation,Prophets
-Jonah,prophet | messenger | Allah | revelation,Prophets
-Elijah,prophet | messenger | Allah | revelation,Prophets
-Elisha,prophet | messenger | Allah | revelation,Prophets
-Zachariah,prophet | messenger | Allah | revelation,Prophets
-John,prophet | messenger | Allah | revelation,Prophets
-Jesus,prophet | messenger | Allah | revelation,Prophets
-Muhammad,prophet | messenger | Allah | revelation,Prophets
-Lot,prophet | messenger | Allah | revelation,Prophets
-Shuaib,prophet | messenger | Allah | revelation,Prophets
-Hud,prophet | messenger | Allah | revelation,Prophets
-Saleh,prophet | messenger | Allah | revelation,Prophets
-Idris,prophet | messenger | Allah | revelation,Prophets
-Dhul-Kifl,Dhul | prophet | messenger | Allah,Prophets
-Yunus,prophet | messenger | Allah | revelation,Prophets
-Allah,Islam | Muslim | Arabic | religious,Islamic Terms
-Islam,Muslim | Arabic | religious | similar,Islamic Terms
-Muslim,Islam | Arabic | religious | similar,Islamic Terms
-Quran,Islam | Muslim | Arabic | religious,Islamic Terms
-Hadith,Islam | Muslim | Arabic | religious,Islamic Terms
-Sunnah,Islam | Muslim | Arabic | religious,Islamic Terms
-Salah,Islam | Muslim | Arabic | religious,Islamic Terms
-Zakat,Islam | Muslim | Arabic | religious,Islamic Terms
-Sawm,Islam | Muslim | Arabic | religious,Islamic Terms
-Hajj,Islam | Muslim | Arabic | religious,Islamic Terms
-Shahada,Islam | Muslim | Arabic | religious,Islamic Terms
-Iman,Islam | Muslim | Arabic | religious,Islamic Terms
-Taqwa,Islam | Muslim | Arabic | religious,Islamic Terms
-Dua,Islam | Muslim | Arabic | religious,Islamic Terms
-Dhikr,Islam | Muslim | Arabic | religious,Islamic Terms
-Jannah,Islam | Muslim | Arabic | religious,Islamic Terms
-Jahannam,Islam | Muslim | Arabic | religious,Islamic Terms
-Ramadan,Islam | Muslim | Arabic | religious,Islamic Terms
-Eid,Islam | Muslim | Arabic | religious,Islamic Terms
-Kaaba,Islam | Muslim | Arabic | religious,Islamic Terms
-Mecca,Islam | Muslim | Arabic | religious,Islamic Terms
-Medina,Islam | Muslim | Arabic | religious,Islamic Terms
-Masjid,Islam | Muslim | Arabic | religious,Islamic Terms
-Imam,Islam | Muslim | Arabic | religious,Islamic Terms
-Wudu,Islam | Muslim | Arabic | religious,Islamic Terms
-Mecca,mosque | holy | pilgrimage | similar,Islamic Locations
-Medina,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Jerusalem,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Kaaba,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Masjid al-Haram,Masjid | mosque | holy | Mecca,Islamic Locations
-Masjid al-Nabawi,Masjid | mosque | holy | Mecca,Islamic Locations
-Al-Aqsa,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Dome of the Rock,Dome | mosque | holy | Mecca,Islamic Locations
-Mount Arafat,Mount | mosque | holy | Mecca,Islamic Locations
-Mina,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Muzdalifah,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Safa,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Marwa,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Zamzam,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Cave Hira,Cave | mosque | holy | Mecca,Islamic Locations
-Cave Thawr,Cave | mosque | holy | Mecca,Islamic Locations
-Uhud,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Badr,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Quba,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Jannat al-Baqi,Jannat | mosque | holy | Mecca,Islamic Locations
-Mount Uhud,Mount | mosque | holy | Mecca,Islamic Locations
-Hudaybiyyah,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Taif,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Tabuk,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Khaybar,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Yemen,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Damascus,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Baghdad,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Cordoba,mosque | holy | Mecca | pilgrimage,Islamic Locations
-Salahuddin,scholar | Islamic | famous | history,Muslim Historical Figures
-Ibn Sina,Ibn | scholar | Islamic | famous,Muslim Historical Figures
-Al-Khwarizmi,scholar | Islamic | famous | history,Muslim Historical Figures
-Ibn Rushd,Ibn | scholar | Islamic | famous,Muslim Historical Figures
-Al-Ghazali,scholar | Islamic | famous | history,Muslim Historical Figures
-Ibn Battuta,Ibn | scholar | Islamic | famous,Muslim Historical Figures
-Al-Biruni,scholar | Islamic | famous | history,Muslim Historical Figures
-Ibn Khaldun,Ibn | scholar | Islamic | famous,Muslim Historical Figures
-Harun al-Rashid,Harun | scholar | Islamic | famous,Muslim Historical Figures
-Tariq ibn Ziyad,Tariq | scholar | Islamic | famous,Muslim Historical Figures
-Umar ibn Abdul Aziz,Umar | scholar | Islamic | famous,Muslim Historical Figures
-Imam Bukhari,Imam | scholar | Islamic | famous,Muslim Historical Figures
-Imam Muslim,Imam | scholar | Islamic | famous,Muslim Historical Figures
-Imam Abu Hanifa,Imam | scholar | Islamic | famous,Muslim Historical Figures
-Imam Malik,Imam | scholar | Islamic | famous,Muslim Historical Figures
-Imam Shafi,Imam | scholar | Islamic | famous,Muslim Historical Figures
-Imam Ahmad,Imam | scholar | Islamic | famous,Muslim Historical Figures
-Al-Farabi,scholar | Islamic | famous | history,Muslim Historical Figures
-Ibn Taymiyyah,Ibn | scholar | Islamic | famous,Muslim Historical Figures
-Al-Razi,scholar | Islamic | famous | history,Muslim Historical Figures
-Omar Khayyam,Omar | scholar | Islamic | famous,Muslim Historical Figures
-Fatima al-Fihri,Fatima | scholar | Islamic | famous,Muslim Historical Figures
-Nusaybah,scholar | Islamic | famous | history,Muslim Historical Figures
-Sultan Mehmed,Sultan | scholar | Islamic | famous,Muslim Historical Figures
+Karachi,Sea | Quaid | Sindh | Port | Biggest,Pakistani Cities
+Lahore,Minar-e-Pakistan | Badshahi Mosque | Punjab | Zinda Dilan | Anarkali,Pakistani Cities
+Islamabad,Capital | Faisal Mosque | Margalla | Pindi | Government,Pakistani Cities
+Rawalpindi,Raja Bazaar | Army | GHQ | Twin City | Islamabad,Pakistani Cities
+Faisalabad,Textile | Punjab | Ghanta Ghar | Lyallpur | Manchester,Pakistani Cities
+Multan,Mango | Saints | Shrines | Heat | Sohan Halwa,Pakistani Cities
+Peshawar,KPK | Pathan | Qissa Khwani | Chapli Kabab | Khyber,Pakistani Cities
+Quetta,Balochistan | Capital | Cold | Hazara | Dry Fruit,Pakistani Cities
+Sialkot,Football | Sports Goods | Iqbal | Cricket Bats | Export,Pakistani Cities
+Gujranwala,Pehlwan | Lahore | Chargha | GT Road | Punjab,Pakistani Cities
+Hyderabad,Sindh | Bangles | Rabri | Pakka Qila | Indus,Pakistani Cities
+Abbottabad,PMA | Army | Kakul | Hills | Hazara,Pakistani Cities
+Murree,Hill Station | Snow | Mall Road | Pindi | Holiday,Pakistani Cities
+Sukkur,Indus | Barrage | Sindh | Dates | Bridge,Pakistani Cities
+Bahawalpur,Nawab | Noor Mahal | Desert | Cholistan | Derawar Fort,Pakistani Cities
+Sargodha,Air Force | Kinnow | Pilot | Shaheen | Punjab,Pakistani Cities
+Gujrat,Fans | Pottery | Chenab | Punjab | Chaudhry,Pakistani Cities
+Larkana,Bhutto | Mohenjo-daro | Sindh | PPP | Garhi Khuda Bakhsh,Pakistani Cities
+Sheikhupura,Lahore | Punjab | Industry | Hiran Minar | Jahangir,Pakistani Cities
+Jhelum,River | Army | Rohtas Fort | GT Road | Mangla,Pakistani Cities
+Mardan,KPK | Pathan | Sugarcane | Peshawar | Takht Bhai,Pakistani Cities
+Kasur,Bulleh Shah | Methi | Border | Andarsay | Falooda,Pakistani Cities
+Rahim Yar Khan,Sheikh Zayed | Cotton | Sugar | South Punjab | Bahawalpur,Pakistani Cities
+Sahiwal,Cow | Buffalo | Harappa | Milk | Montgomery,Pakistani Cities
+Okara,Potato | Farming | Punjab | Renala | Sahiwal,Pakistani Cities
+Biryani,Rice | Chawal | Masala | Sindhi | Eid,Traditional Dishes
+Pulao,Rice | Chawal | Yakhni | Biryani | Peshawari,Traditional Dishes
+Nihari,Breakfast | Nalli | Shank | Old Delhi | Slow Cooked,Traditional Dishes
+Haleem,Daal | Wheat | Muharram | Ghotna | Meat,Traditional Dishes
+Karahi,Chicken | Wok | Tomato | Highway | Mutton,Traditional Dishes
+Korma,Yogurt | Dahi | Shaadi | Gravy | Almonds,Traditional Dishes
+Sajji,Balochi | Whole Chicken | Skewer | Lamb | Roast,Traditional Dishes
+Chapli Kabab,Peshawar | Flat | Mince | Tomato | Pathan,Traditional Dishes
+Seekh Kabab,Skewer | Mince | BBQ | Long | Coal,Traditional Dishes
+Paye,Trotters | Feet | Siri | Breakfast | Naan,Traditional Dishes
+Halwa Puri,Breakfast | Sunday | Chana | Sooji | Fried,Traditional Dishes
+Saag,Sarson | Spinach | Makki | Punjab | Green,Traditional Dishes
+Makki Ki Roti,Corn | Saag | Winter | Punjab | Butter,Traditional Dishes
+Daal Chawal,Lentils | Rice | Simple | Achaar | Ghar,Traditional Dishes
+Aloo Gosht,Potato | Meat | Mutton | Shorba | Salan,Traditional Dishes
+Koftay,Meatballs | Mince | Qeema | Round | Gravy,Traditional Dishes
+Katakat,Brain | Kidney | Tawa | Noise | Organs,Traditional Dishes
+Chargha,Chicken | Lahore | Whole | Fried | Steamed,Traditional Dishes
+Tikka,BBQ | Chicken | Boti | Coal | Red,Traditional Dishes
+Malai Boti,Cream | Chicken | BBQ | White | Boneless,Traditional Dishes
+Reshmi Kabab,Silky | Soft | Chicken | Mince | Cream,Traditional Dishes
+Gola Kabab,Round | Soft | Mince | Karachi | Melt,Traditional Dishes
+Bihari Kabab,Karachi | Paratha | Beef | Papaya | Smoky,Traditional Dishes
+Kunna,Chiniot | Clay Pot | Mutton | Punjab | Slow Cooked,Traditional Dishes
+Bong Paye,Bone Marrow | Nalli | Beef | Lahore | Shank,Traditional Dishes
+Salt,Namak | Sea | Khewra | White | Pinch,Spices
+Pepper,Kali Mirch | Black | Sneeze | Salt | Grinder,Spices
+Turmeric,Haldi | Yellow | Mayun | Doodh | Stain,Spices
+Cumin,Zeera | Seeds | Raita | Tarka | Daal,Spices
+Coriander,Dhania | Leaves | Green | Garnish | Chutney,Spices
+Cardamom,Elaichi | Green | Chai | Pod | Kheer,Spices
+Cinnamon,Darchini | Bark | Stick | Qehwa | Brown,Spices
+Clove,Laung | Toothache | Biryani | Nail | Oil,Spices
+Nutmeg,Jaifal | Brown | Grated | Mace | Seed,Spices
+Saffron,Zafran | Expensive | Zarda | Orange | Strands,Spices
+Fennel,Saunf | Green | Seeds | Digestion | Mouth Freshener,Spices
+Fenugreek,Methi | Bitter | Leaves | Seeds | Aloo,Spices
+Mustard Seeds,Rai | Sarson | Yellow | Black | Tarka,Spices
+Poppy Seeds,Khashkhash | Tiny | White | Halwa | Flower,Spices
+Sesame,Til | Seeds | Oil | Rewri | Bun,Spices
+Bay Leaf,Tez Patta | Dry | Pulao | Biryani | Aromatic,Spices
+Black Salt,Kala Namak | Pink | Chaat | Smell | Egg,Spices
+Chaat Masala,Tangy | Fruit | Dahi Baray | Sprinkle | Shan,Spices
+Garam Masala,Mix | Shan | National | Blend | Curry,Spices
+Tamarind,Imli | Sour | Chutney | Brown | Pods,Spices
+Mint,Pudina | Chutney | Fresh | Raita | Green,Spices
+Basil,Niazbo | Tukh Malanga | Pesto | Pizza | Leaves,Spices
+Mango,Aam | King | Summer | Sindhri | Chaunsa,Fruits
+Apple,Red | Seb | Newton | iPhone | Doctor,Fruits
+Banana,Kela | Yellow | Monkey | Peel | Dozen,Fruits
+Orange,Malta | Color | Peel | Citrus | Juice,Fruits
+Grapes,Angoor | Bunch | Kishmish | Green | Vine,Fruits
+Pomegranate,Anaar | Seeds | Red | Dana | Juice,Fruits
+Guava,Amrood | Green | Seeds | Chaat | Parrot,Fruits
+Watermelon,Tarbooz | Red | Green | Seeds | Summer,Fruits
+Melon,Kharbooza | Orange | Summer | Seeds | Sweet,Fruits
+Apricot,Khubani | Hunza | Dried | Orange | Gilgit,Fruits
+Peach,Aaru | Fuzzy | Swat | Soft | Pink,Fruits
+Plum,Aloo Bukhara | Purple | Sour | Dried | Prune,Fruits
+Pear,Nashpati | Green | Juicy | Apple | Teardrop,Fruits
+Strawberry,Red | Seeds | Cream | Milkshake | Berry,Fruits
+Cherry,Gilas | Red | Stem | Pair | Stone,Fruits
+Lychee,Litchi | Shell | White | Seed | Summer,Fruits
+Papaya,Papita | Orange | Seeds | Stomach | Green,Fruits
+Pineapple,Ananas | Spiky | Yellow | Crown | Pizza,Fruits
+Coconut,Nariyal | Water | Shell | Palm | Hairy,Fruits
+Date,Khajoor | Ramzan | Iftar | Arabia | Ajwa,Fruits
+Fig,Anjeer | Dried | Seeds | Surah | Purple,Fruits
+Mulberry,Shehtoot | Purple | Silk | Stain | Tree,Fruits
+Kinnow,Sargodha | Orange | Malta | Winter | Peel,Fruits
+Falsa,Purple | Sharbat | Summer | Small | Sour,Fruits
+Jamun,Purple | Tongue | Black | Salt | Monsoon,Fruits
+Potato,Aloo | Fries | Chips | Mash | Samosa,Vegetables
+Onion,Pyaz | Cry | Layers | Purple | Pakora,Vegetables
+Tomato,Tamatar | Red | Ketchup | Sauce | Salad,Vegetables
+Garlic,Lehsan | Smell | Breath | Adrak | Cloves,Vegetables
+Spinach,Palak | Iron | Leaves | Saag | Green,Vegetables
+Cauliflower,Gobhi | White | Aloo Gobi | Florets | Broccoli,Vegetables
+Cabbage,Band Gobhi | Leaves | Round | Salad | Layers,Vegetables
+Carrot,Gajar | Orange | Rabbit | Halwa | Eyes,Vegetables
+Radish,Mooli | White | Paratha | Crunchy | Root,Vegetables
+Turnip,Shaljam | Purple | Root | Winter | Gosht,Vegetables
+Peas,Matar | Green | Pod | Pulao | Round,Vegetables
+Okra,Bhindi | Ladyfinger | Slimy | Green | Fry,Vegetables
+Eggplant,Baingan | Brinjal | Purple | Bharta | Aubergine,Vegetables
+Cucumber,Kheera | Green | Raita | Cool | Salad,Vegetables
+Zucchini,Courgette | Squash | Green | Long | Summer,Vegetables
+Pumpkin,Kaddu | Orange | Big | Halwa | Round,Vegetables
+Bitter Gourd,Karela | Kadwa | Green | Diabetes | Spiky,Vegetables
+Bottle Gourd,Lauki | Ghiya | Green | Long | Halwa,Vegetables
+Capsicum,Shimla Mirch | Bell Pepper | Green | Stuffed | Qeema,Vegetables
+Chili,Mirch | Spicy | Hot | Green | Red,Vegetables
+Lemon,Nimbu | Sour | Yellow | Juice | Khatta,Fruits
+Beetroot,Chukandar | Red | Purple | Salad | Juice,Vegetables
+Shalwar,Kameez | Pajama | Trousers | Nara | Baggy,Clothing
+Kameez,Shalwar | Shirt | Kurta | Long | Suit,Clothing
+Kurta,Kameez | Shalwar | Men | Eid | Shirt,Clothing
+Dupatta,Chunni | Scarf | Head | Women | Shoulder,Clothing
+Sari,India | Wrap | Bangladesh | Blouse | Six Yards,Clothing
+Lehnga,Bride | Wedding | Choli | Skirt | Heavy,Clothing
+Sherwani,Groom | Dulha | Wedding | Long Coat | Quaid,Clothing
+Waistcoat,Koti | Sleeveless | Kurta | Buttons | Suit,Clothing
+Turban,Pagri | Head | Dastar | Wrap | Pathan,Clothing
+Scarf,Neck | Muffler | Winter | Wool | Wrap,Clothing
+Shawl,Chaadar | Winter | Wool | Kashmiri | Wrap,Clothing
+Ajrak,Sindh | Block Print | Red | Topi | Shawl,Clothing
+Topi,Cap | Head | Namaz | Jinnah | Sindhi,Clothing
+Vest,Baniyan | Undershirt | Sleeveless | White | Inner,Clothing
+Jacket,Leather | Zip | Winter | Denim | Pockets,Clothing
+Coat,Winter | Long | Lab | Pant | Warm,Clothing
+Sweater,Wool | Winter | Knit | Jersey | Warm,Clothing
+Socks,Feet | Moze | Shoes | Pair | Smell,Clothing
+Gloves,Hands | Dastaane | Fingers | Winter | Boxing,Clothing
+Tie,Neck | Knot | Office | Shirt | Suit,Clothing
+Belt,Waist | Buckle | Leather | Pants | Kamar,Clothing
+Trousers,Pants | Legs | Formal | Office | Jeans,Clothing
+Jeans,Denim | Blue | Pants | Torn | Tight,Clothing
+Shirt,Kameez | Buttons | Collar | Sleeves | Formal,Clothing
+Frock,Girls | Dress | Little | Skirt | Eid,Clothing
+Chair,Kursi | Sit | Legs | Seat | Table,Furniture
+Table,Mez | Chair | Dining | Legs | Top,Furniture
+Sofa,Couch | Drawing Room | Sit | Cushions | Comfortable,Furniture
+Bed,Sleep | Bedroom | Charpai | Mattress | Pillow,Furniture
+Wardrobe,Almari | Clothes | Hangers | Bedroom | Doors,Furniture
+Cabinet,Drawers | Kitchen | Shelf | Medicine | Doors,Furniture
+Desk,Study | Table | Office | Laptop | Chair,Furniture
+Stool,Seat | Three Legs | No Back | Small | Peerhi,Furniture
+Bench,Park | Long | Seat | School | Bus Stop,Furniture
+Bookshelf,Books | Library | Shelves | Read | Rack,Furniture
+Dressing Table,Mirror | Makeup | Drawers | Bedroom | Comb,Furniture
+Mirror,Sheesha | Aaina | Reflection | Face | Glass,Furniture
+Lamp,Light | Bulb | Table | Shade | Night,Furniture
+Carpet,Qaleen | Floor | Persian | Wall To Wall | Vacuum,Furniture
+Curtain,Parda | Window | Cloth | Rod | Close,Furniture
+Mattress,Bed | Sleep | Foam | Gadda | Spring,Furniture
+Pillow,Takiya | Head | Sleep | Bed | Soft,Furniture
+Cushion,Sofa | Soft | Gaddi | Sit | Cover,Furniture
+Blanket,Razai | Kambal | Winter | Warm | Cover,Furniture
+Sheet,Chaadar | Bed | Cover | Cotton | Bistar,Furniture
+Cot,Baby | Bed | Charpai | Small | Camping,Furniture
+Cradle,Jhoola | Baby | Rock | Sleep | Lori,Furniture
+Recliner,Chair | Lean Back | Relax | Footrest | Comfortable,Furniture
+Spoon,Chamach | Eat | Soup | Tea | Stir,Kitchen Items
+Fork,Kanta | Eat | Prongs | Spoon | Knife,Kitchen Items
+Knife,Churi | Cut | Sharp | Chop | Blade,Kitchen Items
+Plate,Thaali | Dinner | Eat | Round | Dish,Kitchen Items
+Bowl,Pyala | Soup | Cereal | Round | Deep,Kitchen Items
+Glass,Gilaas | Water | Drink | Clear | Kaanch,Kitchen Items
+Cup,Tea | Mug | Saucer | Handle | Coffee,Kitchen Items
+Mug,Coffee | Handle | Big | Cup | Tea,Kitchen Items
+Jug,Water | Pour | Pitcher | Lassi | Handle,Kitchen Items
+Teapot,Chai | Kettle | Pour | Spout | Lid,Kitchen Items
+Pan,Fry | Handle | Non Stick | Egg | Omelette,Kitchen Items
+Pot,Handi | Degchi | Cook | Boil | Lid,Kitchen Items
+Cooker,Pressure | Whistle | Steam | Gas | Daal,Kitchen Items
+Tawa,Roti | Paratha | Flat | Pan | Hot,Kitchen Items
+Rolling Pin,Belan | Roti | Dough | Atta | Flat,Kitchen Items
+Grater,Carrot | Cheese | Kaddu Kash | Shred | Mooli,Kitchen Items
+Peeler,Peel | Potato | Skin | Chilka | Carrot,Kitchen Items
+Strainer,Chhanni | Chai | Pasta | Holes | Filter,Kitchen Items
+Tongs,Chimta | Grab | Pick | Hot | BBQ,Kitchen Items
+Ladle,Doi | Spoon | Soup | Serve | Daig,Kitchen Items
+Tray,Serve | Tea | Carry | Waiter | Guests,Kitchen Items
+Bottle,Water | Plastic | Cap | Cold Drink | Feeder,Kitchen Items
+Jar,Lid | Glass | Pickle | Honey | Jam,Kitchen Items
+Container,Box | Tupperware | Plastic | Lid | Store,Kitchen Items
+Lion,Sher | King | Jungle | Roar | Mane,Animals
+Tiger,Baagh | Stripes | Orange | Jungle | Bengal,Animals
+Elephant,Haathi | Trunk | Tusks | Big Ears | Grey,Animals
+Horse,Ghora | Ride | Tonga | Race | Saddle,Animals
+Dog,Kutta | Bark | Pet | Loyal | Bone,Animals
+Cat,Billi | Meow | Pet | Milk | Whiskers,Animals
+Cow,Gai | Milk | Moo | Eid | Beef,Animals
+Buffalo,Bhains | Milk | Black | Horns | Eid,Animals
+Goat,Bakra | Eid | Qurbani | Mutton | Beard,Animals
+Sheep,Bhed | Wool | Dumba | Lamb | Baa,Animals
+Camel,Oont | Desert | Hump | Arab | Thar,Animals
+Donkey,Gadha | Stupid | Load | Dhenchu | Cart,Animals
+Monkey,Bandar | Banana | Tree | Madari | Jump,Animals
+Bear,Bhaloo | Honey | Hug | Teddy | Polar,Animals
+Deer,Hiran | Antlers | Fast | Spots | Jungle,Animals
+Rabbit,Khargosh | Carrot | Ears | Hop | White,Animals
+Fox,Lomri | Clever | Khatte Angoor | Tail | Red,Animals
+Wolf,Bhediya | Howl | Moon | Pack | Jungle,Animals
+Snake,Saanp | Poison | Hiss | Cobra | Bite,Animals
+Crocodile,Magarmach | River | Jaws | Tears | Alligator,Animals
+Turtle,Kachwa | Shell | Slow | Rabbit | Race,Animals
+Frog,Maindak | Jump | Pond | Croak | Green,Animals
+Mouse,Chooha | Cheese | Computer | Cat | Small,Animals
+Squirrel,Gilehri | Nuts | Tree | Stripes | Tail,Animals
+Eagle,Uqaab | Shaheen | Iqbal | Prey | Fly,Birds
+Sparrow,Chirya | Small | Brown | Chirp | Nest,Birds
+Pigeon,Kabootar | Roof | Message | Grey | Daana,Birds
+Parrot,Tota | Green | Talk | Copy | Mitthu,Birds
+Crow,Kawwa | Black | Caw | Clever | Guest,Birds
+Peacock,Mor | Tail | Feathers | Rain | Colourful,Birds
+Hen,Murghi | Egg | Chicken | Cluck | Farm,Birds
+Rooster,Murgha | Kukroo-koo | Morning | Wake Up | Comb,Birds
+Duck,Batakh | Quack | Water | Pond | Swim,Birds
+Swan,Hans | White | Lake | Long Neck | Graceful,Birds
+Owl,Ullu | Night | Wise | Idiot | Hoot,Birds
+Hawk,Baaz | Prey | Hunt | Falcon | Eyes,Birds
+Kite,Cheel | Patang | Sky | Circle | Prey,Birds
+Vulture,Gidh | Dead | Carcass | Bald | Scavenger,Birds
+Ostrich,Shuturmurgh | Biggest | Egg | Sand | Run,Birds
+Penguin,Ice | Black And White | Antarctica | Waddle | Cold,Birds
+Flamingo,Pink | One Leg | Long Legs | Lake | Shrimp,Birds
+Woodpecker,Tree | Beak | Hole | Knock | Drill,Birds
+Kingfisher,Dive | Blue | River | Beak | Hunt,Birds
+Cuckoo,Koel | Voice | Clock | Crazy | Black,Birds
+Dove,Fakhta | Peace | White | Olive | Coo,Birds
+Myna,Maina | Talk | Yellow Beak | Brown | Tota,Birds
+Bulbul,Chirp | Nightingale | Garden | Flower | Poetry,Birds
+Chakor,National Bird | Pakistan | Partridge | Moon | Mountains,Birds
+Cricket,Bat | Babar | Wicket | Imran Khan | World Cup,Sports
+Hockey,Stick | National Game | Goal | Field | Ice,Sports
+Football,Goal | Ball | Penalty | Kick | FIFA,Sports
+Tennis,Racket | Serve | Wimbledon | Court | Net,Sports
+Squash,Jahangir Khan | Wall | Racket | Jansher | Court,Sports
+Badminton,Shuttlecock | Racket | Net | Chirya | Feather,Sports
+Boxing,Punch | Gloves | Ring | Muhammad Ali | Knockout,Sports
+Wrestling,Kushti | Pin | Pehalwan | Gama | Akhara,Sports
+Kabaddi,Punjab | Breath | Touch | Raid | Village,Sports
+Polo,Horse | Mallet | Shandur | Gilgit | Chitral,Sports
+Golf,Hole | Club | Ball | Course | Putt,Sports
+Swimming,Pool | Water | Tairna | Dive | Laps,Sports
+Running,Daurna | Race | Track | Marathon | Sprint,Sports
+Volleyball,Net | Spike | Beach | Smash | Serve,Sports
+Basketball,Hoop | Tall | Dribble | Slam Dunk | Court,Sports
+Snooker,Cue | Table | Pocket | Muhammad Yousuf | Balls,Sports
+Table Tennis,Ping Pong | Paddle | Net | China | Bat,Sports
+Archery,Bow | Arrow | Target | Teer | Kaman,Sports
+Shooting,Gun | Target | Bullet | Rifle | Aim,Sports
+Skiing,Snow | Mountain | Slope | Poles | Naltar,Sports
+Skating,Ice | Rink | Wheels | Roller | Glide,Sports
+Karate,Black Belt | Kick | Chop | Martial Arts | Japan,Sports
+Judo,Throw | Belt | Japanese | Grip | Mat,Sports
+Gymnastics,Flip | Olympics | Balance | Beam | Flexible,Sports
+Badshahi Mosque,Lahore | Aurangzeb | Mughal | Masjid | Red,Historical Places
+Minar-e-Pakistan,Lahore | Resolution | 1940 | Iqbal Park | Tower,Historical Places
+Faisal Mosque,Islamabad | Margalla | Saudi | King | Masjid,Historical Places
+Lahore Fort,Shahi Qila | Akbar | Sheesh Mahal | Mughal | Badshahi,Historical Places
+Shalimar Gardens,Lahore | Shah Jahan | Bagh | Fountains | Mughal,Historical Places
+Rohtas Fort,Jhelum | Sher Shah Suri | Qila | Gates | Walls,Historical Places
+Mohenjo-daro,Indus | Larkana | Sindh | Priest King | Ruins,Historical Places
+Harappa,Indus | Sahiwal | Civilization | Ruins | Ravi,Historical Places
+Taxila,Gandhara | Buddha | Rawalpindi | Museum | Ruins,Historical Places
+Hiran Minar,Sheikhupura | Jahangir | Deer | Tower | Pond,Historical Places
+Katas Raj,Hindu | Temple | Chakwal | Pond | Salt Range,Historical Places
+Derawar Fort,Cholistan | Bahawalpur | Desert | Qila | Walls,Historical Places
+Ranikot Fort,Great Wall | Sindh | Jamshoro | Qila | Walls,Historical Places
+Baltit Fort,Hunza | Karimabad | Mir | Qila | Altit,Historical Places
+Noor Mahal,Bahawalpur | Nawab | Palace | White | Abbasi,Historical Places
+Wazir Khan Mosque,Lahore | Tiles | Delhi Gate | Shah Jahan | Masjid,Historical Places
+Tomb of Jahangir,Shahdara | Lahore | Nur Jahan | Mughal | Ravi,Historical Places
+Mazar-e-Quaid,Jinnah | Karachi | Tomb | White | Founder,Historical Places
+Ziarat Residency,Quaid | Balochistan | Juniper | Last Days | Quetta,Historical Places
+Khyber Pass,Peshawar | Afghanistan | Torkham | Landi Kotal | Mountains,Historical Places
+Frere Hall,Karachi | British | Sadequain | Library | Victorian,Historical Places
+Mohatta Palace,Karachi | Clifton | Fatima Jinnah | Museum | Pink,Historical Places
+Doctor,Hospital | Stethoscope | Injection | Patient | Medicine,Occupations
+Teacher,School | Ustad | Class | Students | Homework,Occupations
+Pilot,Plane | Fly | Cockpit | Airport | Captain,Occupations
+Soldier,Army | Fauji | Gun | Uniform | War,Occupations
+Police,Thana | Chor | Uniform | Arrest | Challan,Occupations
+Lawyer,Wakeel | Court | Case | Black Coat | Client,Occupations
+Judge,Court | Hammer | Verdict | Insaaf | Sentence,Occupations
+Chef,Cook | Kitchen | Khansama | Hat | Apron,Occupations
+Farmer,Kisan | Fields | Crops | Village | Tractor,Occupations
+Driver,Car | Steering | Chauffeur | Licence | Gaari,Occupations
+Tailor,Darzi | Stitch | Kapray | Silai | Measurement,Occupations
+Barber,Nai | Hair | Haircut | Shave | Salon,Occupations
+Carpenter,Wood | Furniture | Tarkhan | Hammer | Saw,Occupations
+Plumber,Pipe | Leak | Water | Tap | Wrench,Occupations
+Electrician,Wire | Bijli | Current | Light | Shock,Occupations
+Mechanic,Car | Repair | Engine | Garage | Workshop,Occupations
+Painter,Rang | Brush | Wall | Ladder | Colour,Occupations
+Writer,Book | Author | Pen | Novel | Likhna,Occupations
+Artist,Paint | Drawing | Canvas | Brush | Creative,Occupations
+Banker,Money | Paisa | Loan | Account | Vault,Occupations
+Accountant,Hisaab | Tax | Numbers | CA | Audit,Occupations
+Scientist,Lab | Experiment | Einstein | Research | Invention,Occupations
+Car,Gaari | Drive | Suzuki | Corolla | Four Wheels,Transport
+Bus,Passengers | Stop | Conductor | Daewoo | Seats,Transport
+Truck,Goods | Load | Highway | Heavy | Painted,Transport
+Bike,Motorcycle | Honda | Seventy | Helmet | Two Wheels,Transport
+Cycle,Pedal | Handlebar | Saikal | Chain | Bell,Transport
+Rickshaw,Three Wheels | Auto | CNG | Fare | Tuk Tuk,Transport
+Chingchi,Rickshaw | Motorcycle | Sawari | Cheap | Shared,Transport
+Train,Railway | Station | Track | Engine | Rail Gaari,Transport
+Airplane,Jahaz | Fly | Airport | Pilot | PIA,Transport
+Boat,Kashti | Water | Row | River | Sail,Transport
+Ship,Sea | Jahaz | Anchor | Port | Captain,Transport
+Van,Hiace | Suzuki | Carry | School | Passengers,Transport
+Taxi,Uber | Careem | Yellow | Fare | Meter,Transport
+Scooter,Vespa | Two Wheels | Kick | Electric | Small,Transport
+Tractor,Farmer | Kisan | Fields | Trolley | Massey,Transport
+Trolley,Luggage | Airport | Push | Cart | Shopping,Transport
+Ambulance,Hospital | Siren | Edhi | Emergency | Patient,Transport
+Fire Truck,Ladder | Water | Siren | Aag | Rescue 1122,Transport
+Police Car,Siren | Patrol | Thana | Cop | Chase,Transport
+Jeep,Off Road | Army | Four By Four | Safari | Rally,Transport
+Helicopter,Propeller | Fly | Blades | Chopper | Army,Transport
+Rocket,Space | Moon | NASA | Launch | Astronaut,Transport
+Metro Bus,Lahore | Corridor | Shahbaz | Jangla | Station,Transport
+Orange Line,Lahore | Train | Metro | Shahbaz | Track,Transport
+Tonga,Horse | Ghora | Cart | Old Lahore | Kochwan,Transport
+Pen,Ink | Write | Ballpoint | Likhna | Paper,Stationery
+Pencil,Lead | Write | Eraser | Sharpener | Draw,Stationery
+Eraser,Rubber | Mistake | Pencil | Rub | Clean,Stationery
+Sharpener,Pencil | Blade | Tip | Shavings | Twist,Stationery
+Ruler,Scale | Line | Straight | Measure | Inches,Stationery
+Notebook,Copy | Pages | Lines | Spiral | Homework,Stationery
+Paper,Kaghaz | Sheet | A4 | Page | Print,Stationery
+Glue,Sticky | Stick | Gond | Elfy | UHU,Stationery
+Marker,Whiteboard | Permanent | Thick | Pen | Ink,Stationery
+Highlighter,Yellow | Neon | Mark | Underline | Notes,Stationery
+Stapler,Pins | Sheets | Press | Office | Attach,Stationery
+Pin,Sharp | Prick | Needle | Safety | Board,Stationery
+Clip,Paper | Binder | Hold | Hair | Metal,Stationery
+Tape,Sticky | Scotch | Roll | Seal | Transparent,Stationery
+Calculator,Maths | Numbers | Add | Plus | Casio,Stationery
+Compass,Circle | Direction | North | Needle | Geometry,Stationery
+Protractor,Angle | Degrees | Geometry | Semicircle | Box,Stationery
+Folder,File | Documents | Papers | Computer | Organize,Stationery
+Envelope,Letter | Lifafa | Stamp | Post | Seal,Stationery
+Diary,Secrets | Daily | Write | Notes | Dear,Stationery
+Chart,Paper | Graph | Poster | Project | Pie,Stationery
+Card,Shaadi | Greeting | Eid | Visiting | ID,Stationery
+Ink,Pen | Fountain | Blue | Siyahi | Printer,Stationery
+Red,Laal | Blood | Apple | Danger | Rose,Colors
+Blue,Neela | Sky | Sea | Jeans | Peacock,Colors
+Green,Hara | Pakistan | Grass | Leaves | Flag,Colors
+Yellow,Peela | Banana | Sun | Lemon | Mango,Colors
+Purple,Jamni | Grapes | Brinjal | Violet | Baingani,Colors
+Pink,Gulabi | Girls | Candy Floss | Rose | Light Red,Colors
+Black,Kala | Dark | Night | Coal | Hair,Colors
+White,Safaid | Milk | Snow | Clouds | Ihram,Colors
+Grey,Silver | Ash | Clouds | Elephant | Hair,Colors
+Brown,Bhoora | Chocolate | Wood | Coffee | Soil,Colors
+Maroon,Dark Red | Bridal | Beetroot | Mehroon | Lehnga,Colors
+Turquoise,Blue | Green | Sea | Feroza | Stone,Colors
+Beige,Light Brown | Sand | Camel | Neutral | Paint,Colors
+Cream,Malai | Off White | Butter | Milk | Face,Colors
+Indigo,Rainbow | Blue | Dark | Purple | Neel,Colors
+Magenta,Pink | Purple | Bright | Printer | Hot,Colors
+Cyan,Blue | Light Blue | Aqua | Printer | Sky,Colors
+Olive,Green | Oil | Zaitoon | Army | Khaki,Colors
+Navy,Dark Blue | Blazer | Uniform | Sailor | Ship,Colors
+Head,Sar | Brain | Hair | Top | Skull,Body Parts
+Eye,Aankh | See | Look | Glasses | Blink,Body Parts
+Ear,Kaan | Behra | Listen | Jhumka | Sound,Body Parts
+Nose,Naak | Smell | Breathe | Sneeze | Face,Body Parts
+Mouth,Munh | Eat | Talk | Lips | Teeth,Body Parts
+Hand,Haath | Fingers | Palm | Wave | Wrist,Body Parts
+Foot,Pair | Toes | Walk | Shoe | Heel,Body Parts
+Leg,Taang | Walk | Knee | Thigh | Run,Body Parts
+Arm,Baazu | Elbow | Hand | Muscle | Shoulder,Body Parts
+Finger,Ungli | Ring | Point | Nail | Five,Body Parts
+Thumb,Angootha | Finger | Hand | Fingerprint | Like,Body Parts
+Knee,Ghutna | Leg | Bend | Kneel | Joint,Body Parts
+Elbow,Kohni | Arm | Bend | Joint | Funny Bone,Body Parts
+Shoulder,Kandha | Shrug | Arm | Neck | Carry,Body Parts
+Neck,Gardan | Head | Throat | Scarf | Giraffe,Body Parts
+Hair,Baal | Head | Comb | Long | Shampoo,Body Parts
+Tooth,Daant | Brush | Dentist | Bite | Cavity,Body Parts
+Tongue,Zubaan | Taste | Lick | Mouth | Talk,Body Parts
+Lip,Hont | Mouth | Smile | Pout | Gloss,Body Parts
+Chin,Thodi | Face | Beard | Jaw | Mouth,Body Parts
+Cheek,Gaal | Face | Pinch | Dimple | Blush,Body Parts
+Forehead,Matha | Face | Head | Sajda | Eyebrows,Body Parts
+Stomach,Pet | Hungry | Food | Belly | Ache,Body Parts
+Back,Kamar | Spine | Behind | Front | Pain,Body Parts
+Chest,Seena | Heart | Lungs | Front | Breathe,Body Parts
+Ring,Angoothi | Finger | Engagement | Diamond | Nikah,Jewelry
+Necklace,Haar | Neck | Chain | Pendant | Gold,Jewelry
+Bangle,Choori | Wrist | Glass | Kangan | Mehndi,Jewelry
+Earring,Bali | Lobe | Jhumka | Pierce | Stud,Jewelry
+Nose Pin,Nath | Laung | Koka | Pierce | Bride,Jewelry
+Anklet,Payal | Ankle | Foot | Silver | Bells,Jewelry
+Bracelet,Wrist | Hand | Chain | Charm | Gold,Jewelry
+Chain,Zanjeer | Neck | Links | Gold | Lock,Jewelry
+Locket,Pendant | Photo | Open | Neck | Heart,Jewelry
+Tiara,Princess | Head | Crown | Bride | Queen,Jewelry
+Crown,King | Queen | Head | Taj | Throne,Jewelry
+Diamond,Heera | Ring | Sparkle | Expensive | Carat,Jewelry
+Gold,Sona | Yellow | Tola | Medal | Zakat,Jewelry
+Silver,Chandi | Grey | Second | Medal | Spoon,Jewelry
+Pearl,Moti | White | Oyster | Sea | Necklace,Jewelry
+Ruby,Laal | Red | Stone | Gem | Yaqoot,Jewelry
+Emerald,Zamurrad | Green | Stone | Gem | Panna,Jewelry
+Sapphire,Neelam | Blue | Stone | Gem | Precious,Jewelry
+Choker,Neck | Tight | Necklace | Short | Bridal,Jewelry
+Jhumka,Ear | Bell | Earring | Hanging | Bali,Jewelry
+Matha Patti,Forehead | Tikka | Bride | Head | Chain,Jewelry
+Brooch,Pin | Dupatta | Coat | Badge | Shawl,Jewelry
+Stud,Ear | Small | Earring | Diamond | Nose,Jewelry
+Sun,Sooraj | Hot | Day | Light | Morning,Nature
+Moon,Chaand | Night | Eid | Crescent | Full,Nature
+Star,Sitara | Night | Twinkle | Sky | Shine,Nature
+Sky,Aasmaan | Blue | Clouds | Up | Birds,Nature
+Cloud,Baadal | Sky | White | Rain | Grey,Nature
+Rain,Baarish | Water | Umbrella | Monsoon | Drops,Nature
+Snow,Barf | White | Cold | Murree | Winter,Nature
+Wind,Hawa | Blow | Air | Breeze | Kite,Nature
+Storm,Toofan | Thunder | Lightning | Wind | Cyclone,Nature
+River,Darya | Indus | Ravi | Flow | Bridge,Nature
+Sea,Samandar | Beach | Waves | Salty | Clifton,Nature
+Ocean,Samandar | Pacific | Atlantic | Deep | Whale,Nature
+Lake,Jheel | Saiful Muluk | Boat | Still | Water,Nature
+Pond,Talab | Small | Ducks | Frogs | Village,Nature
+Mountain,Pahar | K2 | Everest | Peak | Climb,Nature
+Hill,Pahari | Small | Slope | Murree | Climb,Nature
+Valley,Waadi | Swat | Hunza | Between | Mountains,Nature
+Forest,Jungle | Trees | Animals | Wood | Dense,Nature
+Tree,Darakht | Leaves | Branches | Trunk | Roots,Nature
+Flower,Phool | Rose | Petals | Smell | Garden,Nature
+Grass,Ghaas | Green | Lawn | Cow | Field,Nature
+Leaf,Patta | Green | Branch | Autumn | Tree,Nature
+Sand,Ret | Beach | Desert | Thar | Castle,Nature
+Rock,Pathar | Hard | Boulder | Heavy | Throw,Nature
+TV,Television | Remote | Channel | News | Cricket,Electronics
+Radio,FM | Station | News | Commentary | Signal,Electronics
+Computer,PC | Monitor | Desktop | Internet | Windows,Electronics
+Laptop,Computer | Portable | Keyboard | Charger | Bag,Electronics
+Mobile,Phone | Call | Message | Smartphone | iPhone,Electronics
+Tablet,iPad | Big Phone | Touch | Screen | Android,Electronics
+Camera,Photo | Picture | Click | Lens | Selfie,Electronics
+Speaker,Sound | Loud | Volume | Bluetooth | Bass,Electronics
+Headphones,Ears | Listen | Wire | Bluetooth | Earphones,Electronics
+Mouse,Click | Cursor | Computer | Scroll | Chooha,Electronics
+Keyboard,Type | Keys | Letters | Computer | Buttons,Electronics
+Printer,Paper | Ink | Copy | Office | Cartridge,Electronics
+Scanner,Document | PDF | Barcode | Copy | Glass,Electronics
+Fan,Pankha | Ceiling | Air | Spin | Garmi,Electronics
+AC,Air Conditioner | Cold | Cool | Summer | Bill,Electronics
+Heater,Garam | Winter | Gas | Warm | Electric,Electronics
+Fridge,Refrigerator | Cold | Freezer | Ice | Kitchen,Electronics
+Oven,Bake | Cake | Kitchen | Hot | Pizza,Electronics
+Microwave,Heat | Beep | Leftovers | Popcorn | Kitchen,Electronics
+Iron,Istri | Clothes | Press | Wrinkles | Steam,Electronics
+Blender,Shake | Mix | Smoothie | Lassi | Grind,Electronics
+Toaster,Bread | Toast | Breakfast | Pop | Slice,Electronics
+Juicer,Juice | Fruit | Orange | Squeeze | Fresh,Electronics
+Watch,Wrist | Time | Hands | Strap | Smart,Electronics
+Clock,Ghari | Wall | Time | Alarm | Tick,Electronics
+Hammer,Hathora | Nail | Hit | Bang | Carpenter,Tools
+Nail,Keel | Hammer | Sharp | Wall | Wood,Tools
+Screw,Twist | Nut | Turn | Wood | Thread,Tools
+Screwdriver,Turn | Twist | Bolt | Tighten | Flathead,Tools
+Wrench,Spanner | Nut | Bolt | Tighten | Plumber,Tools
+Pliers,Plas | Grip | Wire | Bend | Electrician,Tools
+Saw,Wood | Cut | Teeth | Carpenter | Aara,Tools
+Drill,Hole | Wall | Bit | Screw | Machine,Tools
+Axe,Kulhari | Wood | Chop | Tree | Lakarhara,Tools
+Shovel,Dig | Soil | Sand | Belcha | Hole,Tools
+Rake,Leaves | Garden | Grass | Teeth | Collect,Tools
+Hoe,Farmer | Field | Soil | Kudaal | Weeds,Tools
+Ladder,Climb | Steps | Seedhi | Roof | Up,Tools
+Tape Measure,Inch | Length | Feet | Darzi | Roll,Tools
+Level,Bubble | Straight | Flat | Spirit | Wall,Tools
+Chisel,Hammer | Wood | Carve | Stone | Sculpt,Tools
+File,Rub | Smooth | Nails | Rough | Metal,Tools
+Clamp,Hold | Tight | Squeeze | Grip | Table,Tools
+Cutter,Blade | Box | Paper | Sharp | Slide,Tools
+Torch,Light | Battery | Dark | Loadshedding | Flashlight,Tools
+Brush,Paint | Teeth | Hair | Bristles | Wall,Tools
+Cotton,Kapaas | Summer | Plant | White | Crop,Fabrics
+Silk,Resham | Worm | Shiny | Smooth | China,Fabrics
+Wool,Oon | Sheep | Sweater | Winter | Knit,Fabrics
+Lawn,Summer | Suit | Print | Sale | Grass,Fabrics
+Linen,Flax | Wrinkle | Summer | Sheets | Breathable,Fabrics
+Khaddar,Winter | Thick | Handloom | Coarse | Suit,Fabrics
+Velvet,Makhmal | Soft | Smooth | Winter | Shawl,Fabrics
+Chiffon,Sheer | Dupatta | Light | Flowy | Thin,Fabrics
+Georgette,Sheer | Crinkle | Dupatta | Flowy | Saree,Fabrics
+Denim,Jeans | Blue | Jacket | Thick | Cotton,Fabrics
+Leather,Chamra | Shoes | Jacket | Belt | Animal,Fabrics
+Polyester,Synthetic | Plastic | Sweat | Wrinkle | Cheap,Fabrics
+Rayon,Synthetic | Viscose | Silk | Shiny | Smooth,Fabrics
+Satin,Shiny | Smooth | Silky | Glossy | Pillowcase,Fabrics
+Net,Holes | Mesh | Dupatta | Sheer | Fishing,Fabrics
+Banarasi,Saree | Zari | Gold | India | Bridal,Fabrics
+Jamawar,Shawl | Kashmir | Pattern | Bridal | Embroidered,Fabrics
+Organza,Sheer | Stiff | Dupatta | Crisp | Shiny,Fabrics
+Pashmina,Shawl | Kashmir | Goat | Winter | Warm,Fabrics
+Jute,Sack | Bori | Rope | Bengal | Rough,Fabrics
+Nylon,Synthetic | Stretch | Rope | Plastic | Socks,Fabrics
+Spandex,Stretch | Lycra | Tight | Elastic | Gym,Fabrics
+Fleece,Sheep | Warm | Winter | Jacket | Fuzzy,Fabrics
+Corduroy,Lines | Ridges | Trousers | Ribbed | Thick,Fabrics
+Canvas,Painting | Tent | Shoes | Thick | Bag,Fabrics
+Water,Paani | Thirsty | Bottle | Glass | Tap,Beverages
+Milk,Doodh | Cow | White | Buffalo | Calcium,Beverages
+Tea,Chai | Doodh Patti | Cup | Kettle | Biscuit,Beverages
+Coffee,Caffeine | Beans | Brown | Bitter | Nescafe,Beverages
+Juice,Orange | Fresh | Squeeze | Fruit | Apple,Beverages
+Lassi,Dahi | Yogurt | Punjab | Meethi | Namkeen,Beverages
+Shake,Milk | Banana | Mango | Blender | Thick,Beverages
+Smoothie,Blender | Fruit | Yogurt | Thick | Healthy,Beverages
+Lemonade,Nimbu | Shikanjvi | Lemon | Sour | Sugar,Beverages
+Squash Drink,Concentrate | Orange | Dilute | Bottle | Mix,Beverages
+Sherbet,Sharbat | Iftar | Sugar | Pink | Garmi,Beverages
+Rooh Afza,Hamdard | Red | Sharbat | Ramzan | Iftar,Beverages
+Kanji,Carrot | Gajar | Fermented | Purple | Sour,Beverages
+Sattu,Chana | Flour | Roasted | Gur | Summer,Beverages
+Buttermilk,Chaach | Lassi | Dahi | Namkeen | Jeera,Beverages
+Green Tea,Healthy | Leaves | Kehwa | Weight Loss | Bag,Beverages
+Kashmiri Chai,Pink | Pista | Namkeen | Shadi | Badam,Beverages
+Doodh Soda,Milk | Sprite | Lahore | Fizzy | Bottle,Beverages
+Cold Drink,Coke | Pepsi | Fizzy | Bottle | Soda,Beverages
+Energy Drink,Red Bull | Sting | Caffeine | Can | Wings,Beverages
+Soup,Yakhni | Chicken | Corn | Bowl | Winter,Beverages
+Cocoa,Chocolate | Hot | Powder | Milk | Brown,Beverages
+Gulab Jamun,Chashni | Brown | Round | Mithai | Khoya,Desserts
+Barfi,Mithai | Square | Khoya | Silver | Box,Desserts
+Jalebi,Orange | Spiral | Syrup | Crispy | Fried,Desserts
+Laddu,Round | Ball | Yellow | Motichoor | Mithai,Desserts
+Halwa,Suji | Gajar | Ghee | Puri | Nashta,Desserts
+Kheer,Rice | Milk | Firni | Eid | Elaichi,Desserts
+Custard,Yellow | Powder | Milk | Fruit | Jelly,Desserts
+Cake,Birthday | Candles | Bake | Slice | Icing,Desserts
+Pastry,Cream | Slice | Bakery | Layers | Cake,Desserts
+Ice Cream,Cone | Cold | Kulfi | Scoop | Summer,Desserts
+Chocolate,Cadbury | Dairy Milk | Brown | Cocoa | Bar,Desserts
+Cookie,Chocolate Chip | Bake | Crunchy | Jar | Round,Desserts
+Biscuit,Chai | Dip | Packet | Rusk | Peek Freans,Desserts
+Brownie,Chocolate | Square | Fudge | Bake | Gooey,Desserts
+Pudding,Bread | Caramel | Wobbly | Bowl | Spoon,Desserts
+Trifle,Custard | Jelly | Cream | Sponge | Layers,Desserts
+Falooda,Seviyan | Basil Seeds | Ice Cream | Rose | Glass,Desserts
+Ras Malai,Rasgulla | Cream | Milk | Pista | Spongy,Desserts
+Cham Cham,Bengali | Oval | Coconut | Pink | Syrup,Desserts
+Sohan Halwa,Multan | Tin | Nuts | Hard | Ghee,Desserts
+Patisa,Flaky | Sohan Papdi | Square | Box | Thread,Desserts
+Kalakand,Milk | Khoya | Paneer | Square | Mithai,Desserts
+Zarda,Rice | Yellow | Meetha | Shadi | Kishmish,Desserts
+Sheer Khurma,Eid | Seviyan | Khajoor | Milk | Dry Fruits,Desserts
+Sawaiyan,Eid | Vermicelli | Noodles | Breakfast | Sheer Khurma,Desserts
+Mother,Ammi | Maa | Jannat | Feet | Mom,Family Relations
+Father,Abbu | Dad | Papa | Baap | Mother,Family Relations
+Brother,Bhai | Bhaiya | Sibling | Bro | Sister,Family Relations
+Sister,Behen | Baji | Apa | Sibling | Sis,Family Relations
+Son,Beta | Boy | Child | Parents | Daughter,Family Relations
+Daughter,Beti | Girl | Child | Parents | Son,Family Relations
+Grandfather,Dada | Nana | Old | Baba | Pota,Family Relations
+Grandmother,Dadi | Nani | Old | Amma | Stories,Family Relations
+Uncle,Chacha | Mamu | Khalu | Phupha | Taya,Family Relations
+Aunt,Khala | Phuphi | Chachi | Mumani | Tai,Family Relations
+Cousin,Uncle | Aunt | Chachazad | Khalazad | Child,Family Relations
+Nephew,Bhatija | Bhanja | Brother | Sister | Boy,Family Relations
+Niece,Bhatiji | Bhanji | Brother | Sister | Girl,Family Relations
+Husband,Shohar | Miyan | Wife | Married | Nikah,Family Relations
+Wife,Biwi | Begum | Husband | Married | Nikah,Family Relations
+Father-in-law,Sasur | Husband | Wife | Abbu | Married,Family Relations
+Mother-in-law,Saas | Husband | Wife | Ammi | Bahu,Family Relations
+Brother-in-law,Saala | Devar | Behnoi | Jeeja | Spouse,Family Relations
+Sister-in-law,Saali | Nand | Bhabhi | Spouse | Married,Family Relations
+Step-mother,Sauteli | Ammi | Second | Remarried | Father,Family Relations
+Step-father,Sautela | Abbu | Second | Remarried | Mother,Family Relations
+Grandson,Pota | Nawasa | Dada | Nana | Boy,Family Relations
+Granddaughter,Poti | Nawasi | Dadi | Nani | Girl,Family Relations
+Ancestor,Forefathers | Lineage | Past | Generations | Buzurg,Family Relations
+Relative,Rishtedar | Family | Khandan | Cousin | Blood,Family Relations
+Abu Bakr,Siddiq | First | Caliph | Cave | Hijrah,Sahaba
+Umar,Farooq | Second | Caliph | Justice | Jerusalem,Sahaba
+Uthman,Ghani | Third | Caliph | Quran | Dhun Nurayn,Sahaba
+Ali,Fourth | Haider | Fatima | Cousin | Khaybar,Sahaba
+Bilal,Azaan | Muezzin | Ahad | Kaaba | Abyssinia,Sahaba
+Khalid ibn al-Walid,Sword | Saifullah | Yarmouk | General | Undefeated,Sahaba
+Salman al-Farsi,Persia | Trench | Khandaq | Seeker | Isfahan,Sahaba
+Abu Huraira,Cats | Hadith | Narrator | Memory | Suffa,Sahaba
+Aisha,Wife | Abu Bakr | Hadith | Mother | Siddiqa,Sahaba
+Khadija,First | Wife | Merchant | Believer | Fatima,Sahaba
+Fatima,Daughter | Zahra | Ali | Hassan | Hussain,Sahaba
+Hassan,Grandson | Ali | Fatima | Elder | Hussain,Sahaba
+Hussain,Karbala | Grandson | Muharram | Ashura | Ali,Sahaba
+Zaid ibn Harithah,Adopted | Freed | Usamah | Mu'tah | Quran,Sahaba
+Talha,Uhud | Shield | Hand | Ashara | Ubaidullah,Sahaba
+Zubair,Awwam | Hawari | Cousin | Asma | Ashara,Sahaba
+Saad ibn Abi Waqqas,Arrow | Kufa | Qadisiyyah | Persia | Ashara,Sahaba
+Abdur Rahman ibn Awf,Rich | Merchant | Market | Ashara | Caravan,Sahaba
+Anas ibn Malik,Servant | Hadith | Ten Years | Young | Basra,Sahaba
+Abdullah ibn Masud,Quran | Reciter | Kufa | Shepherd | Short,Sahaba
+Muadh ibn Jabal,Yemen | Knowledge | Halal | Haram | Governor,Sahaba
+Usamah ibn Zaid,Young | Commander | Army | Beloved | Father,Sahaba
+Ammar,Yasir | Sumayyah | Torture | Martyr | Siffin,Sahaba
+Suhaib,Rumi | Roman | Wealth | Profitable | Hijrah,Sahaba
+Abu Ubaidah,Ameen | Trustworthy | Jarrah | Syria | Plague,Sahaba
+Hamza,Uncle | Lion | Uhud | Shaheed | Sayyid,Sahaba
+Abbas ibn Abdul Muttalib,Uncle | Zamzam | Water | Pilgrims | Badr,Sahaba
+Jafar ibn Abi Talib,Wings | Tayyar | Abyssinia | Najashi | Mu'tah,Sahaba
+Adam,First | Human | Hawwa | Clay | Jannah,Prophets
+Noah,Nuh | Ark | Flood | Boat | Animals,Prophets
+Abraham,Ibrahim | Fire | Kaaba | Sacrifice | Khalilullah,Prophets
+Ishmael,Ismail | Ibrahim | Zamzam | Hajra | Sacrifice,Prophets
+Isaac,Ishaq | Ibrahim | Sarah | Yaqub | Ismail,Prophets
+Jacob,Yaqub | Yusuf | Israel | Twelve Sons | Ishaq,Prophets
+Joseph,Yusuf | Well | Brothers | Egypt | Dream,Prophets
+Moses,Musa | Firaun | Staff | Sea | Egypt,Prophets
+Aaron,Harun | Musa | Brother | Bani Israel | Firaun,Prophets
+David,Dawud | Jalut | Zabur | Iron | Sulaiman,Prophets
+Solomon,Sulaiman | Jinn | Ants | Hudhud | Dawud,Prophets
+Job,Ayyub | Sabr | Patience | Illness | Tested,Prophets
+Elijah,Ilyas | Al-Yasa | Baal | Idols | Bani Israel,Prophets
+Elisha,Al-Yasa | Ilyas | Elijah | Successor | Bani Israel,Prophets
+Zachariah,Zakariya | Yahya | Maryam | Old Age | Mihrab,Prophets
+Yahya,John | Zakariya | Isa | Cousin | Old Age,Prophets
+Jesus,Isa | Maryam | Masih | Injeel | Return,Prophets
+Prophet Muhammad (PBUH),Last Prophet | Makkah | Madinah | Quran | Abdullah,Prophets
+Lot,Lut | Sodom | Ibrahim | Wife | Stones,Prophets
+Shuaib,Madyan | Scales | Weights | Cheating | Trade,Prophets
+Hud,Aad | Wind | Iram | Storm | Tall,Prophets
+Saleh,Thamud | Camel | Rock | Houses | Earthquake,Prophets
+Idris,Enoch | Pen | Writing | Raised | Truthful,Prophets
+Dhul-Kifl,Sabr | Patience | Idris | Quran | Ismail,Prophets
+Yunus,Whale | Fish | Machli | Belly | Dua,Prophets
+Allah,God | Khuda | Rab | One | Creator,Islamic Terms
+Islam,Religion | Deen | Muslim | Quran | Peace,Islamic Terms
+Muslim,Islam | Believer | Musalman | Follower | Ummah,Islamic Terms
+Quran,Book | Kitab | Recite | Surah | Allah,Islamic Terms
+Hadith,Sayings | Prophet | Bukhari | Narration | Sunnah,Islamic Terms
+Sunnah,Prophet | Practice | Way | Hadith | Follow,Islamic Terms
+Salah,Namaz | Prayer | Five | Sajda | Rakat,Islamic Terms
+Zakat,Charity | Poor | Wealth | 2.5 Percent | Pillar,Islamic Terms
+Sawm,Roza | Fast | Ramadan | Hungry | Sehri,Islamic Terms
+Hajj,Makkah | Kaaba | Pilgrimage | Ihram | Arafat,Islamic Terms
+Shahada,Kalma | Testimony | La Ilaha | Witness | Pillar,Islamic Terms
+Iman,Faith | Belief | Momin | Heart | Trust,Islamic Terms
+Taqwa,Fear | Piety | Muttaqi | Mindful | God-Conscious,Islamic Terms
+Dua,Pray | Ask | Hands | Ameen | Maangna,Islamic Terms
+Dhikr,Tasbeeh | Remember | SubhanAllah | Beads | Allah,Islamic Terms
+Jannah,Heaven | Paradise | Garden | Reward | Firdaus,Islamic Terms
+Jahannam,Hell | Fire | Dozakh | Aag | Punishment,Islamic Terms
+Ramadan,Roza | Fasting | Month | Iftar | Sehri,Islamic Terms
+Eid,Fitr | Adha | Mubarak | Sewaiyan | Celebration,Islamic Terms
+Masjid,Mosque | Namaz | Minaret | Azan | Pray,Islamic Locations
+Imam,Leads | Namaz | Masjid | Front | Molvi,Islamic Terms
+Wudu,Wash | Water | Namaz | Ablution | Hands,Islamic Terms
+Makkah,Mecca | Kaaba | Hajj | Qibla | Haram,Islamic Locations
+Madinah,Medina | Prophet | Hijrah | Nabawi | Ansar,Islamic Locations
+Jerusalem,Aqsa | Quds | Palestine | Dome | Isra,Islamic Locations
+Kaaba,Black Stone | Tawaf | Cube | Qibla | Makkah,Islamic Locations
+Masjid al-Haram,Kaaba | Makkah | Biggest | Tawaf | Hajj,Islamic Locations
+Masjid al-Nabawi,Madinah | Green Dome | Prophet | Rawdah | Second,Islamic Locations
+Al-Aqsa,Jerusalem | Palestine | Quds | First Qibla | Isra,Islamic Locations
+Dome of the Rock,Golden | Jerusalem | Aqsa | Miraj | Palestine,Islamic Locations
+Mount Arafat,Hajj | Jabal Rahmah | Standing | Khutbah | Wuquf,Islamic Locations
+Mina,Tents | Jamarat | Stoning | Hajj | Shaytan,Islamic Locations
+Muzdalifah,Pebbles | Night | Hajj | Open Sky | Arafat,Islamic Locations
+Safa,Marwa | Sa'i | Hajar | Hill | Run,Islamic Locations
+Marwa,Safa | Sa'i | Hajar | Hill | Seven,Islamic Locations
+Zamzam,Water | Well | Ismail | Hajar | Makkah,Islamic Locations
+Cave Hira,Wahi | Jibreel | Iqra | Jabal Noor | First,Islamic Locations
+Cave Thawr,Spider | Abu Bakr | Hijrah | Hide | Quraysh,Islamic Locations
+Uhud,Battle | Archers | Hamza | Mountain | Madinah,Islamic Locations
+Badr,Battle | First | 313 | Ramadan | Victory,Islamic Locations
+Quba,First | Masjid | Madinah | Hijrah | Umrah,Islamic Locations
+Jannat al-Baqi,Graveyard | Madinah | Qabristan | Sahaba | Buried,Islamic Locations
+Hudaybiyyah,Treaty | Sulh | Peace | Ten Years | Umrah,Islamic Locations
+Taif,Stones | Hills | Roses | Thaqif | Makkah,Islamic Locations
+Tabuk,Expedition | Romans | Last | Heat | Saudi,Islamic Locations
+Khaybar,Fort | Battle | Ali | Gate | Dates,Islamic Locations
+Yemen,Sanaa | Saba | Coffee | Arabia | Aden,Islamic Locations
+Damascus,Syria | Umayyad | Sham | Capital | Oldest,Islamic Locations
+Baghdad,Iraq | Abbasid | Tigris | Wisdom | Caliphs,Islamic Locations
+Cordoba,Spain | Andalus | Mezquita | Umayyad | Mosque,Islamic Locations
+Salahuddin,Ayyubi | Crusades | Jerusalem | Sultan | Kurdish,Muslim Historical Figures
+Ibn Sina,Avicenna | Medicine | Canon | Doctor | Persian,Muslim Historical Figures
+Al-Khwarizmi,Algebra | Algorithm | Maths | Baghdad | Numbers,Muslim Historical Figures
+Ibn Rushd,Averroes | Philosopher | Aristotle | Cordoba | Judge,Muslim Historical Figures
+Al-Ghazali,Ihya | Sufism | Philosophy | Hujjatul Islam | Tus,Muslim Historical Figures
+Ibn Battuta,Traveller | Morocco | Journey | Rihla | Explorer,Muslim Historical Figures
+Al-Biruni,Earth | Radius | India | Ghazni | Astronomer,Muslim Historical Figures
+Ibn Khaldun,Muqaddimah | Sociology | History | Tunisia | Asabiyyah,Muslim Historical Figures
+Harun al-Rashid,Abbasid | Caliph | Baghdad | Wisdom | Golden Age,Muslim Historical Figures
+Tariq ibn Ziyad,Gibraltar | Spain | Boats | Strait | Andalus,Muslim Historical Figures
+Umar ibn Abdul Aziz,Umayyad | Fifth | Caliph | Just | Zakat,Muslim Historical Figures
+Imam Bukhari,Sahih | Hadith | Bukhara | Uzbekistan | Collection,Muslim Historical Figures
+Imam Muslim,Sahih | Hadith | Nishapur | Second | Bukhari,Muslim Historical Figures
+Imam Abu Hanifa,Hanafi | Fiqh | Madhab | Kufa | Numan,Muslim Historical Figures
+Imam Malik,Muwatta | Madinah | Madhab | Fiqh | North Africa,Muslim Historical Figures
+Imam Shafi,Madhab | Fiqh | Egypt | Usul | Third,Muslim Historical Figures
+Imam Ahmad,Hanbal | Musnad | Baghdad | Madhab | Fourth,Muslim Historical Figures
+Al-Farabi,Second Teacher | Philosophy | Logic | Aristotle | Kazakhstan,Muslim Historical Figures
+Ibn Taymiyyah,Damascus | Shaykh al-Islam | Mongols | Hanbali | Fatwa,Muslim Historical Figures
+Al-Razi,Rhazes | Medicine | Doctor | Smallpox | Chemistry,Muslim Historical Figures
+Omar Khayyam,Poet | Rubaiyat | Calendar | Maths | Persian,Muslim Historical Figures
+Fatima al-Fihri,University | Morocco | Fez | Qarawiyyin | Founder,Muslim Historical Figures
+Nusaybah,Uhud | Shield | Sahabiyah | Warrior | Umm Ammarah,Muslim Historical Figures
+Sultan Mehmed Fatih,Constantinople | Ottoman | Byzantine | Conqueror | Istanbul,Muslim Historical Figures
+Engineer,Muhandis | Bridge | Build | UET | Design,Occupations
+Nurse,Hospital | Injection | Doctor | Patient | Ward,Occupations
+Shopkeeper,Dukandar | Kiryana | Sell | Counter | Customer,Occupations
+Dentist,Teeth | Daant | Filling | Chair | Drill,Occupations
+Sadaqah,Charity | Give | Poor | Voluntary | Khairat,Islamic Terms
+Tahajjud,Night | Prayer | Wake | Nafl | Last Third,Islamic Terms
+Iftar,Ramzan | Fast | Sunset | Dates | Pakoray,Islamic Terms
+Sehri,Ramzan | Morning | Before Fajr | Paratha | Wake Up,Islamic Terms
+Azan,Call | Prayer | Muazzin | Bilal | Allahu Akbar,Islamic Terms
+Tawaf,Kaaba | Seven | Circle | Hajj | Umrah,Islamic Terms
+Sugarcane Juice,Ganna | Ras | Machine | Summer | Ginger,Beverages
+Doodh Patti,Chai | Milk | Tea | Dhaba | Strong,Beverages
+Tinda,Gourd | Round | Green | Sabzi | Apple,Vegetables
+Ginger,Adrak | Lehsan | Root | Chai | Spicy,Spices
+Corn,Makai | Bhutta | Yellow | Cob | Rain,Vegetables
+Mushroom,Khumbi | Umbrella | Fungus | White | Pizza,Vegetables
+Charpai,Bed | Rope | Village | Four Legs | Sleep,Furniture
+Abaya,Burqa | Black | Women | Long | Cover,Clothing
+Khussa,Shoes | Punjabi | Embroidered | Multan | Jutti,Clothing
+Peshawari Chappal,Sandal | Khyber | Leather | Imran Khan | Pathan,Clothing
+Matka,Clay | Water | Pot | Cool | Ghara,Kitchen Items
+Mosquito,Machar | Bite | Dengue | Buzz | Blood,Animals
+Markhor,National Animal | Goat | Horns | Mountains | Chitral,Animals
+Leopard,Tendua | Spots | Margalla | Snow | Cat,Animals
+Crane,Koonj | Migration | Long Neck | Flock | Winter,Birds
+Carrom,Board | Striker | Queen | Pocket | Powder,Sports
+Gilli Danda,Stick | Street | Village | Hit | Cricket,Sports
+Makli Necropolis,Thatta | Graves | Sindh | Tombs | UNESCO,Historical Places
+Shah Rukn-e-Alam,Multan | Tomb | Sufi | Blue Tiles | Shrine,Historical Places
+Butcher,Qasai | Meat | Knife | Bakra Eid | Gosht,Occupations
+Postman,Dakia | Letter | Mail | Parcel | Bicycle,Occupations
+Chowkidar,Guard | Night | Gate | Whistle | Danda,Occupations
+Dhobi,Kapray | Wash | Iron | Laundry | Ghaat,Occupations
+Mochi,Joota | Shoes | Repair | Polish | Cobbler,Occupations
+Doodhwala,Milk | Bhains | Cycle | Morning | Litre,Occupations
+Cable Car,Murree | Patriata | Wire | Hills | Ride,Transport
+Chalk,Blackboard | Teacher | Duster | White | Write,Stationery
+Geometry Box,Compass | Protractor | Set Square | Maths | Exam,Stationery
+Takhti,Wooden | Slate | Gaachni | Qalam | School,Stationery
+Eyebrow,Bhaun | Forehead | Hair | Raise | Threading,Body Parts
+Heart,Dil | Beat | Pump | Blood | Chest,Body Parts
+Generator,Loadshedding | Bijli | Petrol | Noise | Engine,Electronics
+UPS,Battery | Bijli | Backup | Beep | Loadshedding,Electronics
+Washing Machine,Kapray | Dhona | Spin | Surf | Laundry,Electronics
+Rainbow,Dhanak | Colors | Sunshine | Seven | Sky,Nature
+Waterfall,Abshaar | Rocks | Swat | Height | Cliff,Nature
+Desert,Sehra | Sand | Thar | Camel | Hot,Nature
+Earthquake,Zalzala | Shake | Ground | 2005 | Building,Nature
+Fog,Dhund | Winter | Smog | Motorway | See,Nature
+Beard,Daarhi | Chin | Sunnah | Hair | Shave,Body Parts
+Sickle,Daranti | Farmer | Wheat | Cut | Curved,Tools
+Rasgulla,White | Spongy | Syrup | Round | Bengali,Desserts
+Shahi Tukray,Bread | Fried | Rabri | Royal | Mughal,Desserts
+Firni,Kheer | Rice | Clay | Bowl | Eid,Desserts
+Gola Ganda,Ice | Crushed | Syrup | Stick | Summer,Desserts
+Nankhatai,Biscuit | Bakery | Crumbly | Ghee | Round,Desserts
+Son-in-law,Damad | Daughter | Husband | Sasural | Married,Family Relations
+Daughter-in-law,Bahu | Son | Wife | Saas | Married,Family Relations
+Trowel,Karni | Cement | Mistri | Bricks | Plaster,Tools
+Umrah,Hajj | Makkah | Tawaf | Ihram | Pilgrimage,Islamic Terms
+Jummah,Friday | Khutbah | Namaz | Masjid | Weekly,Islamic Terms
+Taraweeh,Ramadan | Night | Namaz | Quran | Isha,Islamic Terms
+Laylat al-Qadr,Ramadan | Odd | Thousand Months | Last Ten | Revelation,Islamic Terms
+Itikaf,Masjid | Ramadan | Last Ten | Stay | Seclusion,Islamic Terms
+Abu Dharr al-Ghifari,Ghifar | Alone | Rabadhah | Poor | Truthful,Sahaba
+Mus'ab ibn Umair,Ambassador | Madinah | Rich | Uhud | Flag,Sahaba
+Abu Ayyub al-Ansari,Host | Madinah | Camel | Istanbul | Ansar,Sahaba
+Masjid al-Qiblatain,Two | Kaaba | Madinah | Direction | Jerusalem,Islamic Locations
+Twins,Judwan | Two | Same | Born | Identical,Family Relations
+Qurbani,Bakra Eid | Sacrifice | Janwar | Gosht | Ibrahim,Islamic Terms
+Fajr,Dawn | Namaz | Subah | Alarm | Two Rakat,Islamic Terms
+Miswak,Stick | Teeth | Sunnah | Brush | Peelu,Islamic Terms
+Muazzin,Azan | Masjid | Minaret | Loudspeaker | Bilal,Occupations
+Chaiwala,Tea | Dhaba | Cup | Kettle | Stall,Occupations
+Sabziwala,Thela | Vegetables | Bhao | Dhaniya | Mandi,Occupations
+Geyser,Hot Water | Gas | Winter | Bath | Tank,Electronics
+Kulfi,Ice Cream | Matka | Stick | Pista | Malai,Desserts
+Allama Iqbal,Poet | Dream | Shaheen | Sialkot | Khudi,Muslim Historical Figures
+Muhammad bin Qasim,Sindh | Debal | Raja Dahir | 712 | Young,Muslim Historical Figures
+Gwadar,Port | CPEC | Balochistan | Sea | China,Pakistani Cities
+Skardu,Gilgit-Baltistan | K2 | Mountains | Shangrila | Cold Desert,Pakistani Cities
+Samosa,Triangle | Fried | Aloo | Iftar | Chutney,Traditional Dishes
+Gol Gappay,Pani Puri | Crispy | Imli | Chaat | Street,Traditional Dishes
+Shami Kabab,Daal | Mince | Fried | Chana | Patty,Traditional Dishes
+Bun Kabab,Karachi | Anda | Street | Bread | Chutney,Traditional Dishes
+Kalonji,Black Seed | Shifa | Naan | Achaar | Onion Seeds,Spices
+Ajwain,Carom | Seeds | Stomach | Pakora | Paratha,Spices
+Loquat,Yellow | Spring | Big Seed | Sour | Juicy,Fruits
+Custard Apple,Sharifa | Green | Bumpy | Seeds | Creamy,Fruits
+Hijab,Head | Scarf | Cover | Pin | Abaya,Clothing
+Lungi,Dhoti | Tehband | Wrap | Waist | Checkered,Clothing
+Sweet Potato,Shakarkandi | Orange | Winter | Roasted | Chaat,Vegetables
+Arvi,Taro | Slimy | Root | Brown | Salan,Vegetables
+Mortar and Pestle,Hamam Dasta | Kunda | Pound | Crush | Masala,Kitchen Items
+Stove,Chulha | Gas | Burner | Flame | Cook,Kitchen Items
+Thermos,Flask | Hot | Chai | Travel | Bottle,Kitchen Items
+Moodha,Stool | Cane | Reed | Round | Sit,Furniture
+Lizard,Chhipkali | Wall | Tail | Ceiling | Crawl,Animals
+Bat,Chamgadar | Night | Upside Down | Cave | Wings,Animals
+Hoopoe,Hudhud | Sulaiman | Crown | Bird | Saba,Birds
+Giraffe,Zarafa | Long Neck | Tall | Spots | Africa,Animals
+Zebra,Stripes | Black And White | Horse | Africa | Crossing,Animals
+Chess,Shatranj | King | Checkmate | Board | Queen,Sports
+Tug of War,Rassa Kashi | Rope | Pull | Team | Strength,Sports
+Wagah Border,Lahore | Flag | Parade | India | Ceremony,Historical Places
+Pakistan Monument,Islamabad | Shakarparian | Petals | Provinces | Museum,Historical Places
+Gardener,Mali | Plants | Flowers | Water | Garden,Occupations
+Photographer,Camera | Click | Photo | Smile | Wedding,Occupations
+Firefighter,Fire | Aag | Hose | Brigade | 1122,Occupations
+Moustache,Moonchh | Lip | Hair | Beard | Twirl,Body Parts
+Wrist,Kalai | Watch | Bangle | Hand | Pulse,Body Parts
+Eyelash,Palak | Eye | Blink | Hair | Mascara,Body Parts
+Brain,Dimagh | Head | Think | Smart | Mind,Body Parts
+Traffic Warden,Challan | Signal | Police | Whistle | Road,Occupations
+Hakeem,Doctor | Dawai | Herbs | Nabz | Dawakhana,Occupations
+Delivery Rider,Foodpanda | Bike | Order | Parcel | Doorbell,Occupations
+Coaster,Toyota | Baraat | Minibus | Seats | Trip,Transport
+Whitener,Correction | Mistake | Fluid | Erase | Pen,Stationery
+Khaki,Army | Uniform | Brown | Police | Beige,Colors
+Power Bank,Battery | Charge | Mobile | Portable | Travel,Electronics
+WiFi,Internet | Router | Password | Signal | Network,Electronics
+Solar Panel,Sun | Roof | Bijli | Bill | Battery,Electronics
+Stabilizer,Voltage | Fridge | AC | Bijli | Fluctuation,Electronics
+Volcano,Lava | Erupt | Mountain | Hot | Ash,Nature
+Island,Jazeera | Sea | Surrounded | Beach | Water,Nature
+Glacier,Ice | Siachen | Baltoro | Melt | Cold,Nature
+Cave,Ghaar | Dark | Hira | Rock | Bats,Nature
+Toe,Foot | Ungli | Nail | Shoe | Big,Body Parts
+Wheelbarrow,Wheel | Push | Cement | Mazdoor | Sand,Tools
+Kehwa,Green Tea | Peshawar | Elaichi | Pathan | Digestion,Beverages
+Badam Doodh,Almond | Milk | Nuts | Winter | Garam,Beverages
+Kunafa,Arab | Cheese | Syrup | Dubai | Pistachio,Desserts
+Baklava,Turkey | Layers | Pistachio | Syrup | Flaky,Desserts
+Samdhi,Samdhan | In-laws | Wedding | Children | Married,Family Relations
+Great-grandfather,Pardada | Parnana | Dada | Nana | Ancestor,Family Relations
+Sandpaper,Regmaal | Rough | Smooth | Rub | Wood,Tools
+Soldering Iron,Hot | Wire | Circuit | Melt | Electrician,Tools
+Wash and Wear,Men | Suit | Iron | Wrinkle | Shalwar Kameez,Fabrics
+Qibla,Direction | Kaaba | Makkah | Face | Namaz,Islamic Terms
+Nikah,Wedding | Qubool | Mehr | Shaadi | Molvi,Islamic Terms
+Aqiqah,Baby | Bakra | Hair | Seventh Day | Sacrifice,Islamic Terms
+Hafiz,Quran | Memorize | Yaad | Madrasa | Taraweeh,Islamic Terms
+Maqam Ibrahim,Footprints | Stone | Kaaba | Tawaf | Golden,Islamic Locations
+Hateem,Kaaba | Wall | Half Circle | Hijr Ismail | Inside,Islamic Locations
+Asma bint Abi Bakr,Two Belts | Abu Bakr | Cave | Food | Aisha,Sahaba
+Hafsa,Umar | Daughter | Mushaf | Quran | Mother of Believers,Sahaba
+Sumayyah,First | Martyr | Ammar | Yasir | Torture,Sahaba
+Only Child,Iklauta | Sibling | Alone | Pampered | One,Family Relations
+Tipu Sultan,Mysore | Tiger | Shaheed | British | Sher,Muslim Historical Figures
+Mahmud Ghaznavi,Ghazni | Somnath | Seventeen | Ayaz | Afghanistan,Muslim Historical Figures
+Sir Syed Ahmed Khan,Aligarh | College | Education | Two-Nation | Reformer,Muslim Historical Figures
+Samarkand,Uzbekistan | Timur | Registan | Silk Road | Bukhara,Islamic Locations
+Cairo,Egypt | Al-Azhar | Nile | Pyramids | Capital,Islamic Locations
+Janaza,Funeral | Namaz | Kafan | Qabristan | Dead,Islamic Terms
+Ihram,White | Unstitched | Hajj | Umrah | Cloth,Islamic Terms
+Prayer Mat,Jaye Namaz | Musalla | Sajda | Qibla | Carpet,Islamic Terms
+Halwai,Mithai | Jalebi | Halwa | Sweets | Karahi,Occupations
+Naanbai,Tandoor | Naan | Roti | Oven | Garam,Occupations
+Maghrib,Sunset | Namaz | Three Rakat | Iftar | Shaam,Islamic Terms
+Pakora,Besan | Fried | Baarish | Iftar | Pyaz,Traditional Dishes
+Dahi Bhallay,Yogurt | Phulki | Imli | Chaat | Iftar,Traditional Dishes
+Raddi Wala,Akhbar | Kilo | Scrap | Bottles | Thela,Occupations
+Remote,TV | Buttons | Channel | Batteries | Sofa,Electronics
+Mongoose,Neola | Snake | Fight | Brown | Cobra,Animals
+Muhammad Ali Jinnah,Quaid-e-Azam | Founder | Pakistan | Karachi | 1947,Muslim Historical Figures
+Liaquat Ali Khan,First | Prime Minister | Rawalpindi | Shaheed-e-Millat | Jinnah,Muslim Historical Figures
+Istanbul,Turkey | Ottoman | Constantinople | Bosphorus | Hagia Sophia,Islamic Locations
+Gilgit,Mountains | Karakoram | Hunza | North | Polo,Pakistani Cities
+Muzaffarabad,Kashmir | Capital | Neelum | Jhelum | Earthquake,Pakistani Cities
+Chiniot,Furniture | Wood | Kunna | Chenab | Punjab,Pakistani Cities
+Paratha,Ghee | Breakfast | Tawa | Layers | Aloo,Traditional Dishes
+Qeema,Mince | Matar | Beef | Naan | Karela,Traditional Dishes
+Khichdi,Rice | Daal | Sick | Soft | Baby,Traditional Dishes
+Chana Chaat,Chickpeas | Imli | Iftar | Tangy | Masala,Traditional Dishes
+Star Anise,Badiyan | Garam Masala | Pulao | Biryani | Brown,Spices
+Chikoo,Sapodilla | Brown | Sweet | Shake | Grainy,Fruits
+Persimmon,Japani Phal | Orange | Autumn | Soft | Swat,Fruits
+Chopping Board,Cut | Knife | Wood | Vegetables | Slice,Kitchen Items
+Tandoor,Naan | Clay | Oven | Roti | Fire,Kitchen Items
+Kettle,Boil | Water | Electric | Hot | Chai,Kitchen Items
+Slippers,Chappal | Feet | Home | Flip Flops | Wear,Clothing
+Pajama,Night | Sleep | Shalwar | Loose | Bed,Clothing
+Rhinoceros,Horn | Big | Africa | Thick Skin | Gainda,Animals
+Dolphin,Sea | Smart | Fin | Jump | Mammal,Animals
+Kangaroo,Australia | Pouch | Hop | Joey | Tail,Animals
+Panda,China | Bamboo | Black | White | Bear,Animals
+Octopus,Eight | Tentacles | Ink | Sea | Squid,Animals
+Butterfly,Wings | Caterpillar | Cocoon | Flower | Colorful,Animals
+Falcon,Talons | Glove | Dive | Hawk | Hunt,Birds
+Pelican,Beak | Pouch | Fish | Scoop | Coast,Birds
+Kiwi,Green | Brown | Fuzzy | Sour | Seeds,Fruits
+Avocado,Green | Stone | Creamy | Toast | Guacamole,Fruits
+Broccoli,Green | Tree | Florets | Healthy | Steam,Vegetables
+Lightning,Thunder | Storm | Sky | Flash | Electric,Nature
+Tsunami,Wave | Earthquake | Coast | Flood | Ocean,Nature
+Tornado,Funnel | Spin | Wind | Debris | Cloud,Nature
+Astronaut,Space | Moon | Rocket | Suit | Float,Occupations
+Pharmacist,Medicine | Prescription | Counter | Syrup | Doctor,Occupations
+Architect,Building | Blueprint | Design | Model | Engineer,Occupations
+Librarian,Books | Shelf | Borrow | Silence | Stamp,Occupations
+Fisherman,Net | Rod | Boat | Hook | Bait,Occupations
+Submarine,Underwater | Navy | Periscope | Ship | Torpedo,Transport
+Hot Air Balloon,Basket | Burner | Sky | Float | Turkey,Transport
+Crowbar,Iron | Pry | Burglar | Hook | Heavy,Tools
+Pickaxe,Dig | Rock | Coal | Heavy | Sharp,Tools
+Whisk,Eggs | Beat | Cream | Wire | Batter,Kitchen Items
+Can Opener,Tin | Lid | Metal | Twist | Handle,Kitchen Items
+Drone,Camera | Remote | Propellers | Hover | Buzz,Electronics
+Charger,Phone | Cable | Battery | Plug | Power,Electronics
+Rowing,Oars | Boat | Water | Team | Race,Sports
+Weightlifting,Barbell | Heavy | Gym | Muscles | Olympics,Sports
+Scissors,Cut | Paper | Blades | Hair | Tailor,Stationery
+Shark,Fin | Teeth | Ocean | Predator | Bite,Animals
+Spider,Web | Eight | Legs | Silk | Crawl,Animals
+Bee,Honey | Sting | Hive | Buzz | Queen,Animals
+Cactus,Desert | Thorns | Spiky | Water | Green,Nature
+Planet,Earth | Orbit | Mars | Space | Round,Nature
+Eclipse,Sun | Moon | Shadow | Darkness | Namaz,Nature
+Surgeon,Operation | Scalpel | Hospital | Mask | Stitches,Occupations
+Referee,Whistle | Match | Foul | Fair | Rules,Occupations
+Lifeguard,Pool | Rescue | Beach | Float | Drown,Occupations
+Parachute,Jump | Sky | Plane | Rope | Land,Transport
+Spatula,Flip | Fry | Pan | Flat | Handle,Kitchen Items
+Hiking,Trail | Mountain | Boots | Backpack | Camp,Sports
+Sabr,Patience | Hardship | Wait | Ayyub | Reward,Islamic Terms
+Shukr,Gratitude | Alhamdulillah | Blessings | Count | Ungrateful,Islamic Terms
+Tawakkul,Trust | Allah | Camel | Tie | Effort,Islamic Terms
+Sila Rehmi,Relatives | Visit | Gift | Eid | Cousins,Islamic Terms
+Haya,Modesty | Faith | Gaze | Character | Branch,Islamic Terms
+Riba,Interest | Bank | Haram | Loan | Percent,Islamic Terms
+Israf,Waste | Leftovers | Dustbin | Plate | Tap,Islamic Terms
+Barakah,Blessing | Rizq | Enough | Increase | Money,Islamic Terms
+Amanah,Trust | Deposit | Return | Safe | Sadiq,Islamic Terms
+Qana'at,Contentment | Greed | Wealth | Soul | Simple,Islamic Terms
+Tawbah,Repentance | Sin | Forgiveness | Return | Sincere,Islamic Terms
+Shepherd,Flock | Sheep | Stick | Grass | Prophets,Occupations
+Calligrapher,Khattat | Pen | Ink | Arabic | Art,Occupations
+Beekeeper,Honey | Hive | Wax | Sting | Smoke,Occupations
+Joint Family,Dada | Cousins | One Roof | Uncles | Together,Family Relations
+Orphan,Yateem | Parents | Sponsor | Kindness | Jannah,Family Relations
+Neighbour,Hamsaya | Next Door | Wall | Plate | Rights,Family Relations
+Abdullah ibn Umar,Sunnah | Hadith | Careful | Father | Footsteps,Sahaba
+Abu Darda,Damascus | Salman | Merchant | Simple | Ansari,Sahaba
+Umm Salamah,Hudaybiyyah | Advice | Wife | Hijrah | Widow,Sahaba
+Ibn al-Haytham,Optics | Alhazen | Light | Cairo | Experiment,Muslim Historical Figures
+Al-Zahrawi,Surgery | Albucasis | Cordoba | Instruments | Tasrif,Muslim Historical Figures
+Al-Jazari,Engineer | Elephant Clock | Crankshaft | Water | Diyarbakir,Muslim Historical Figures
+Mimar Sinan,Architect | Ottoman | Suleymaniye | Domes | Istanbul,Muslim Historical Figures
+Omar Mukhtar,Libya | Italy | Teacher | Resistance | Desert,Muslim Historical Figures
+House of Wisdom,Baghdad | Translation | Abbasid | Library | Mamun,Islamic Locations
+Al-Azhar,Cairo | University | Egypt | Scholars | Mosque,Islamic Locations
+Talbina,Barley | Milk | Honey | Sunnah | Grief,Traditional Dishes
+Waqf,Endowment | Property | Ongoing | Well | Reward,Islamic Terms
+Qard Hasan,Loan | Interest-free | Friend | Return | Reward,Islamic Terms
+Dastarkhwan,Floor | Meal | Cloth | Sit | Guests,Kitchen Items
+Ibn al-Nafis,Lungs | Blood | Circulation | Cairo | Physician,Muslim Historical Figures
+Ulugh Beg,Observatory | Samarkand | Timurid | Stars | Grandson,Muslim Historical Figures
+Hippopotamus,River | Africa | Huge | Wide Mouth | Mud,Animals
+Cheetah,Fastest | Spots | Africa | Sprint | Savanna,Animals
+Porcupine,Quills | Sahi | Rodent | Defence | Night,Animals
+Ant,Cheenti | Tiny | Colony | Sugar | Surah Naml,Animals
+Quail,Salwa | Manna | Bani Israel | Sinai | Roasted,Birds
+Ababil,Elephant | Abraha | Pebbles | Surah Fil | Kaaba,Birds
+Raincoat,Barsati | Waterproof | Hood | Umbrella | Wet,Clothing
+Mop,Pocha | Floor | Bucket | Cloth | Wet,Tools
+Ferry,Water | Cars | Crossing | Island | Passengers,Transport
+Wheelchair,Seat | Hospital | Push | Mobility | Ramp,Transport
+Report Card,Result | Signature | Position | Parents | Teacher,Stationery
+Globe,Earth | Spin | Map | Countries | Round,Stationery
+Oasis,Desert | Palm | Water | Camel | Travellers,Nature
+Vacuum Cleaner,Hoover | Dust | Suction | Carpet | Cord,Electronics
+Sewing Machine,Silai | Needle | Cloth | Tailor | Pedal,Tools
+Air Cooler,Water | Fan | Summer | Pad | Ice,Electronics
+Water Motor,Tank | Roof | Pump | Switch | Overflow,Electronics
+Tiffin,Lunch | School | Stacked | Steel | Roti,Kitchen Items
+Pindi Chanay,Chickpeas | Kulcha | Spicy | Breakfast | Gravy,Traditional Dishes
+Rabri,Milk | Thick | Sweet | Boil | Layers,Desserts
+Halal,Allowed | Meat | Earning | Logo | Zabiha,Islamic Terms
+Bismillah,Start | Food | Say | Allah | Dua,Islamic Terms
+Walima,Groom | Dinner | Simple | Nikah | Waste,Islamic Terms
+Guest,Dastarkhwan | Honour | Invite | Chai | Rahmat,Family Relations
+Elderly,Respect | Dua | Stick | Stories | Wrinkles,Family Relations
+Pitthu Garam,Seven | Stones | Ball | Tower | Team,Sports
+Kite Flying,Roof | String | Wind | Cut | Sky,Sports
+Hide and Seek,Count | Eyes | Cupboard | Kids | Found,Sports
+Scorpion,Bichoo | Sting | Tail | Desert | Venom,Animals
+Whale,Ocean | Biggest | Blow | Yunus | Fish,Animals
+Umbrella,Chatri | Rain | Open | Handle | Sun,Clothing
+Broom,Jharu | Sweep | Dust | Floor | Handle,Tools
+Suitcase,Luggage | Zip | Travel | Wheels | Pack,Transport
+Passport,Visa | Stamp | Airport | Photo | Green,Transport
+Razai,Quilt | Winter | Cotton | Warm | Bed,Furniture
+Bucket,Balti | Water | Handle | Tap | Mug,Kitchen Items
+Homework,School | Copy | Teacher | Pending | Night,Stationery
+Airport,Flight | Gate | Passport | Check-in | Lounge,Transport
+Kidney,Gurda | Organ | Filter | Dialysis | Bean,Body Parts
+Liver,Jigar | Organ | Bile | Hepatitis | Right Side,Body Parts
+Lungs,Phephray | Breathe | Oxygen | Asthma | Pair,Body Parts
+Skin,Jild | Largest Organ | Touch | Pores | Sunburn,Body Parts
+Blood,Khoon | Veins | Donate | Cells | Wound,Body Parts
+Monsoon,Rain | Season | July | Flood | Pakoray,Nature
+Mirage,Sarab | Desert | Illusion | Thirsty | Heat,Nature
+Fossil,Bones | Ancient | Dinosaur | Rock | Museum,Nature
+Gravity,Newton | Pull | Fall | Weight | Earth,Nature
+Chameleon,Girgit | Lizard | Camouflage | Tongue | Colors,Animals
+Snow Leopard,Gilgit | Ghost | Rare | Spots | Mountains,Animals
+Microscope,Tiny | Lens | Cells | Lab | Magnify,Tools
+Telescope,Lens | Far | Stars | Planets | Tube,Tools
+Alhambra,Granada | Spain | Palace | Moors | Red,Historical Places
+Hagia Sophia,Istanbul | Dome | Byzantine | Ottoman | Minarets,Historical Places
+Taj Mahal,Agra | Shah Jahan | Mumtaz | Marble | Mughal,Historical Places
+Mansa Musa,Mali | Gold | Hajj | Timbuktu | Richest,Muslim Historical Figures
+Al-Kindi,Philosopher | Baghdad | Codes | Arab | Abbasid,Muslim Historical Figures
+Abdul Sattar Edhi,Ambulance | Karachi | Charity | Cradle | Foundation,Muslim Historical Figures
+Fatima Jinnah,Mader-e-Millat | Dentist | Sister | Quaid | Election,Muslim Historical Figures
+Al-Idrisi,Map | Sicily | Geographer | Morocco | Roger,Muslim Historical Figures
+Ghibah,Backbiting | Tongue | Absent | Dead Brother | Sin,Islamic Terms
+Hasad,Jealousy | Heart | Burn | Blessings | Nazar,Islamic Terms
+Ikhlas,Sincerity | Niyyah | Riya | Pure | Surah,Islamic Terms
+Fitrana,Eid | Ramadan | Poor | Per Head | Before Namaz,Islamic Terms
+Abu Talha al-Ansari,Bayruha | Garden | Archer | Uhud | Dates,Sahaba
+Zaid ibn Thabit,Scribe | Quran | Compile | Ansari | Revelation,Sahaba
+Archaeologist,Dig | Ruins | Artifacts | Mohenjo-daro | Brush,Occupations
+Astronomer,Stars | Observatory | Galaxy | Night | Scientist,Occupations
+Caravan,Qafila | Camels | Silk Road | Traders | Desert,Transport
+Babur,Panipat | Mughal | Kabul | Memoir | Fergana,Muslim Historical Figures
+Sher Shah Suri,GT Road | Rohtas | Rupee | Humayun | Sasaram,Muslim Historical Figures
+Zheng He,Admiral | China | Treasure Ships | Ming | Voyages,Muslim Historical Figures
+Echo,Goonj | Valley | Shout | Repeat | Mountain,Nature
+Sandstorm,Aandhi | Dust | Wind | Thar | Eyes,Nature
+Magnet,Chumbak | Iron | Fridge | Poles | Attract,Tools
+Fingerprint,Ink | Police | Unique | NADRA | Thumb,Body Parts
+Adl,Justice | Court | Scales | Qazi | Umar,Islamic Terms
+Lady Health Worker,Polio | Drops | Village | Door | Vaccine,Occupations
+Cashier,Till | Counter | Bill | Supermarket | Change,Occupations
+Journalist,News | Newspaper | Interview | Headline | Pen,Occupations
+Mason,Bricks | Cement | Trowel | Wall | Mistri,Occupations
+Midwife,Baby | Birth | Mother | Village | Hospital,Occupations
+Labourer,Wage | Sweat | Chowk | Load | Hands,Occupations
+Influencer,Followers | Reels | Sponsored | Unboxing | Phone,Occupations
+ATM,Cash | Card | PIN | Withdraw | Bank,Electronics
+Blue Mosque,Istanbul | Ahmed | Minarets | Tiles | Ottoman,Historical Places
+Sheikh Zayed Mosque,Abu Dhabi | UAE | White | Marble | Domes,Historical Places
+Inheritance,Estate | Shares | Deceased | Sons | Quran,Islamic Terms
+Mehr,Bride | Groom | Nikah | Right | Gift,Islamic Terms
+Wasiyyah,Will | Last | Third | Death | Heirs,Islamic Terms
+Sadaqah Jariyah,Ongoing | Tree | Reward | Dead | School,Islamic Terms
+Debt,Owe | Repay | Creditor | Burden | Loan,Islamic Terms
+Rizq,Allah | Halal | Earn | Daily | Provider,Islamic Terms
+Eidi,Eid | Elders | Envelope | Notes | Kids,Islamic Terms
+Foster Mother,Milk | Nursing | Baby | Raised | Halima,Family Relations
+Widow,Husband | Iddah | Died | Orphans | Support,Family Relations
+Rishta Aunty,Proposal | Biodata | Visit | Tea | Sweets,Family Relations
+Sarajevo,Bosnia | Balkans | Europe | Capital | Ottoman,Islamic Locations
+Indonesia,Jakarta | Islands | Largest | Population | Java,Islamic Locations
+Timbuktu,Mali | Sahara | Manuscripts | Scholars | Mansa Musa,Islamic Locations
+Konya,Turkey | Rumi | Seljuk | Anatolia | Poet,Islamic Locations
+Baibars,Mamluk | Ain Jalut | Crusaders | Egypt | Sultan,Muslim Historical Figures
+Imam Nawawi,Forty | Hadith | Damascus | Riyad | Scholar,Muslim Historical Figures
+Abdullah ibn Abbas,Cousin | Tafsir | Young | Scholar | Tarjuman,Sahaba
+Kohat,Tunnel | Pass | KPK | Peshawar | Cantonment,Pakistani Cities
+Attock,Fort | Indus | Kabul | Bridge | Akbar,Pakistani Cities
+Sultan Suleiman,Ottoman | Magnificent | Kanuni | Law | Vienna,Muslim Historical Figures
+Property Dealer,Plot | Commission | Society | File | Office,Occupations
+Home Tutor,Tuition | Exam | Evening | Notes | Fees,Occupations
+Bukhara,Uzbekistan | Silk Road | Imam | Sahih | Minaret,Islamic Locations
+Swat,Valley | Mingora | Snow | Kalam | KPK,Pakistani Cities
+Jackal,Gidar | Howl | Night | Wolf | Bhabki,Animals
+Fish,Machli | Water | Fins | Scales | Net,Animals
+Crab,Kekra | Claws | Beach | Sideways | Sea,Animals
+Tent Pegging,Neza | Horse | Spear | Cavalry | Gallop,Sports
+Javelin,Arshad Nadeem | Throw | Spear | Olympics | Gold,Sports
+Bala Hisar Fort,Peshawar | Qila | Walls | Frontier Corps | Khyber Pakhtunkhwa,Historical Places
+Pyramids,Egypt | Firaun | Giza | Desert | Tombs,Historical Places
+Potter,Kumhar | Clay | Wheel | Matka | Kiln,Occupations
+Blacksmith,Lohar | Iron | Anvil | Hammer | Fire,Occupations
+School Bag,Books | Zip | Strap | Shoulders | Bastah,Stationery
+Crayon,Wax | Kids | Drawing | Box | Colouring,Stationery
+Palm,Hatheli | Fingers | Hand | Open | Clap,Body Parts
+Spine,Reerh | Back | Bone | Straight | Book,Body Parts
+Jaw,Jabra | Chew | Bone | Lower | Dropped,Body Parts
+Ankle,Takhna | Foot | Twist | Joint | Sprain,Body Parts
+Qari,Quran | Recite | Tajweed | Voice | Masjid,Occupations
+Clerk,Office | Files | Babu | Desk | Government,Occupations
+Principal,Headmaster | Assembly | Teachers | Strict | Office,Occupations
+Motorway,M2 | Toll | Islamabad | Lanes | Speed,Transport
+Jhoomar,Side | Hair | Bride | Hanging | Chandelier,Jewelry
+Flood,Water | Rain | Sailab | Village | Rescue,Nature
+Canal,Nehar | Water | Irrigation | Lahore | Boat,Nature
+Dust,Dhool | Mitti | Furniture | Sneeze | Wipe,Nature
+Extension Board,Plug | Sockets | Wire | Switch | Adapter,Electronics
+Hair Dryer,Blow | Wet | Hot | Salon | Styling,Electronics
+Needle,Sui | Thread | Sew | Sharp | Haystack,Tools
+Rope,Rassi | Tie | Pull | Knot | Tug,Tools
+Malmal,Cotton | Soft | Thin | Summer | Dupatta,Fabrics
+Karandi,Winter | Warm | Suit | Khaddar | Textured,Fabrics
+Jaljeera,Pudina | Sour | Green | Summer | Masala,Beverages
+Peda,Mithai | Khoya | Round | Milk | Elaichi,Desserts
+Imarti,Jalebi | Orange | Flower | Syrup | Fried,Desserts
+Saad ibn Muadh,Aws | Ansar | Qurayza | Khandaq | Arsh,Sahaba
+Khabbab ibn al-Aratt,Blacksmith | Coals | Torture | Makkah | Patience,Sahaba
+Hudhayfah ibn al-Yaman,Secrets | Munafiqin | Khandaq | Wind | Scout,Sahaba
+Abdullah ibn Rawahah,Poet | Mu'tah | Commander | Ansari | Martyr,Sahaba
+Amr ibn al-As,Egypt | Conqueror | Fustat | General | Governor,Sahaba
+Ubay ibn Kab,Quran | Reciter | Best | Ansari | Madinah,Sahaba
+Khutbah,Jummah | Imam | Sermon | Minbar | Eid,Islamic Terms
+Hijrah,Madinah | Migration | Makkah | Abu Bakr | Thawr,Islamic Terms
+Niyyah,Intention | Heart | Salah | Deeds | Sincere,Islamic Terms
+Sajdah,Prostration | Forehead | Namaz | Ground | Rakat,Islamic Terms
+Tafsir,Quran | Explanation | Commentary | Ibn Kathir | Meaning,Islamic Terms
+Tayammum,Dust | Wudu | Water | Substitute | Clean,Islamic Terms
+Karbala,Hussain | Muharram | Ashura | Iraq | Euphrates,Islamic Locations
+Muharram,Ashura | Hijri | Islamic | New Year | Month,Islamic Terms
+Tasbeeh,Beads | Dhikr | Count | SubhanAllah | 33,Islamic Terms
+Ghusl,Bath | Purification | Wash | Whole Body | Wudu,Islamic Terms
+Ruku,Bow | Namaz | Back | Hands on Knees | Subhana Rabbiyal Azeem,Islamic Terms
+Zuhr,Noon | Namaz | Afternoon | Four Rakat | Jummah,Islamic Terms
+Bus Conductor,Kiraya | Ticket | Seat | Aage Chalo | Paisay,Occupations
+Welder,Weld | Sparks | Iron | Mask | Torch,Occupations
+Kachori,Fried | Daal | Aloo | Breakfast | Stuffed,Traditional Dishes
+Hunza,Karakoram | Karimabad | Baltit | Apricot | Gilgit,Pakistani Cities
+Hajar al-Aswad,Black Stone | Kaaba | Corner | Tawaf | Silver,Islamic Locations
+Aurangzeb Alamgir,Mughal | Emperor | Badshahi | Fatawa | Sixth,Muslim Historical Figures
+Shah Jahan,Taj Mahal | Mughal | Emperor | Mumtaz | Shalimar,Muslim Historical Figures
+Jibreel,Angel | Wahi | Messenger | Quran | Ruh ul Amin,Islamic Terms
+Ludo,Dice | Board | Token | Six | Home,Sports
+Fairy Meadows,Nanga Parbat | Raikot | Jeep | Camping | Diamer,Nature
+Deosai,Plateau | Skardu | Brown Bear | Sheosar | Wildflowers,Nature
+Candle,Wax | Flame | Light | Wick | Loadshedding,Tools
+Lantern,Laltain | Light | Handle | Oil | Glass,Tools
+Stethoscope,Doctor | Chest | Heartbeat | Listen | Ears,Tools
+Helmet,Head | Bike | Safety | Hard | Wear,Clothing
+Bridge,River | Cross | Pul | Road | Over,Transport
+Minaret,Mosque | Tall | Azan | Tower | Loudspeaker,Islamic Locations
+Madrasa,Quran | Students | Qari | Learn | Hifz,Islamic Locations
+Khandaq,Trench | Battle | Madinah | Salman | Siege,Islamic Locations
+Soap,Wash | Bubbles | Hands | Foam | Lifebuoy,Tools
+Thunder,Garaj | Lightning | Clouds | Rumble | Loud,Nature
+Dew,Shabnam | Morning | Grass | Drops | Cold,Nature
+Sunset,Maghrib | West | Evening | Sky | Iftar,Nature
+Thermometer,Fever | Temperature | Mercury | Doctor | Degrees,Tools
+Hedgehog,Spikes | Curl | Ball | Small | Night,Animals
+Imam Tirmidhi,Hadith | Jami | Sunan | Termez | Scholar,Muslim Historical Figures
+Chitral,Tirich Mir | Kalash | Valley | KPK | Shandur,Pakistani Cities
+Barzakh,Grave | Between | Death | Qiyamah | Waiting,Islamic Terms
+Mihrab,Niche | Imam | Qibla | Masjid | Arch,Islamic Terms
+Minbar,Khutbah | Imam | Steps | Jummah | Pulpit,Islamic Terms
+Ayat ul Kursi,Baqarah | Protection | Bedtime | 255 | Greatest | Quran,Islamic Terms
+Surah Al-Fatiha,Opening | Seven | Every Rakat | Alhamdulillah | Chapter,Islamic Terms
+Dhul Hijjah,Month | Hajj | Twelfth | Arafat | Qurbani,Islamic Terms
+Hilal,Crescent | Moon | Eid | Sighting | Ruet,Islamic Terms
+Thatta,Makli | Sindh | Shah Jahan Mosque | Indus | Old Capital,Pakistani Cities
+Neelum Valley,Kashmir | River | Kel | Arang Kel | Muzaffarabad,Nature
+Roti,Flour | Tawa | Round | Chapati | Bread,Traditional Dishes
+Matchbox,Maachis | Flame | Strike | Stick | Light,Tools
+Naan,Tandoor | Bread | Flour | Kulcha | Garlic,Traditional Dishes
+Kaleji,Liver | Tawa | Eid | Qurbani | Fry,Traditional Dishes
+Dera Ghazi Khan,Punjab | Baloch | Sakhi Sarwar | Fort Munro | Sulaiman Range | Indus,Pakistani Cities
+Mianwali,Niazi | Punjab | Indus | Chashma | Air Force,Pakistani Cities
+Nankana Sahib,Punjab | Gurdwara | Guru Nanak | Sheikhupura | Sikh,Pakistani Cities
+Jackfruit,Kathal | Huge | Spiky | Sabzi | Tree,Fruits
+Mosambi,Sweet Lime | Juice | Green | Citrus | Sick,Fruits
+Ber,Jujube | Small | Tree | Sweet | Stone,Fruits
+Dragon Fruit,Pitaya | Pink | Cactus | Scales | Seeds,Fruits
+Tori,Ridge Gourd | Green | Ribbed | Sabzi | Summer,Vegetables
+Gharara,Wedding | Wide Legs | Bride | Kameez | Flared,Clothing
+Rehal,Quran | Stand | Wooden | Folding | Reading,Furniture
+Takht Posh,Wooden | Sit | Sleep | Platform | Lounge,Furniture
+Bunk Bed,Two Levels | Ladder | Kids | Siblings | Top,Furniture
+Chakla,Belan | Roti | Round | Board | Dough,Kitchen Items
+Hot Case,Roti | Keeps Warm | Chapati | Lid | Steel,Kitchen Items
+Hyena,Lakar Baggha | Laugh | Scavenger | Pack | Spotted,Animals
+Bull,Saand | Horns | Male | Cow | Bail,Animals
+Seagull,Sea | Karachi | Beach | White | Fish,Birds
+Yak,Gilgit | Mountain | Hair | Ox | Himalaya,Animals
+Marbles,Kanchay | Bantay | Glass | Flick | Circle,Sports
+Mountaineering,K2 | Summit | Rope | Karakoram | Everest,Sports
+Uch Sharif,Bahawalpur | Tombs | Blue Tiles | Sufi | Multan,Historical Places
+Takht-i-Bahi,Mardan | Buddhist | Monastery | Hilltop | Gandhara,Historical Places
+Waiter,Restaurant | Menu | Tip | Table | Bill,Occupations
+Mufti,Fatwa | Ruling | Scholar | Fiqh | Question,Occupations
+Speed Breaker,Road | Slow | Bump | Car | Hump,Transport
+Pickup,Suzuki | Open Back | Goods | Bolan | Loader,Transport
+Bail Gari,Bullock | Ox | Village | Wheels | Farmer,Transport
+Duster,Board | Chalk | Wipe | Clean | Teacher,Stationery
+Whiteboard,Marker | Teacher | Class | White | Write,Stationery
+Pencil Case,Box | Zip | School | Geometry | Bag,Stationery
+Sticky Notes,Paper | Yellow | Reminder | Desk | Peel,Stationery
+Lavender,Purple | Flower | Pale | Violet | Smell,Colors
+Knuckle,Finger | Fist | Crack | Joint | Hand,Body Parts
+Throat,Gala | Swallow | Sore | Voice | Lozenge,Body Parts
+Hail,Olay | Ice | Stones | Storm | Crop,Nature
+Canyon,Valley | Cliff | Deep | Gorge | River,Nature
+Bamboo,Baans | Panda | Stick | Tall | Green,Nature
+Coral,Reef | Sea | Fish | Colourful | Underwater,Nature
+Pebble,Small | Stone | River | Smooth | Throw,Nature
+Plough,Hal | Farmer | Field | Bull | Soil,Tools
+Light Bulb,Bijli | Switch | Glow | Fuse | Room,Electronics
+Plug,Socket | Pin | Wire | Switch | Charger,Electronics
+Phulkari,Punjab | Embroidery | Dupatta | Flowers | Colorful,Fabrics
+Chikankari,Lucknow | Embroidery | Kurta | White | Thread,Fabrics
+Goli Soda,Marble | Bottle | Fizzy | Lemon | Thela,Beverages
+Gajar ka Halwa,Carrot | Winter | Khoya | Ghee | Orange,Desserts
+Mithai,Box | Eid | Sweet | Ladoo | Shadi,Desserts
+Dulha,Shadi | Sehra | Sherwani | Nikah | Dulhan,Family Relations
+Dulhan,Shadi | Joda | Mehndi | Red | Dulha,Family Relations
+Bhabhi,Bhai | Wife | Devar | Jethani | Sister-in-law,Family Relations
+Ruqayyah,Daughter | Uthman | Prophet | Abyssinia | Badr,Sahaba
+Asr,Namaz | Afternoon | Prayer | Four | Zuhr,Islamic Terms
+Isha,Namaz | Night | Prayer | Witr | Maghrib,Islamic Terms
+Israfil,Angel | Trumpet | Qiyamah | Sur | Blow,Islamic Terms
+Mikail,Angel | Rain | Clouds | Jibreel | Provision,Islamic Terms
+Miraj,Night | Heavens | Buraq | Isra | Prayers,Islamic Terms
+Ashura,Muharram | Tenth | Fast | Musa | Karbala,Islamic Terms
+Sirat,Bridge | Hell | Qiyamah | Cross | Jannah,Islamic Terms
+Rumi,Poet | Mathnawi | Konya | Turkey | Persian,Muslim Historical Figures
+Dr Abdul Qadeer Khan,Nuclear | Kahuta | Scientist | Chagai | Mohsin-e-Pakistan,Muslim Historical Figures
+Chaudhry Rahmat Ali,Pakistan | Cambridge | Pamphlet | 1933 | Now or Never,Muslim Historical Figures
+Goldsmith,Sonar | Zewar | Jewellery | Ring | Karat,Occupations
+Jamarat,Hajj | Stoning | Mina | Shaitan | Pebbles,Islamic Locations
+Shawwal,Tenth | Eid | Six Fasts | Month | Hijri,Islamic Terms
+Balushahi,Syrup | Flaky | Fried | Mithai | Round,Desserts
+Fruit Chaat,Iftar | Mixed | Masala | Bowl | Chopped,Traditional Dishes
+Sil Batta,Stone | Grind | Chutney | Masala | Rub,Kitchen Items
+Amla,Gooseberry | Sour | Green | Murabba | Hair,Fruits
+Pakol,Hat | Chitral | Wool | Round | Head,Clothing
+Dimple,Cheek | Smile | Gaal | Hole | Pit,Body Parts
+Smog,Lahore | Winter | Air | Fog | Pollution,Nature
+Electric Meter,Bijli | Bill | Units | Wapda | Reading,Electronics
+Firefly,Glow | Night | Light | Insect | Jugnu,Animals
+Jellyfish,Sea | Sting | Tentacles | Float | Transparent,Animals
+Hourglass,Sand | Time | Grains | Flip | Minutes,Tools
+Ihsan,Jibreel | Hadith | Worship | Seeing | Iman,Islamic Terms
+Zuhd,Dunya | Heart | Luxury | Little | Hasan Basri,Islamic Terms
+Mizan,Deeds | Qiyamah | Weigh | Heavy | Light,Islamic Terms
+Kaffarah,Ramadan | Intentional | Sixty | Feed | Poor,Islamic Terms
+Gas Cylinder,Stove | Kitchen | Shortage | Heavy | Refill,Kitchen Items
+K2,Karakoram | Skardu | Second | Climb | Summit,Nature
+Truck Art,Colourful | Flowers | Paint | Chamak | Highway,Transport
+Cockroach,Kitchen | Spray | Wings | Pest | Night,Animals
+Lighthouse,Ships | Beam | Coast | Sea | Tower,Historical Places
+Ruqyah,Recite | Quran | Nazar | Blow | Cure,Islamic Terms
+Hijama,Cupping | Sunnah | Back | Cups | Blood,Islamic Terms
+Surma,Eyes | Sunnah | Black | Kohl | Applicator,Islamic Terms
+Iceberg,Ship | Tip | Floating | Polar | Melt,Nature
+Ajwa Dates,Madinah | Sunnah | Black | Sweet | Morning,Fruits
+Takbeer,Allahu Akbar | Salah | Eid | Raise Hands | Loud,Islamic Terms
+Qiyamah,Judgement | Israfil | Trumpet | Hisab | End of World,Islamic Terms
+Fidya,Missed Fast | Feed | Poor | Ramadan | Elderly,Islamic Terms
+Tashahhud,Attahiyyat | Sitting | Salah | Finger | Shahada,Islamic Terms
+Khubayb ibn Adi,Rajee | Captured | Quraysh | Two Rakat | Martyr,Sahaba
+Sawdah bint Zamah,Umm ul Momineen | Khadija | Makkah | Abyssinia | Wife,Sahaba
+Jacobabad,Hottest | Sindh | Summer | Balochistan Border | 50 Degrees,Pakistani Cities
+Padlock,Taala | Key | Door | Shop | Metal,Tools
+Drought,Rain | Dry | Thar | Crops | Famine,Nature
+Cliff,Edge | Mountain | Fall | Steep | Rock,Nature
+Dajjal,Fitna | Akhir uz Zaman | One Eye | Masih | Deceiver,Islamic Terms
+Munkar Nakir,Angels | Grave | Questions | Rabb | Barzakh,Islamic Terms
+Kawthar,Jannah | River | Prophet | Surah | Hawd,Islamic Terms
+Shirk,Tawheed | Sin | Partner | Allah | Idols,Islamic Terms
+Tawheed,Oneness | Allah | Shirk | Kalima | Belief,Islamic Terms
+Kafan,White | Janaza | Cloth | Burial | Wrapped,Islamic Terms
+Eidgah,Eid | Open Ground | Namaz | Khutbah | Takbeer,Islamic Locations
+Jhang,Heer | Chenab | Punjab | Sial | Ranjha,Pakistani Cities
+Mansehra,KPK | Hazara | KKH | Hills | Abbottabad,Pakistani Cities
+Narowal,Kartarpur | Gurdwara | Border | Ravi | Punjab,Pakistani Cities
+Kabuli Pulao,Afghan | Raisins | Carrot | Rice | Lamb,Traditional Dishes
+Namkeen Gosht,Peshawar | Mutton | Salt | Eid | Simple,Traditional Dishes
+Lahori Fish,Machli | Fried | Besan | Winter | Crispy,Traditional Dishes
+Sheermal,Saffron | Sweet | Bread | Nihari | Tandoor,Traditional Dishes
+Hing,Asafoetida | Smell | Daal | Tarka | Resin,Spices
+Lettuce,Salad Patta | Leaves | Green | Crunchy | Sandwich,Vegetables
+Spring Onion,Hara Pyaaz | Green | Stalks | Garnish | Thin,Vegetables
+Hanger,Wardrobe | Clothes | Hook | Wire | Shirt,Clothing
+Hammock,Rope | Trees | Lazy | Swing | Relax,Furniture
+Saucer,Cup | Plate | Tea | Small | Under,Kitchen Items
+Basket,Tokri | Weave | Fruit | Wicker | Carry,Kitchen Items
+Snail,Ghonga | Shell | Slow | Slime | Garden,Animals
+Calf,Bachra | Baby | Cow | Young | Milk,Animals
+Goose,Honk | Feathers | Pond | Golden Egg | Duck,Birds
+Stork,Laglag | Long Legs | Migration | Nest | Beak,Birds
+Horse Riding,Saddle | Reins | Gallop | Ghora | Jockey,Sports
+Software Developer,Code | Laptop | Bug | Programmer | Computer,Occupations
+Veterinarian,Animals | Doctor | Cow | Injection | Clinic,Occupations
+Shah Jahan Mosque,Thatta | Mughal | Domes | Sindh | Echo,Historical Places
+Mahabat Khan Mosque,Peshawar | Mughal | Governor | Qissa Khwani | Masjid,Historical Places
+Flyover,Pul | Bridge | Road | Traffic | Signal,Transport
+Donkey Cart,Gadha | Rehri | Load | Wheels | Bojh,Transport
+Stretcher,Patient | Hospital | Carry | Emergency | Ambulance,Transport
+Stamp,Post | Letter | Envelope | Ticket | Seal,Stationery
+Blackboard,Chalk | Duster | Teacher | Class | Write,Stationery
+Heel,Foot | Shoe | Ankle | Back | Cracked,Body Parts
+Fist,Hand | Punch | Closed | Fingers | Grip,Body Parts
+Golden,Sunehri | Gold | Yellow | Shiny | Medal,Colors
+Waist,Belt | Naap | Tailor | Middle | Slim,Body Parts
+Aqeeq,Ring | Stone | Red | Yemeni | Gem,Jewelry
+Paranda,Hair | Braid | Tassel | Bride | Black,Jewelry
+Sunrise,Sun | Morning | East | Fajr | Rising,Nature
+Comet,Tail | Space | Halley | Sky | Fireball,Nature
+Monitor,Screen | Computer | Display | Desktop | LED,Electronics
+Projector,Screen | Presentation | Beam | Light | Classroom,Electronics
+Gamepad,Controller | Buttons | PlayStation | Thumbs | Joystick,Electronics
+Hacksaw,Saw | Metal | Blade | Pipe | Cut,Tools
+Boski,Men | Kameez | Shiny | Wedding | Cream,Fabrics
+Cambric,Cotton | Fine | Light | Dupatta | Summer,Fabrics
+Lab-e-Shireen,Custard | Jelly | Fruit | Cream | Shadi,Desserts
+Shakarpara,Maida | Fried | Diamond | Crispy | Eid,Desserts
+Jethani,Shohar | Elder | Bhabhi | Devrani | Wife,Family Relations
+Devrani,Shohar | Younger | Jethani | Brother | Wife,Family Relations
+Muawiya,Umayyad | Caliph | Damascus | Scribe | Governor,Sahaba
+Abu Sufyan,Quraysh | Makkah | Fath | Uhud | Umm Habibah,Sahaba
+Abdullah ibn Zubair,Asma | Hijrah | Madinah | Aisha | Hajjaj,Sahaba
+Buraq,Miraj | Isra | Animal | White | Ride,Islamic Terms
+Iqamah,Azan | Namaz | Jamaat | Begin | Stand,Islamic Terms
+Tajweed,Quran | Recitation | Rules | Qari | Makhraj,Islamic Terms
+Ashab al-Kahf,Cave | Sleep | Youth | Surah Kahf | Dog,Islamic Terms
+Yajooj Majooj,Gog | Wall | Dhul-Qarnayn | Akhir uz Zaman | Dig,Islamic Terms
+Surah Yaseen,Heart | Quran | Dying | Recite | 36,Islamic Terms
+Surah Al-Kahf,Friday | Cave | Jummah | Light | Dajjal,Islamic Terms
+Luqman,Wise | Son | Advice | Quran | Surah,Muslim Historical Figures
+Zainab bint Jahsh,Wife | Cousin | Zaid | Generous | Mother of Believers,Sahaba
+Sidrat al-Muntaha,Miraj | Lote Tree | Heavens | Jibreel | Boundary,Islamic Locations
+Sweeper,Jharoo | Safai | Street | Municipality | Kachra,Occupations
+Jinn,Smokeless Fire | Unseen | Iblis | Genie | Hidden,Islamic Terms
+Naat,Poetry | Praise | Rabi ul Awal | Mehfil | Hassan ibn Thabit,Islamic Terms
+Witr,Isha | Odd | Qunoot | Night | Three Rakat,Islamic Terms
+Dawah,Invite | Preach | Message | Tabligh | Call,Islamic Terms
+Najashi,Abyssinia | Ethiopia | King | Hijrah | Jafar,Muslim Historical Figures
+Miqdad ibn al-Aswad,Horse | Badr | Rider | Early Muslim | Bow,Sahaba
+Jabir ibn Abdullah,Hadith | Ansari | Trench | Dinner | Madinah,Sahaba
+Bulleh Shah,Kasur | Sufi | Punjabi | Kafi | Poet,Muslim Historical Figures
+Mirza Ghalib,Delhi | Urdu | Shayar | Ghazal | Diwan,Muslim Historical Figures
+Kulcha,Naan | Chanay | Tandoor | Soft | Breakfast,Traditional Dishes
+Lobia,Beans | Black-Eyed | Salan | Chawal | Protein,Traditional Dishes
+Bakarkhani,Layers | Crisp | Chai | Round | Bakery,Traditional Dishes
+Yasir ibn Amir,Sumayyah | Ammar | Husband | Father | Torture,Sahaba
+Kiswah,Kaaba | Black | Cloth | Gold | Cover,Islamic Terms
+Multazam,Kaaba | Door | Black Stone | Dua | Hug,Islamic Locations
+Mataf,Tawaf | Circle | Kaaba | Marble | Courtyard,Islamic Locations
+Sundial,Shadow | Sun | Time | Clock | Garden,Tools
+Hand Pump,Nalka | Water | Handle | Village | Press,Tools
+Akbar the Great,Mughal | Emperor | Fatehpur Sikri | Jalaluddin | Agra,Muslim Historical Figures
+Chakki,Flour | Grind | Wheat | Stone | Village,Kitchen Items
+Pulse,Nabz | Wrist | Heartbeat | Doctor | Count,Body Parts
+Ribs,Pasli | Chest | Bones | Cage | Heart,Body Parts
+Locust,Tiddi | Swarm | Crops | Green | Jump,Animals
+Alp Arslan,Seljuk | Manzikert | Sultan | Byzantines | Turk,Muslim Historical Figures
+Data Darbar,Lahore | Shrine | Sufi | Langar | Saint,Historical Places
+Wicket,Stumps | Bails | Bowler | Out | Cricket,Sports
+Cricket Bat,Balla | Willow | Hit | Handle | Six,Sports
+Nile,Egypt | Longest | River | Delta | Africa,Nature
+Indus,Sindhu | River | Sindh | Tarbela | Mohenjo-daro,Nature

@@ -130,10 +130,18 @@ export async function startFixture({ seed = false } = {}) {
       const chunks = [];
       for await (const chunk of req) chunks.push(chunk);
       const body = Buffer.concat(chunks);
+      // The local-only QA cookie scopes synthetic networks to this fixture.
+      // A global browser header would also reach external font servers.
+      const network = req.headers.cookie?.match(
+        /(?:^|;\s*)jb_test_network=(192\.0\.2\.\d{1,3})(?:;|$)/,
+      )?.[1];
       const response = await worker.fetch(
         new Request(`${origin}${req.url}`, {
           method: req.method,
-          headers: req.headers,
+          headers: {
+            ...req.headers,
+            ...(network ? { 'CF-Connecting-IP': network } : {}),
+          },
           ...(body.length ? { body } : {}),
         }),
         env,

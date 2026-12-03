@@ -57,13 +57,17 @@ function serviceWorker({ fetch, storageUnavailable = false } = {}) {
       handlers.activate({ waitUntil: (promise) => (done = promise) });
       await done;
     },
-    async request(path) {
+    async request(path, { waitForCache = true } = {}) {
       let response;
+      const writes = [];
       handlers.fetch({
         request: new Request(new URL(path, origin)),
         respondWith: (promise) => (response = promise),
+        waitUntil: (promise) => writes.push(promise),
       });
-      return response;
+      const result = await response;
+      if (waitForCache) await Promise.all(writes);
+      return result;
     },
     async saved(path) {
       return (await caches.open('jorbox-v3')).match(path);
@@ -135,6 +139,48 @@ test('successful network responses survive a full cache', async () => {
     assert.deepEqual(await (await worker.request(path)).json(), {
       fresh: true,
     });
+});
+
+test('online decks and assets arrive before slow offline-cache writes finish', async () => {
+  for (const path of ['/api/games/demo/cards', '/assets/app-hash.js']) {
+    let finishWrite;
+    const blocked = new Promise((resolve) => {
+      finishWrite = resolve;
+    });
+    let wrote = false;
+    const worker = serviceWorker({
+      fetch: async () => json([{ id: 'card', myVote: 1 }]),
+    });
+    const open = worker.caches.open.bind(worker.caches);
+    worker.caches.open = async (name) => {
+      const cache = await open(name);
+      return {
+        ...cache,
+        async put(request, response) {
+          await blocked;
+          await cache.put(request, response);
+          wrote = true;
+        },
+      };
+    };
+    let timeout;
+    try {
+      const response = await Promise.race([
+        worker.request(path, { waitForCache: false }),
+        new Promise((_, reject) => {
+          timeout = setTimeout(
+            () => reject(new Error('Network response waited for cache')),
+            1000,
+          );
+        }),
+      ]);
+      assert.equal((await response.json())[0].myVote, 1);
+      assert.equal(wrote, false);
+    } finally {
+      clearTimeout(timeout);
+      finishWrite();
+    }
+  }
 });
 
 test('removed decks are evicted and no-store or unexpected responses are not cached', async () => {

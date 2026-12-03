@@ -1,743 +1,1369 @@
 Name,Description,Category
-Karachi,A major city in Pakistan,Pakistani Cities
-Lahore,A major city in Pakistan,Pakistani Cities
+Karachi,Pakistan's largest city and port,Pakistani Cities
+Lahore,"Capital of Punjab, home of Badshahi Mosque",Pakistani Cities
 Islamabad,The capital city of Pakistan,Pakistani Cities
-Rawalpindi,A major city in Pakistan,Pakistani Cities
-Faisalabad,A major city in Pakistan,Pakistani Cities
-Multan,A major city in Pakistan,Pakistani Cities
-Peshawar,A major city in Pakistan,Pakistani Cities
-Quetta,A major city in Pakistan,Pakistani Cities
-Sialkot,A city in Pakistan,Pakistani Cities
-Gujranwala,A city in Pakistan,Pakistani Cities
-Hyderabad,A city in Pakistan,Pakistani Cities
-Abbottabad,A city in Pakistan,Pakistani Cities
-Murree,A hill station in Pakistan,Pakistani Cities
-Sukkur,A city in Pakistan,Pakistani Cities
-Bahawalpur,A city in Pakistan,Pakistani Cities
-Sargodha,A city in Pakistan,Pakistani Cities
-Gujarat,A city in Pakistan,Pakistani Cities
-Larkana,A city in Pakistan,Pakistani Cities
-Sheikhupura,A city in Pakistan,Pakistani Cities
-Jhelum,A city in Pakistan,Pakistani Cities
-Mardan,A city in Pakistan,Pakistani Cities
-Kasur,A city in Pakistan,Pakistani Cities
-Rahim Yar Khan,A city in Pakistan,Pakistani Cities
-Sahiwal,A city in Pakistan,Pakistani Cities
-Okara,A city in Pakistan,Pakistani Cities
-Biryani,A traditional rice dish,Traditional Dishes
-Pulao,A traditional rice dish,Traditional Dishes
-Nihari,A traditional meat stew,Traditional Dishes
-Haleem,A traditional meat dish,Traditional Dishes
-Karahi,A traditional curry dish,Traditional Dishes
-Korma,A traditional curry dish,Traditional Dishes
-Sajji,A traditional roasted meat dish,Traditional Dishes
-Chapli Kabab,A traditional kebab,Traditional Dishes
-Seekh Kabab,A traditional kebab,Traditional Dishes
-Paye,A traditional meat dish,Traditional Dishes
-Halwa Puri,A traditional breakfast dish,Traditional Dishes
-Saag,A traditional vegetable dish,Traditional Dishes
-Makki Ki Roti,A traditional flatbread,Traditional Dishes
-Daal Chawal,A traditional lentil and rice dish,Traditional Dishes
-Aloo Gosht,A traditional potato and meat curry,Traditional Dishes
-Koftay,Traditional meatballs,Traditional Dishes
-Katakat,A traditional street food,Traditional Dishes
-Chargha,A traditional fried chicken dish,Traditional Dishes
-Tikka,A traditional grilled meat,Traditional Dishes
-Malai Boti,A traditional grilled meat,Traditional Dishes
-Reshmi Kabab,A traditional kebab,Traditional Dishes
-Gola Kabab,A traditional kebab,Traditional Dishes
-Bihari Kabab,A traditional kebab,Traditional Dishes
-Kunna,A traditional meat dish,Traditional Dishes
-Bong Paye,A traditional meat dish,Traditional Dishes
-Salt,A common spice,Spices
-Pepper,A common spice,Spices
-Turmeric,A yellow spice,Spices
-Chili,A hot spice,Spices
-Cumin,An aromatic spice,Spices
-Coriander,An aromatic spice,Spices
-Cardamom,An aromatic spice,Spices
-Cinnamon,A sweet spice,Spices
-Clove,An aromatic spice,Spices
-Nutmeg,An aromatic spice,Spices
-Saffron,A precious spice,Spices
-Garlic,A pungent spice,Spices
-Anise,An aromatic spice,Spices
-Fenugreek,A bitter spice,Spices
-Mustard Seeds,A pungent spice,Spices
-Poppy Seeds,A nutty spice,Spices
-Sesame,A nutty spice,Spices
-Bay Leaf,An aromatic leaf,Spices
-Black Salt,A sulfurous salt,Spices
-Chaat Masala,A tangy spice mix,Spices
-Garam Masala,A warm spice mix,Spices
-Tamarind,A sour spice,Spices
-Mint,A fresh herb,Spices
-Basil,An aromatic herb,Spices
-Mango,A tropical fruit,Fruits
-Apple,A common fruit,Fruits
-Banana,A tropical fruit,Fruits
-Orange,A citrus fruit,Fruits
-Grapes,A small fruit,Fruits
-Pomegranate,A seeded fruit,Fruits
-Guava,A tropical fruit,Fruits
-Watermelon,A large fruit,Fruits
-Melon,A sweet fruit,Fruits
-Apricot,A stone fruit,Fruits
-Peach,A stone fruit,Fruits
-Plum,A stone fruit,Fruits
-Pear,A sweet fruit,Fruits
-Strawberry,A red berry,Fruits
-Cherry,A small stone fruit,Fruits
-Lychee,A tropical fruit,Fruits
-Papaya,A tropical fruit,Fruits
-Pineapple,A tropical fruit,Fruits
-Coconut,A tropical fruit,Fruits
-Date,A sweet dried fruit,Fruits
-Fig,A sweet fruit,Fruits
-Mulberry,A small berry,Fruits
-Kinnow,A citrus fruit,Fruits
-Falsa,A small berry,Fruits
-Jamun,A purple fruit,Fruits
-Potato,A root vegetable,Vegetables
-Onion,A bulb vegetable,Vegetables
-Tomato,A red vegetable,Vegetables
-Garlic,A pungent bulb,Vegetables
-Spinach,A leafy green,Vegetables
-Cauliflower,A cruciferous vegetable,Vegetables
-Cabbage,A leafy vegetable,Vegetables
-Carrot,A root vegetable,Vegetables
-Radish,A root vegetable,Vegetables
-Turnip,A root vegetable,Vegetables
-Peas,A legume,Vegetables
-Okra,A green vegetable,Vegetables
-Eggplant,A purple vegetable,Vegetables
-Cucumber,A green vegetable,Vegetables
-Zucchini,A green vegetable,Vegetables
-Pumpkin,A large vegetable,Vegetables
-Bitter Gourd,A bitter vegetable,Vegetables
-Bottle Gourd,A green vegetable,Vegetables
-Capsicum,A bell pepper,Vegetables
-Chili,A hot pepper,Vegetables
-Coriander,A fresh herb,Vegetables
-Lemon,A citrus fruit,Vegetables
-Beetroot,A root vegetable,Vegetables
-Shalwar,Traditional pants,Clothing
-Kameez,Traditional shirt,Clothing
-Kurta,Traditional tunic,Clothing
-Dupatta,Traditional scarf,Clothing
-Sari,Traditional dress,Clothing
-Lehnga,Traditional skirt,Clothing
-Sherwani,Traditional coat,Clothing
-Waistcoat,A sleeveless jacket,Clothing
-Turban,Traditional headwear,Clothing
-Scarf,A neck accessory,Clothing
-Shawl,A warm wrap,Clothing
-Ajrak,Traditional printed cloth,Clothing
-Topi,Traditional cap,Clothing
-Vest,An undergarment,Clothing
-Jacket,Outerwear,Clothing
-Coat,Warm outerwear,Clothing
-Sweater,Warm clothing,Clothing
-Socks,Foot covering,Clothing
-Gloves,Hand covering,Clothing
-Tie,Neck accessory,Clothing
-Belt,Waist accessory,Clothing
-Trousers,Formal pants,Clothing
-Jeans,Casual pants,Clothing
-Shirt,Upper garment,Clothing
-Frock,A dress,Clothing
-Chair,A seating furniture,Furniture
-Table,A flat surface furniture,Furniture
-Sofa,A comfortable seating,Furniture
-Bed,Sleeping furniture,Furniture
-Cupboard,Storage furniture,Furniture
-Wardrobe,Clothing storage,Furniture
-Cabinet,Storage furniture,Furniture
-Desk,Work furniture,Furniture
-Stool,A simple seat,Furniture
-Bench,A long seat,Furniture
-Bookshelf,Book storage,Furniture
-Dresser,Bedroom furniture,Furniture
-Mirror,Reflective surface,Furniture
-Lamp,Lighting fixture,Furniture
-Rug,Floor covering,Furniture
-Carpet,Floor covering,Furniture
-Curtain,Window covering,Furniture
-Mattress,Bed cushion,Furniture
-Pillow,Head support,Furniture
-Cushion,Soft padding,Furniture
-Blanket,Warm covering,Furniture
-Sheet,Bed covering,Furniture
-Cot,A small bed,Furniture
-Cradle,Baby bed,Furniture
-Recliner,Comfortable chair,Furniture
-Spoon,Eating utensil,Kitchen Items
-Fork,Eating utensil,Kitchen Items
-Knife,Cutting tool,Kitchen Items
-Plate,Serving dish,Kitchen Items
-Bowl,Serving dish,Kitchen Items
-Glass,Drinking vessel,Kitchen Items
-Cup,Drinking vessel,Kitchen Items
-Mug,Drinking vessel,Kitchen Items
-Jug,Pouring vessel,Kitchen Items
-Teapot,Tea brewing vessel,Kitchen Items
-Pan,Cooking vessel,Kitchen Items
-Pot,Cooking vessel,Kitchen Items
-Cooker,Cooking appliance,Kitchen Items
-Tawa,Flat cooking pan,Kitchen Items
-Rolling Pin,Dough roller,Kitchen Items
-Grater,Shredding tool,Kitchen Items
-Peeler,Peeling tool,Kitchen Items
-Strainer,Filtering tool,Kitchen Items
-Sieve,Filtering tool,Kitchen Items
-Tongs,Gripping tool,Kitchen Items
-Ladle,Serving spoon,Kitchen Items
-Tray,Serving platform,Kitchen Items
-Bottle,Storage container,Kitchen Items
-Jar,Storage container,Kitchen Items
-Container,Storage vessel,Kitchen Items
-Lion,A large cat,Animals
-Tiger,A striped cat,Animals
-Elephant,A large mammal,Animals
-Horse,A riding animal,Animals
-Dog,A domestic pet,Animals
-Cat,A domestic pet,Animals
-Cow,A farm animal,Animals
-Buffalo,A farm animal,Animals
-Goat,A farm animal,Animals
-Sheep,A farm animal,Animals
-Camel,A desert animal,Animals
-Donkey,A working animal,Animals
-Monkey,A primate,Animals
-Bear,A large mammal,Animals
-Deer,A graceful animal,Animals
-Rabbit,A small mammal,Animals
-Fox,A cunning animal,Animals
-Wolf,A wild canine,Animals
-Snake,A reptile,Animals
-Crocodile,A large reptile,Animals
-Turtle,A shelled reptile,Animals
-Frog,An amphibian,Animals
-Mouse,A small rodent,Animals
-Rat,A rodent,Animals
-Squirrel,A tree rodent,Animals
-Eagle,A bird of prey,Birds
-Sparrow,A small bird,Birds
-Pigeon,A common bird,Birds
-Parrot,A colorful bird,Birds
-Crow,A black bird,Birds
-Peacock,A beautiful bird,Birds
-Hen,A female chicken,Birds
-Rooster,A male chicken,Birds
-Duck,A water bird,Birds
-Swan,A graceful water bird,Birds
-Owl,A nocturnal bird,Birds
-Hawk,A bird of prey,Birds
-Kite,A bird of prey,Birds
-Ostrich,A large flightless bird,Birds
-Penguin,A flightless water bird,Birds
-Flamingo,A pink water bird,Birds
-Woodpecker,A tree-dwelling bird,Birds
-Kingfisher,A fishing bird,Birds
-Dove,A peaceful bird,Birds
-Myna,A common bird,Birds
-Chakor,A game bird,Birds
-Partridge,A game bird,Birds
-Cricket,A bat and ball sport,Sports
-Hockey,A stick and ball sport,Sports
-Football,A team sport,Sports
-Tennis,A racket sport,Sports
-Squash,A racket sport,Sports
-Badminton,A racket sport,Sports
-Boxing,A combat sport,Sports
-Wrestling,A combat sport,Sports
-Kabaddi,A traditional sport,Sports
-Polo,A horse sport,Sports
-Golf,A club and ball sport,Sports
-Swimming,A water sport,Sports
-Running,An athletic sport,Sports
-Cycling,A bike sport,Sports
-Volleyball,A team sport,Sports
-Basketball,A team sport,Sports
-Snooker,A cue sport,Sports
-Table Tennis,A racket sport,Sports
-Archery,A target sport,Sports
-Shooting,A target sport,Sports
-Skiing,A winter sport,Sports
-Skating,A gliding sport,Sports
-Karate,A martial art,Sports
-Judo,A martial art,Sports
-Gymnastics,An athletic sport,Sports
-Badshahi Mosque,A historic mosque,Historical Places
-Minar-e-Pakistan,A national monument,Historical Places
-Faisal Mosque,A famous mosque,Historical Places
-Lahore Fort,A historic fort,Historical Places
-Shalimar Gardens,Historic gardens,Historical Places
-Rohtas Fort,A historic fort,Historical Places
-Mohenjo-daro,An ancient city,Historical Places
-Harappa,An ancient city,Historical Places
-Taxila,An ancient city,Historical Places
-Hiran Minar,A historic monument,Historical Places
-Katas Raj,A historic temple complex,Historical Places
-Derawar Fort,A desert fort,Historical Places
-Ranikot Fort,A large fort,Historical Places
-Baltit Fort,A mountain fort,Historical Places
-Altit Fort,A mountain fort,Historical Places
-Noor Mahal,A historic palace,Historical Places
-Wazir Khan Mosque,A historic mosque,Historical Places
-Tomb of Jahangir,A historic tomb,Historical Places
-Tomb of Jinnah,A national monument,Historical Places
-Ziarat Residency,A historic building,Historical Places
-Khyber Pass,A historic mountain pass,Historical Places
-Clifton Fort,A coastal fort,Historical Places
-Frere Hall,A historic building,Historical Places
-Mohatta Palace,A historic palace,Historical Places
-Shahi Qila,A royal fort,Historical Places
-Doctor,A medical professional,Occupations
-Teacher,An education professional,Occupations
-Pilot,An aviation professional,Occupations
-Soldier,A military professional,Occupations
-Police,A law enforcement officer,Occupations
-Lawyer,A legal professional,Occupations
-Judge,A legal authority,Occupations
-Chef,A cooking professional,Occupations
-Farmer,An agricultural worker,Occupations
-Driver,A transportation worker,Occupations
-Tailor,A clothing maker,Occupations
-Barber,A hair cutting professional,Occupations
-Carpenter,A wood worker,Occupations
-Plumber,A pipe worker,Occupations
-Electrician,An electrical worker,Occupations
-Mechanic,A machine worker,Occupations
-Painter,An artist or decorator,Occupations
-Writer,A content creator,Occupations
-Artist,A creative professional,Occupations
-Actor,A performance artist,Occupations
-Banker,A finance professional,Occupations
-Accountant,A finance professional,Occupations
-Scientist,A research professional,Occupations
-Car,A personal vehicle,Transport
-Bus,A public vehicle,Transport
-Truck,A cargo vehicle,Transport
-Bike,A two-wheeler,Transport
-Cycle,A pedal vehicle,Transport
-Rickshaw,A three-wheeler,Transport
-Chingchi,A local transport,Transport
-Train,A rail vehicle,Transport
-Airplane,An air vehicle,Transport
-Boat,A water vehicle,Transport
-Ship,A large water vehicle,Transport
-Van,A cargo vehicle,Transport
-Taxi,A hired vehicle,Transport
-Scooter,A two-wheeler,Transport
-Tractor,A farm vehicle,Transport
-Trolley,A cargo carrier,Transport
-Ambulance,An emergency vehicle,Transport
-Fire Truck,An emergency vehicle,Transport
-Police Car,A law enforcement vehicle,Transport
-Jeep,An off-road vehicle,Transport
-Helicopter,An air vehicle,Transport
-Rocket,A space vehicle,Transport
-Metro Bus,A rapid transit,Transport
-Orange Line,A metro train,Transport
-Tongas,A horse cart,Transport
-Pen,A writing tool,Stationery
-Pencil,A writing tool,Stationery
-Eraser,A correction tool,Stationery
-Sharpener,A pencil tool,Stationery
-Ruler,A measuring tool,Stationery
-Notebook,A writing book,Stationery
-Paper,Writing material,Stationery
-Glue,An adhesive,Stationery
-Scissors,A cutting tool,Stationery
-Marker,A writing tool,Stationery
-Highlighter,A marking tool,Stationery
-Stapler,A binding tool,Stationery
-Pin,A fastening tool,Stationery
-Clip,A fastening tool,Stationery
-Tape,An adhesive strip,Stationery
-Calculator,A computing device,Stationery
-Compass,A drawing tool,Stationery
-Protractor,A measuring tool,Stationery
-File,A storage folder,Stationery
-Folder,A storage item,Stationery
-Envelope,A letter holder,Stationery
-Diary,A personal journal,Stationery
-Chart,A visual display,Stationery
-Card,A paper item,Stationery
-Ink,Writing fluid,Stationery
-Red,A primary color,Colors
-Blue,A primary color,Colors
-Green,A secondary color,Colors
-Yellow,A primary color,Colors
-Orange,A secondary color,Colors
-Purple,A secondary color,Colors
-Pink,A light color,Colors
-Black,A dark color,Colors
-White,A light color,Colors
-Grey,A neutral color,Colors
-Brown,An earth tone,Colors
-Maroon,A dark red,Colors
-Turquoise,A blue-green color,Colors
-Gold,A metallic color,Colors
-Silver,A metallic color,Colors
-Beige,A neutral color,Colors
-Cream,A light color,Colors
-Indigo,A deep blue,Colors
-Violet,A purple shade,Colors
-Magenta,A pink-purple,Colors
-Cyan,A blue-green,Colors
-Teal,A blue-green,Colors
-Olive,A yellow-green,Colors
-Navy,A dark blue,Colors
-Peach,A light orange,Colors
-Head,Upper body part,Body Parts
-Eye,Vision organ,Body Parts
-Ear,Hearing organ,Body Parts
-Nose,Smelling organ,Body Parts
-Mouth,Eating organ,Body Parts
-Hand,Upper limb,Body Parts
-Foot,Lower limb,Body Parts
-Leg,Lower limb,Body Parts
-Arm,Upper limb,Body Parts
-Finger,Hand part,Body Parts
-Thumb,Hand part,Body Parts
-Knee,Leg joint,Body Parts
-Elbow,Arm joint,Body Parts
-Shoulder,Upper body part,Body Parts
-Neck,Upper body part,Body Parts
-Hair,Head covering,Body Parts
-Tooth,Mouth part,Body Parts
-Tongue,Mouth part,Body Parts
-Lip,Mouth part,Body Parts
-Chin,Face part,Body Parts
-Cheek,Face part,Body Parts
-Forehead,Face part,Body Parts
-Stomach,Digestive organ,Body Parts
-Back,Rear body part,Body Parts
-Chest,Front body part,Body Parts
-Ring,A finger ornament,Jewelry
-Necklace,A neck ornament,Jewelry
-Bangle,A wrist ornament,Jewelry
-Earring,An ear ornament,Jewelry
-Nose Pin,A nose ornament,Jewelry
-Anklet,An ankle ornament,Jewelry
-Bracelet,A wrist ornament,Jewelry
-Chain,A neck ornament,Jewelry
-Locket,A pendant ornament,Jewelry
-Tiara,A head ornament,Jewelry
-Crown,A royal headpiece,Jewelry
-Diamond,A precious gem,Jewelry
-Gold,A precious metal,Jewelry
-Silver,A precious metal,Jewelry
-Pearl,A precious gem,Jewelry
-Ruby,A red gem,Jewelry
-Emerald,A green gem,Jewelry
-Sapphire,A blue gem,Jewelry
-Choker,A neck ornament,Jewelry
-Jhumka,Traditional earrings,Jewelry
-Matha Patti,A forehead ornament,Jewelry
-Brooch,A pin ornament,Jewelry
-Stud,A small earring,Jewelry
-Hoop,A circular earring,Jewelry
-Sun,A star,Nature
-Moon,Earth's satellite,Nature
-Star,A celestial body,Nature
-Sky,The atmosphere,Nature
-Cloud,Water vapor,Nature
-Rain,Precipitation,Nature
-Snow,Frozen precipitation,Nature
-Wind,Moving air,Nature
-Storm,Severe weather,Nature
-River,A water body,Nature
-Sea,A large water body,Nature
-Ocean,A vast water body,Nature
-Lake,A water body,Nature
-Pond,A small water body,Nature
-Mountain,A high landform,Nature
-Hill,A raised landform,Nature
-Valley,A low landform,Nature
-Forest,A wooded area,Nature
-Tree,A woody plant,Nature
-Flower,A plant bloom,Nature
-Grass,A ground cover,Nature
-Leaf,A plant part,Nature
-Sand,Fine particles,Nature
-Rock,A hard mineral,Nature
-Stone,A small rock,Nature
-TV,A viewing device,Electronics
-Radio,An audio device,Electronics
-Computer,A computing device,Electronics
-Laptop,A portable computer,Electronics
-Mobile,A phone device,Electronics
-Tablet,A touch device,Electronics
-Speaker,An audio device,Electronics
-Headphone,An audio device,Electronics
-Mouse,A pointing device,Electronics
-Keyboard,An input device,Electronics
-Printer,An output device,Electronics
-Scanner,An input device,Electronics
-Fan,A cooling device,Electronics
-AC,A cooling device,Electronics
-Heater,A warming device,Electronics
-Fridge,A cooling appliance,Electronics
-Oven,A cooking appliance,Electronics
-Microwave,A cooking appliance,Electronics
-Iron,A pressing appliance,Electronics
-Blender,A mixing appliance,Electronics
-Toaster,A cooking appliance,Electronics
-Juicer,An extracting appliance,Electronics
-Watch,A time device,Electronics
-Clock,A time device,Electronics
-Hammer,A striking tool,Tools
-Nail,A fastening tool,Tools
-Screw,A fastening tool,Tools
-Screwdriver,A turning tool,Tools
-Wrench,A gripping tool,Tools
-Plier,A gripping tool,Tools
-Saw,A cutting tool,Tools
-Drill,A boring tool,Tools
-Axe,A chopping tool,Tools
-Rake,A gathering tool,Tools
-Hoe,A gardening tool,Tools
-Ladder,A climbing tool,Tools
-Tape Measure,A measuring tool,Tools
-Level,A leveling tool,Tools
-Chisel,A carving tool,Tools
-File,A smoothing tool,Tools
-Clamp,A holding tool,Tools
-Vice,A holding tool,Tools
-Cutter,A cutting tool,Tools
-Torch,A lighting tool,Tools
-Brush,A cleaning tool,Tools
-Cotton,A natural fabric,Fabrics
-Silk,A luxurious fabric,Fabrics
-Wool,A warm fabric,Fabrics
-Lawn,A light fabric,Fabrics
-Linen,A natural fabric,Fabrics
-Khaddar,A traditional fabric,Fabrics
-Velvet,A soft fabric,Fabrics
-Chiffon,A sheer fabric,Fabrics
-Georgette,A sheer fabric,Fabrics
-Denim,A sturdy fabric,Fabrics
-Leather,An animal fabric,Fabrics
-Polyester,A synthetic fabric,Fabrics
-Rayon,A synthetic fabric,Fabrics
-Satin,A smooth fabric,Fabrics
-Net,A mesh fabric,Fabrics
-Banarasi,A traditional fabric,Fabrics
-Jamawar,A traditional fabric,Fabrics
-Organza,A sheer fabric,Fabrics
-Pashmina,A fine fabric,Fabrics
-Jute,A natural fiber,Fabrics
-Nylon,A synthetic fabric,Fabrics
-Spandex,A stretchy fabric,Fabrics
-Fleece,A warm fabric,Fabrics
-Corduroy,A ribbed fabric,Fabrics
-Canvas,A sturdy fabric,Fabrics
-Water,A clear beverage,Beverages
-Milk,A dairy beverage,Beverages
-Tea,A hot beverage,Beverages
-Coffee,A hot beverage,Beverages
-Juice,A fruit beverage,Beverages
-Soda,A carbonated beverage,Beverages
-Lassi,A yogurt beverage,Beverages
-Shake,A blended beverage,Beverages
-Smoothie,A blended beverage,Beverages
-Lemonade,A citrus beverage,Beverages
-Squash,A fruit concentrate,Beverages
-Sherbet,A sweet beverage,Beverages
-Rooh Afza,A traditional beverage,Beverages
-Kanji,A fermented beverage,Beverages
-Sattu,A traditional beverage,Beverages
-Buttermilk,A dairy beverage,Beverages
-Green Tea,A healthy beverage,Beverages
-Kashmiri Chai,A traditional tea,Beverages
-Doodh Soda,A milk soda,Beverages
-Cold Drink,A chilled beverage,Beverages
-Energy Drink,A stimulating beverage,Beverages
-Soup,A hot beverage,Beverages
-Broth,A liquid food,Beverages
-Cider,A fruit beverage,Beverages
-Cocoa,A chocolate beverage,Beverages
-Gulab Jamun,A sweet dessert,Desserts
-Barfi,A milk sweet,Desserts
-Jalebi,A fried sweet,Desserts
-Laddu,A round sweet,Desserts
-Halwa,A sweet dish,Desserts
-Kheer,A rice pudding,Desserts
-Custard,A creamy dessert,Desserts
-Cake,A baked dessert,Desserts
-Pastry,A baked dessert,Desserts
-Ice Cream,A frozen dessert,Desserts
-Chocolate,A sweet treat,Desserts
-Cookie,A baked treat,Desserts
-Biscuit,A baked treat,Desserts
-Brownie,A chocolate dessert,Desserts
-Pudding,A creamy dessert,Desserts
-Trifle,A layered dessert,Desserts
-Falooda,A cold dessert,Desserts
-Ras Malai,A milk dessert,Desserts
-Cham Cham,A sweet dessert,Desserts
-Sohan Halwa,A traditional sweet,Desserts
-Patisa,A flaky sweet,Desserts
-Kalakand,A milk sweet,Desserts
-Zarda,A sweet rice,Desserts
-Sheer Khurma,A vermicelli dessert,Desserts
-Sawaiyan,A vermicelli dessert,Desserts
-Mother,A female parent,Family Relations
-Father,A male parent,Family Relations
-Brother,A male sibling,Family Relations
-Sister,A female sibling,Family Relations
-Son,A male child,Family Relations
-Daughter,A female child,Family Relations
-Grandfather,A male grandparent,Family Relations
-Grandmother,A female grandparent,Family Relations
-Uncle,A parent's brother,Family Relations
-Aunt,A parent's sister,Family Relations
-Cousin,A relative,Family Relations
-Nephew,A sibling's son,Family Relations
-Niece,A sibling's daughter,Family Relations
-Husband,A male spouse,Family Relations
-Wife,A female spouse,Family Relations
-Father-in-law,Spouse's father,Family Relations
-Mother-in-law,Spouse's mother,Family Relations
-Brother-in-law,Spouse's brother,Family Relations
-Sister-in-law,Spouse's sister,Family Relations
-Step-mother,Father's wife,Family Relations
-Step-father,Mother's husband,Family Relations
-Grandson,A child's son,Family Relations
-Granddaughter,A child's daughter,Family Relations
-Ancestor,A forebear,Family Relations
-Relative,A family member,Family Relations
-Abu Bakr,First Caliph,Sahaba
-Umar,Second Caliph,Sahaba
-Uthman,Third Caliph,Sahaba
-Ali,Fourth Caliph,Sahaba
-Bilal,Muezzin of the Prophet,Sahaba
-Khalid,Military commander,Sahaba
-Salman,Persian companion,Sahaba
-Abu Huraira,Narrator of Hadith,Sahaba
-Aisha,Wife of the Prophet,Sahaba
+Rawalpindi,"Twin city of the capital, army headquarters",Pakistani Cities
+Faisalabad,"Punjab's textile hub, once Lyallpur",Pakistani Cities
+Multan,City of Saints in southern Punjab,Pakistani Cities
+Peshawar,Capital of Khyber Pakhtunkhwa,Pakistani Cities
+Quetta,Capital of Balochistan,Pakistani Cities
+Sialkot,Punjab city famous for footballs and sports goods,Pakistani Cities
+Gujranwala,Punjab city known as City of Wrestlers,Pakistani Cities
+Hyderabad,Second-largest city of Sindh,Pakistani Cities
+Abbottabad,Hill city home of Pakistan Military Academy,Pakistani Cities
+Murree,Popular hill station near Islamabad,Pakistani Cities
+Sukkur,Sindh city with a famous Indus barrage,Pakistani Cities
+Bahawalpur,"Former princely state city, Noor Mahal",Pakistani Cities
+Sargodha,Punjab city known for citrus (kinnow),Pakistani Cities
+Gujrat,Punjab city famous for fans and pottery,Pakistani Cities
+Larkana,Sindh city near Mohenjo-daro,Pakistani Cities
+Sheikhupura,"Punjab city with Hiran Minar, near Lahore",Pakistani Cities
+Jhelum,"Punjab city of soldiers, near Rohtas Fort",Pakistani Cities
+Mardan,Second-largest city of Khyber Pakhtunkhwa,Pakistani Cities
+Kasur,Punjab city of Baba Bulleh Shah's shrine,Pakistani Cities
+Rahim Yar Khan,Southern Punjab city near the Sindh border,Pakistani Cities
+Sahiwal,Punjab city famous for its cattle breed,Pakistani Cities
+Okara,Punjab potato-growing city near Sahiwal,Pakistani Cities
+Biryani,Spiced layered rice with meat,Traditional Dishes
+Pulao,Rice cooked in meat stock (yakhni),Traditional Dishes
+Nihari,Slow-cooked beef stew eaten at breakfast,Traditional Dishes
+Haleem,"Thick lentil, wheat and meat porridge",Traditional Dishes
+Karahi,Curry cooked in a wok-like pan,Traditional Dishes
+Korma,Rich meat curry with yogurt and nuts,Traditional Dishes
+Sajji,Balochi whole roasted lamb or chicken,Traditional Dishes
+Chapli Kabab,Flat minced-meat patty from Peshawar,Traditional Dishes
+Seekh Kabab,Minced meat moulded onto long skewers,Traditional Dishes
+Paye,Trotters cooked in spicy gravy,Traditional Dishes
+Halwa Puri,"Weekend breakfast: fried bread, sweet semolina, chana",Traditional Dishes
+Saag,Mustard greens dish from Punjab,Traditional Dishes
+Makki Ki Roti,Cornmeal flatbread eaten with saag,Traditional Dishes
+Daal Chawal,Lentils poured over plain rice,Traditional Dishes
+Aloo Gosht,Everyday meat curry with potatoes,Traditional Dishes
+Koftay,Meatballs cooked in curry,Traditional Dishes
+Katakat,Organ meat chopped noisily on a tawa,Traditional Dishes
+Chargha,"Whole spiced chicken, steamed then fried",Traditional Dishes
+Tikka,"Red-spiced marinated chicken pieces, charcoal-grilled",Traditional Dishes
+Malai Boti,"Creamy marinated boneless chicken, grilled",Traditional Dishes
+Reshmi Kabab,Soft silky chicken mince skewer,Traditional Dishes
+Gola Kabab,Round melt-in-mouth minced meat balls,Traditional Dishes
+Bihari Kabab,"Thin spiced beef strips, smoky flavour",Traditional Dishes
+Kunna,Chiniot mutton stew cooked in clay pot,Traditional Dishes
+Bong Paye,Shin-bone and trotter stew from Lahore,Traditional Dishes
+Salt,White seasoning in every dish (namak),Spices
+Pepper,"Kali mirch, ground black seeds for heat",Spices
+Turmeric,"Yellow powder, haldi",Spices
+Cumin,"Small seeds tempered in oil, zeera",Spices
+Coriander,"Dhania, seeds or fresh green leaves",Spices
+Cardamom,Green pods (elaichi) used in chai,Spices
+Cinnamon,"Sweet bark, daar cheeni",Spices
+Clove,"Small nail-shaped bud, laung",Spices
+Nutmeg,"Hard seed grated into desserts, jaifal",Spices
+Saffron,"Costly red threads, zafran",Spices
+Fennel,Saunf; seeds chewed after meals,Spices
+Fenugreek,"Bitter seeds and leaves, methi",Spices
+Mustard Seeds,Tiny rai used in tarka,Spices
+Poppy Seeds,"Khashkhash, thickens korma and sweets",Spices
+Sesame,Seeds on naan and in til laddoo,Spices
+Bay Leaf,Tez patta in pulao,Spices
+Black Salt,"Kala namak, smells of eggs",Spices
+Chaat Masala,Tangy mix sprinkled on fruit and snacks,Spices
+Garam Masala,"Warming ground spice mix, added at the end",Spices
+Tamarind,"Sour brown pods, imli",Spices
+Mint,"Cooling herb, podina, in chutney",Spices
+Basil,"Fragrant herb, niazbo; its seeds go in falooda",Spices
+Mango,"King of fruits, summer favourite",Fruits
+Apple,"Crunchy red fruit from Quetta and Swat, seb",Fruits
+Banana,"Long yellow fruit you peel, kela",Fruits
+Orange,"Round juicy citrus, malta or sangtara",Fruits
+Grapes,"Bunches of small vine fruit, angoor",Fruits
+Pomegranate,"Fruit full of red juicy seeds, anaar",Fruits
+Guava,"Green fruit eaten with salt, amrood",Fruits
+Watermelon,"Big green fruit, red inside, tarbooz",Fruits
+Melon,"Pale orange summer fruit, kharbooza",Fruits
+Apricot,"Small orange fruit from Hunza, khubani",Fruits
+Peach,"Fuzzy-skinned stone fruit, aarhu",Fruits
+Plum,"Purple stone fruit, aloo bukhara",Fruits
+Pear,"Bell-shaped fruit, nashpati",Fruits
+Strawberry,Red fruit with seeds on outside,Fruits
+Cherry,"Small red stalked fruit, gilas",Fruits
+Lychee,White juicy fruit in a rough red shell,Fruits
+Papaya,"Orange fruit with black seeds, papita",Fruits
+Pineapple,Spiky fruit with a leafy crown,Fruits
+Coconut,Hard hairy shell with water inside,Fruits
+Date,"Fruit to break the fast, khajoor",Fruits
+Fig,"Fruit named in a Quran surah, anjeer",Fruits
+Mulberry,"Small berry from a tree, shehtoot",Fruits
+Kinnow,Sargodha's famous winter citrus,Fruits
+Falsa,"Tiny purple summer berry, made into sherbet",Fruits
+Jamun,Purple fruit that stains your tongue,Fruits
+Potato,"Starchy tuber, aloo",Vegetables
+Onion,"Layered bulb that makes you cry, pyaz",Vegetables
+Tomato,"Red base of most curries, tamatar",Vegetables
+Garlic,"Pungent white cloves, lehsan",Vegetables
+Spinach,"Leafy green, palak",Vegetables
+Cauliflower,"White florets, gobhi",Vegetables
+Cabbage,"Round leafy head, band gobhi",Vegetables
+Carrot,"Orange root used in halwa, gajar",Vegetables
+Radish,"White root eaten in winter, mooli",Vegetables
+Turnip,"Round white-purple root, shaljam",Vegetables
+Peas,Green pods shelled for matar pulao,Vegetables
+Okra,"Slimy green pods, bhindi",Vegetables
+Eggplant,"Purple vegetable, baingan / brinjal",Vegetables
+Cucumber,"Cool green salad vegetable, kheera",Vegetables
+Zucchini,"Long green summer squash, courgette",Vegetables
+Pumpkin,"Big orange squash, kaddu",Vegetables
+Bitter Gourd,Karela; bumpy green sabzi most kids hate,Vegetables
+Bottle Gourd,"Lauki, long and pale green",Vegetables
+Capsicum,"Bell pepper, Shimla mirch",Vegetables
+Chili,Hot green or red mirch,Vegetables
+Lemon,"Sour yellow citrus, nimbu",Fruits
+Beetroot,"Deep red root, chukandar",Vegetables
+Shalwar,Loose baggy legwear of a Pakistani suit,Clothing
+Kameez,"Long tunic, top half of a Pakistani suit",Clothing
+Kurta,Loose tunic often worn with pajama on Jummah,Clothing
+Dupatta,Long scarf draped over head or shoulders,Clothing
+Sari,Long draped cloth worn by women,Clothing
+Lehnga,Heavy flared bridal skirt,Clothing
+Sherwani,Long formal coat worn by the groom,Clothing
+Waistcoat,"Sleeveless formal layer for weddings, waskat",Clothing
+Turban,"Long cloth wrapped around the head, pagri",Clothing
+Scarf,Cloth wrapped around the neck in winter,Clothing
+Shawl,"Large warm wrap, often wool",Clothing
+Ajrak,"Sindhi block-printed cloth, red and blue",Clothing
+Topi,Cap worn for namaz,Clothing
+Vest,"Sleeveless undershirt, baniyan",Clothing
+Jacket,Short outer layer with zip or buttons,Clothing
+Coat,Long heavy outer layer for winter,Clothing
+Sweater,"Knitted woollen top, jersey",Clothing
+Socks,"Worn on feet inside shoes, jurab",Clothing
+Gloves,Worn on hands in cold weather,Clothing
+Tie,Knotted strip worn at the neck with a suit,Clothing
+Belt,Strap with buckle around the waist,Clothing
+Trousers,Full-length formal pants worn to the office,Clothing
+Jeans,Blue denim pants,Clothing
+Shirt,Buttoned top with collar and sleeves,Clothing
+Frock,"Girl's dress, often for Eid",Clothing
+Chair,Seat with four legs and a back,Furniture
+Table,Flat top on legs for eating or working,Furniture
+Sofa,Cushioned seat for several people,Furniture
+Bed,"Furniture you sleep on, palang",Furniture
+Wardrobe,Tall closet with a rail for hanging clothes,Furniture
+Cabinet,Wall-mounted storage with doors in the kitchen,Furniture
+Desk,"Study or office furniture, often with drawers",Furniture
+Stool,Backless seat without arms,Furniture
+Bench,"Long seat in a park, mosque courtyard or classroom",Furniture
+Bookshelf,Rack where you line up your kitabein,Furniture
+Dressing Table,"Sit here to comb your hair; has drawers, singhar mez",Furniture
+Mirror,"Shows your reflection, aaina",Furniture
+Lamp,Bedside light with a shade,Furniture
+Carpet,Thick woven floor covering,Furniture
+Curtain,Cloth hung over a window,Furniture
+Mattress,"Thick padded layer you sleep on, gadda",Furniture
+Pillow,Soft rest for your head,Furniture
+Cushion,Soft stuffed square for leaning on,Furniture
+Blanket,Warm covering for cold nights,Furniture
+Sheet,"Thin washable cloth covering the bedding, chadar",Furniture
+Cot,"Narrow portable sleeping frame, folds for travel",Furniture
+Cradle,"Swinging baby sleeper, palna",Furniture
+Recliner,Armchair that leans back,Furniture
+Spoon,Utensil for eating soup or rice,Kitchen Items
+Fork,Pronged utensil for eating,Kitchen Items
+Knife,"Sharp blade for cutting, chhuri",Kitchen Items
+Plate,Flat dish you eat from,Kitchen Items
+Bowl,"Deep, round dish for soup",Kitchen Items
+Glass,"Clear tumbler for water or juice, gilaas",Kitchen Items
+Cup,"Small vessel with a handle, for chai",Kitchen Items
+Mug,Big handled container for hot coffee or tea,Kitchen Items
+Jug,Large pitcher for pouring water,Kitchen Items
+Teapot,Spouted chai server with a lid,Kitchen Items
+Pan,Shallow long-handled vessel for frying eggs,Kitchen Items
+Pot,"Deep vessel for cooking salan, degchi",Kitchen Items
+Cooker,"Sealed steamer with a whistling vent, cooks fast",Kitchen Items
+Tawa,Flat iron pan for roti,Kitchen Items
+Rolling Pin,Belan; flattens dough,Kitchen Items
+Grater,Shreds carrots and cheese,Kitchen Items
+Peeler,Removes skin from potatoes,Kitchen Items
+Strainer,"Sieve that catches tea leaves, chhalni",Kitchen Items
+Tongs,Chimta; picks up hot roti or coals,Kitchen Items
+Ladle,"Deep scoop for serving salan, karchi",Kitchen Items
+Tray,Flat board for carrying cups,Kitchen Items
+Bottle,Narrow-necked container for water,Kitchen Items
+Jar,Glass container for achar,Kitchen Items
+Container,Box for storing leftovers,Kitchen Items
+Lion,King of the jungle,Animals
+Tiger,Big orange cat with stripes,Animals
+Elephant,Largest land animal with a trunk,Animals
+Horse,Galloping animal that pulls a tonga,Animals
+Dog,Barking guard animal,Animals
+Cat,Meowing house pet,Animals
+Cow,Gives milk; says moo,Animals
+Buffalo,Black milk animal; bhains,Animals
+Goat,Bakra; common Eid sacrifice,Animals
+Sheep,"Bheyr; woolly animal, dumba for Eid",Animals
+Camel,Oont; ship of the desert,Animals
+Donkey,Gadha; stubborn animal that carries loads,Animals
+Monkey,Bandar; banana-eating tree climber,Animals
+Bear,Bhalu; big furry animal that hibernates,Animals
+Deer,Hiran; graceful animal with antlers,Animals
+Rabbit,Khargosh; long-eared hopping animal,Animals
+Fox,Lomri; cunning wild animal with bushy tail,Animals
+Wolf,Bheriya; wild animal that howls in packs,Animals
+Snake,Saanp; legless reptile that slithers,Animals
+Crocodile,Magarmach; huge reptile with strong jaws,Animals
+Turtle,Kachhua; slow reptile with a shell,Animals
+Frog,Mendak; croaking amphibian that jumps,Animals
+Mouse,Choha; small rodent that cats chase,Animals
+Squirrel,Gilehri; bushy-tailed tree climber,Animals
+Eagle,Uqaab; large bird of prey,Birds
+Sparrow,Chiriya; small brown chirping bird,Birds
+Pigeon,Kabootar; kept and flown from rooftops,Birds
+Parrot,Tota; green bird that can talk,Birds
+Crow,Kawwa; black bird whose caw means guests coming,Birds
+Peacock,Mor; bird with colourful fanned tail,Birds
+Hen,Murghi; female bird that lays eggs,Birds
+Rooster,Murga; male bird that crows at dawn,Birds
+Duck,Batakh; quacking water bird,Birds
+Swan,White long-necked water bird,Birds
+Owl,Ullu; night bird that hoots,Birds
+Hawk,Baaz; sharp-eyed hunting bird,Birds
+Kite,Cheel; scavenger bird circling over cities,Birds
+Ostrich,Largest bird; cannot fly,Birds
+Penguin,Black-and-white bird of the ice,Birds
+Flamingo,Pink bird standing on one leg,Birds
+Woodpecker,Bird that drills tree trunks,Birds
+Kingfisher,Bright blue bird that dives for fish,Birds
+Dove,"White bird, symbol of peace",Birds
+Myna,Brown mimic bird; yellow beak and eye-patch,Birds
+Chakor,National bird of Pakistan,Birds
+Cricket,Sport of Pakistan's 1992 World Cup win,Sports
+Hockey,National sport of Pakistan,Sports
+Football,Kicking a ball into a goal,Sports
+Tennis,Racket sport on grass or clay courts,Sports
+Squash,Racket sport against a wall; Jahangir Khan,Sports
+Badminton,Racket sport with a shuttlecock,Sports
+Boxing,Fighting with gloves in a ring,Sports
+Wrestling,Grappling sport; kushti,Sports
+Kabaddi,"Village tag sport, holding breath",Sports
+Polo,Horseback mallet sport; Shandur festival,Sports
+Golf,Hitting a small ball into holes,Sports
+Swimming,Moving through water in a pool,Sports
+Running,Racing on foot,Sports
+Volleyball,Hitting a ball over a high net,Sports
+Basketball,Throwing a ball through a hoop,Sports
+Snooker,Cue sport with red and coloured balls,Sports
+Table Tennis,Ping pong; paddles and a tiny white ball indoors,Sports
+Archery,Bow and arrow sport,Sports
+Shooting,Aiming a rifle at a target,Sports
+Skiing,"Sliding down snowy slopes, e.g. Malam Jabba",Sports
+Skating,Gliding on ice or wheels,Sports
+Karate,Japanese martial art of strikes,Sports
+Judo,Japanese martial art of throws,Sports
+Gymnastics,"Flips, beams and balance routines",Sports
+Badshahi Mosque,"Aurangzeb's grand red masjid, Lahore",Historical Places
+Minar-e-Pakistan,"Tower in Lahore, 1940 Resolution site",Historical Places
+Faisal Mosque,Tent-shaped masjid below Margalla Hills,Historical Places
+Lahore Fort,Mughal citadel by Badshahi Masjid,Historical Places
+Shalimar Gardens,"Shah Jahan's terraced Mughal bagh, Lahore",Historical Places
+Rohtas Fort,Sher Shah Suri's stronghold near Jhelum,Historical Places
+Mohenjo-daro,Indus Valley ruins in Sindh,Historical Places
+Harappa,Indus Valley ruins near Sahiwal,Historical Places
+Taxila,Ancient Gandhara city near Islamabad,Historical Places
+Hiran Minar,"Jahangir's tower for his pet antelope, Sheikhupura",Historical Places
+Katas Raj,"Ancient Hindu temples around a pond, Chakwal",Historical Places
+Derawar Fort,Huge bastioned stronghold in Cholistan Desert,Historical Places
+Ranikot Fort,Great Wall of Sindh,Historical Places
+Baltit Fort,Hunza Mirs' old castle above Karimabad,Historical Places
+Noor Mahal,Nawab's white palace in Bahawalpur,Historical Places
+Wazir Khan Mosque,"Tiled Mughal masjid near Delhi Gate, Lahore",Historical Places
+Tomb of Jahangir,Mughal emperor's mausoleum in Shahdara,Historical Places
+Mazar-e-Quaid,Jinnah's white marble mausoleum in Karachi,Historical Places
+Ziarat Residency,"Balochistan lodge of Quaid's final summer, 1948",Historical Places
+Khyber Pass,Mountain route linking Pakistan and Afghanistan,Historical Places
+Frere Hall,"Colonial-era building with library, Karachi",Historical Places
+Mohatta Palace,"Pink stone mansion museum in Clifton, Karachi",Historical Places
+Doctor,Treats patients and prescribes medicine,Occupations
+Teacher,Ustad; gives lessons and checks homework,Occupations
+Pilot,Flies aeroplanes,Occupations
+Soldier,Fauji; serves in the army,Occupations
+Police,Enforces law; catches thieves,Occupations
+Lawyer,Argues cases in court,Occupations
+Judge,Sits on the bench and gives the verdict,Occupations
+Chef,Professional cook in a restaurant,Occupations
+Farmer,Kisaan; grows crops in fields,Occupations
+Driver,Paid to steer the family car or a bus,Occupations
+Tailor,Stitches clothes; darzi,Occupations
+Barber,Cuts hair and shaves beards; nai,Occupations
+Carpenter,Barhai/tarkhan; makes furniture from wood,Occupations
+Plumber,Fixes pipes and taps,Occupations
+Electrician,"Fixes wiring, switches and fans",Occupations
+Mechanic,Repairs car and bike engines,Occupations
+Painter,Paints walls and houses,Occupations
+Writer,"Pens novels, columns and poems",Occupations
+Artist,Creates paintings and drawings,Occupations
+Banker,Handles deposits and loans,Occupations
+Accountant,Keeps the books and files taxes,Occupations
+Scientist,Does experiments in a lab,Occupations
+Car,Four-wheeled family vehicle,Transport
+Bus,Large public passenger vehicle,Transport
+Truck,Brightly painted goods carrier on highways,Transport
+Bike,"Motorcycle, like the Honda CD 70",Transport
+Cycle,Pedal-powered two-wheeler,Transport
+Rickshaw,Three-wheeled auto for hire,Transport
+Chingchi,Motorcycle rickshaw with many seats,Transport
+Train,Runs on rails between stations,Transport
+Airplane,Flies passengers between airports,Transport
+Boat,Small vessel on a river or lake,Transport
+Ship,Large ocean-going vessel,Transport
+Van,Boxy vehicle for passengers or goods,Transport
+Taxi,Car for hire with a driver,Transport
+Scooter,Small two-wheeler with a footboard,Transport
+Tractor,Farm vehicle that pulls ploughs,Transport
+Trolley,Wheeled cart for luggage or shopping,Transport
+Ambulance,Edhi or 1122 van rushing patients to hospital,Transport
+Fire Truck,Emergency vehicle with water hoses,Transport
+Police Car,Patrol vehicle with a siren,Transport
+Jeep,Rugged off-road vehicle,Transport
+Helicopter,Aircraft with spinning rotor blades,Transport
+Rocket,Launches into space,Transport
+Metro Bus,Rapid transit on dedicated lanes,Transport
+Orange Line,"Pakistan's first metro train, in Lahore",Transport
+Tonga,Horse-drawn carriage,Transport
+Pen,Writes in ink,Stationery
+Pencil,"Writes in graphite, can be rubbed out",Stationery
+Eraser,Rubs out pencil marks,Stationery
+Sharpener,Puts a point on a pencil,Stationery
+Ruler,"Draws straight lines, measures length",Stationery
+Notebook,Bound pages for class work,Stationery
+Paper,Thin sheet you write on,Stationery
+Glue,Sticks things together,Stationery
+Marker,Thick-tipped pen for whiteboards,Stationery
+Highlighter,Bright pen to mark text,Stationery
+Stapler,Joins papers with metal staples,Stationery
+Pin,Sharp metal fastener for notice boards or hijabs,Stationery
+Clip,Holds papers together without holes,Stationery
+Tape,Sticky strip on a roll,Stationery
+Calculator,Device for doing sums,Stationery
+Compass,Geometry-box tool for drawing circles,Stationery
+Protractor,Geometry-box tool for measuring angles,Stationery
+Folder,Cover for keeping papers together,Stationery
+Envelope,Lifafa; holds letters or Eidi money,Stationery
+Diary,Daily book for personal notes,Stationery
+Chart,Large sheet for school displays,Stationery
+Card,Stiff folded paper for Eid greetings,Stationery
+Ink,Fluid that fills a fountain pen,Stationery
+Red,Colour of blood and chillies,Colors
+Blue,Colour of a clear sky,Colors
+Green,Colour of Pakistan's flag and leaves,Colors
+Yellow,Colour of bananas and the sun,Colors
+Purple,Colour of baingan and jamun,Colors
+Pink,Shade of Rooh Afza milk,Colors
+Black,Colour of a moonless night,Colors
+White,Colour of snow and milk,Colors
+Grey,Colour of ash and rain clouds,Colors
+Brown,Colour of soil and wood,Colors
+Maroon,Dark reddish-brown colour,Colors
+Turquoise,Firoza; blue-green gemstone colour,Colors
+Beige,Pale sandy brown,Colors
+Cream,"Pale yellowish-white, like malai",Colors
+Indigo,Deep blue between blue and violet,Colors
+Magenta,Vivid shade of bougainvillea flowers,Colors
+Cyan,Printer-ink blue; the C in CMYK,Colors
+Olive,"Dull yellow-green, like zaitoon",Colors
+Navy,Dark colour of sailor uniforms and school blazers,Colors
+Head,Top part of the body,Body Parts
+Eye,Organ used for seeing,Body Parts
+Ear,Organ you listen with,Body Parts
+Nose,Organ used for smelling,Body Parts
+Mouth,Opening used for eating and speaking,Body Parts
+Hand,You wave and shake it in greeting,Body Parts
+Foot,Part you stand on,Body Parts
+Leg,Limb used for walking,Body Parts
+Arm,Limb from shoulder to wrist,Body Parts
+Finger,Used to point; ten in total,Body Parts
+Thumb,"Angootha; short, thick first digit",Body Parts
+Knee,Ghutna; joint in the middle of the leg,Body Parts
+Elbow,Arm joint you rest on a desk,Body Parts
+Shoulder,Joint where a bag strap rests,Body Parts
+Neck,Connects head to body,Body Parts
+Hair,Grows from the scalp; combed daily,Body Parts
+Tooth,Used for chewing food,Body Parts
+Tongue,Used for tasting food,Body Parts
+Lip,Soft edge of the mouth,Body Parts
+Chin,Bottom point of the face,Body Parts
+Cheek,Gaal; the part aunties love to pinch,Body Parts
+Forehead,Face part above the eyebrows,Body Parts
+Stomach,Pait; growls when you are hungry,Body Parts
+Back,Rear side of the torso,Body Parts
+Chest,"Front of the torso, holds the heart",Body Parts
+Ring,Band worn on a finger,Jewelry
+Necklace,Chain or haar worn at the throat,Jewelry
+Bangle,Churi; glass or gold wrist circle,Jewelry
+Earring,Worn on the earlobe,Jewelry
+Nose Pin,Tiny jewel worn beside a nostril,Jewelry
+Anklet,"Payal worn around the ankle, often with bells",Jewelry
+Bracelet,Band or links worn around the wrist,Jewelry
+Chain,Thin metal links worn on the neck,Jewelry
+Locket,Pendant that opens to hold a photo,Jewelry
+Tiara,Small jewelled band worn by princesses,Jewelry
+Crown,Worn on a king's head,Jewelry
+Diamond,"Hardest, sparkling precious stone",Jewelry
+Gold,Yellow precious metal for jewellery,Jewelry
+Silver,"White precious metal, cheaper than gold",Jewelry
+Pearl,Gem formed inside an oyster,Jewelry
+Ruby,Precious red gemstone,Jewelry
+Emerald,Precious green gemstone,Jewelry
+Sapphire,Precious blue gemstone,Jewelry
+Choker,Necklace worn tight around the neck,Jewelry
+Jhumka,Bell-shaped dangling earrings,Jewelry
+Matha Patti,Bridal forehead chain with pendant,Jewelry
+Brooch,Decorative pin fixed on clothes or a dupatta,Jewelry
+Stud,Small earring that sits on the lobe,Jewelry
+Sun,Star that gives us daylight,Nature
+Moon,"Shines at night, marks Islamic months",Nature
+Star,Twinkles in the night sky,Nature
+Sky,Blue above us in the daytime,Nature
+Cloud,"White and fluffy, floats in the sky",Nature
+Rain,Water falling from clouds,Nature
+Snow,White flakes falling on Murree in winter,Nature
+Wind,Moving air you can feel,Nature
+Storm,"Heavy wind, rain and thunder",Nature
+River,Flowing water like the Indus,Nature
+Sea,Salty water you see from Clifton beach,Nature
+Ocean,"Vast salt water, like the Pacific",Nature
+Lake,Still water surrounded by land,Nature
+Pond,Small still water in a village,Nature
+Mountain,Very high land like K2,Nature
+Hill,"Small raised land, smaller than a mountain",Nature
+Valley,Low land between mountains,Nature
+Forest,Large area full of trees,Nature
+Tree,Tall plant with a trunk and branches,Nature
+Flower,"Colourful, fragrant bloom on a plant",Nature
+Grass,Green blades covering lawns and fields,Nature
+Leaf,"Green, flat part growing on branches",Nature
+Sand,Tiny grains found in deserts and beaches,Nature
+Rock,Hard lump of stone,Nature
+TV,Screen at home for watching channels,Electronics
+Radio,Device for listening to broadcast stations,Electronics
+Computer,Desktop machine with monitor and CPU,Electronics
+Laptop,Portable computer that folds open,Electronics
+Mobile,Handheld phone carried everywhere,Electronics
+Tablet,"Flat touchscreen device, bigger than a phone",Electronics
+Speaker,Device that makes sound louder,Electronics
+Headphones,Worn over ears for private listening,Electronics
+Mouse,Computer pointer you click and slide,Electronics
+Keyboard,Rows of keys for typing,Electronics
+Printer,Turns computer files into paper copies,Electronics
+Scanner,Copies paper documents into a computer,Electronics
+Fan,Spinning blades that move air,Electronics
+AC,Cools a room in summer heat,Electronics
+Heater,Warms a room in winter,Electronics
+Fridge,Keeps food cold and fresh,Electronics
+Oven,Enclosed appliance for baking and roasting,Electronics
+Microwave,"Reheats leftovers in minutes, then beeps",Electronics
+Iron,Hot press that smooths creased clothes,Electronics
+Blender,Whirls fruit and milk into shakes,Electronics
+Toaster,Browns bread slices,Electronics
+Juicer,Machine that squeezes fresh oranges and anaar,Electronics
+Watch,Tells time on your wrist,Electronics
+Clock,Tells time on the wall,Electronics
+Hammer,Tool for hitting nails,Tools
+Nail,Thin metal pin hammered into wood,Tools
+Screw,Threaded fastener turned into wood,Tools
+Screwdriver,Twisting tool with a flat or plus tip,Tools
+Wrench,Also called a spanner; tightens nuts and bolts,Tools
+Pliers,Hand tool for gripping and bending wire,Tools
+Saw,Toothed blade for cutting wood,Tools
+Drill,Power tool that makes holes,Tools
+Axe,Tool for chopping wood,Tools
+Rake,Long-handled tool for gathering leaves,Tools
+Hoe,Garden tool for digging and weeding,Tools
+Ladder,Steps for climbing up high,Tools
+Tape Measure,Roll-out metal strip marked in inches,Tools
+Level,Bubble tool that checks a surface is flat,Tools
+Chisel,Sharp-edged tool for carving wood,Tools
+File,Rough metal tool for smoothing edges,Tools
+Clamp,Tool that holds pieces tightly together,Tools
+Cutter,Sharp blade for cutting paper or boxes,Tools
+Torch,Handheld light for the dark,Tools
+Brush,"Bristled tool for painting, scrubbing or tidying hair",Tools
+Cotton,Breathable plant fibre for summer clothes,Fabrics
+Silk,"Shiny, smooth fabric spun from cocoons",Fabrics
+Wool,Warm fibre from sheep,Fabrics
+Lawn,"Light, printed summer fabric for suits",Fabrics
+Linen,Crisp fabric made from flax,Fabrics
+Khaddar,"Thick handwoven cotton, worn in winter",Fabrics
+Velvet,"Soft, plush fabric with a dense pile",Fabrics
+Chiffon,"Light, see-through fabric for dupattas",Fabrics
+Georgette,"Sheer, crinkly crepe fabric",Fabrics
+Denim,Blue cotton fabric used for jeans,Fabrics
+Leather,Material made from animal hide,Fabrics
+Polyester,Common wrinkle-free synthetic fabric,Fabrics
+Rayon,Silky fabric made from wood pulp,Fabrics
+Satin,"Glossy, smooth fabric with shiny face",Fabrics
+Net,Open mesh fabric used for dupattas,Fabrics
+Banarasi,Rich silk brocade from Varanasi,Fabrics
+Jamawar,"Woven paisley fabric, Kashmiri origin",Fabrics
+Organza,"Crisp, sheer fabric for formal wear",Fabrics
+Pashmina,Fine Kashmiri goat wool shawl,Fabrics
+Jute,Coarse fibre used for sacks,Fabrics
+Nylon,Strong synthetic used for ropes and socks,Fabrics
+Spandex,Very stretchy fabric for sportswear,Fabrics
+Fleece,"Soft, fuzzy warm fabric for jackets",Fabrics
+Corduroy,Fabric with raised ridged lines,Fabrics
+Canvas,Heavy cloth for tents and bags,Fabrics
+Water,Clear liquid essential for life,Beverages
+Milk,White drink from cows and buffaloes,Beverages
+Tea,"Pakistan's favourite hot drink, with milk and sugar",Beverages
+Coffee,Hot drink brewed from roasted beans,Beverages
+Juice,Liquid squeezed from fruit,Beverages
+Lassi,"Yogurt drink, sweet or salty",Beverages
+Shake,"Thick, cold milk drink with ice cream",Beverages
+Smoothie,Thick blend of fruit and yogurt,Beverages
+Lemonade,Nimbu pani: sweetened citrus water,Beverages
+Squash Drink,Fruit concentrate diluted with water,Beverages
+Sherbet,Sweet chilled drink served at iftar,Beverages
+Rooh Afza,Famous red rose syrup drink,Beverages
+Kanji,Fermented black carrot drink,Beverages
+Sattu,Roasted gram flour drink,Beverages
+Buttermilk,Chhach: thin liquid left after churning,Beverages
+Green Tea,"Light unfermented brew, drunk after heavy meals",Beverages
+Kashmiri Chai,"Pink brew with nuts, a winter favourite",Beverages
+Doodh Soda,Dairy mixed with fizzy lemon-lime drink,Beverages
+Cold Drink,Fizzy bottled soft beverage,Beverages
+Energy Drink,Caffeinated can for staying awake,Beverages
+Soup,"Hot liquid dish, like winter chicken corn",Beverages
+Cocoa,Brown powder stirred into hot milk,Beverages
+Gulab Jamun,Fried milk balls in sugar syrup,Desserts
+Barfi,Dense milk fudge cut in squares,Desserts
+Jalebi,"Orange syrupy spirals, fried crisp",Desserts
+Laddu,"Round ball sweet, often motichoor",Desserts
+Halwa,"Sweet of semolina, carrot or flour",Desserts
+Kheer,Rice cooked slowly in sweet milk,Desserts
+Custard,Yellow creamy dessert made with powder,Desserts
+Cake,"Spongy baked treat, often iced",Desserts
+Pastry,"Small flaky, cream-filled bakery treat",Desserts
+Ice Cream,Frozen sweet scooped into cones,Desserts
+Chocolate,Brown sweet bar that melts in the heat,Desserts
+Cookie,"Soft, chewy round baked treat, dotted with chips",Desserts
+Biscuit,Crisp baked snack dipped in chai,Desserts
+Brownie,"Dense, fudgy chocolate square",Desserts
+Pudding,"Wobbly set dessert, caramel or chocolate",Desserts
+Trifle,"Layers of cake, custard, fruit and jelly",Desserts
+Falooda,"Rose milk with vermicelli, basil seeds",Desserts
+Ras Malai,Soft cheese patties in sweet milk,Desserts
+Cham Cham,"Oval, spongy Bengali milk sweet",Desserts
+Sohan Halwa,"Hard, nutty sweet famous from Multan",Desserts
+Patisa,"Flaky gram-flour sweet, like soan papdi",Desserts
+Kalakand,"Moist, grainy sweet of curdled milk",Desserts
+Zarda,Sweet yellow rice with nuts,Desserts
+Sheer Khurma,"Eid dessert of milk, vermicelli and dates",Desserts
+Sawaiyan,"Thin roasted vermicelli, cooked sweet for Eid",Desserts
+Mother,Ammi: a female parent,Family Relations
+Father,Abbu: a male parent,Family Relations
+Brother,Bhai: a male sibling,Family Relations
+Sister,Behen: a female sibling,Family Relations
+Son,Beta: a male child,Family Relations
+Daughter,Beti: a female child,Family Relations
+Grandfather,Dada or Nana: your parent's dad,Family Relations
+Grandmother,Dadi or Nani: your parent's mum,Family Relations
+Uncle,Chacha or Mamu: parent's brother,Family Relations
+Aunt,Khala or Phuppo: parent's sister,Family Relations
+Cousin,Child of your aunt or uncle,Family Relations
+Nephew,Bhatija or Bhanja: a sibling's son,Family Relations
+Niece,Bhatiji or Bhanji: a sibling's daughter,Family Relations
+Husband,Shohar or Miyan: a male spouse,Family Relations
+Wife,Biwi or Begum: a female spouse,Family Relations
+Father-in-law,Sasur: your spouse's dad,Family Relations
+Mother-in-law,Saas: your spouse's mum,Family Relations
+Brother-in-law,"Devar, saala: spouse's male sibling or sister's husband",Family Relations
+Sister-in-law,"Bhabhi, nand, saali: spouse's sister or brother's wife",Family Relations
+Step-mother,"Sauteli maa: dad's wife, not your biological parent",Family Relations
+Step-father,"Sautela baap: mum's husband, not your biological parent",Family Relations
+Grandson,Pota or Nawasa: your child's son,Family Relations
+Granddaughter,Poti or Nawasi: your child's daughter,Family Relations
+Ancestor,Forefather from generations ago,Family Relations
+Relative,Rishtedaar: any member of your extended family,Family Relations
+Abu Bakr,First Caliph of Islam,Sahaba
+Umar,"Second Caliph, known as al-Farooq",Sahaba
+Uthman,"Third Caliph, Zun-Noorain (owner of two lights)",Sahaba
+Ali,"Fourth Caliph, cousin and son-in-law of the Prophet",Sahaba
+Bilal,First muezzin of Islam,Sahaba
+Khalid ibn al-Walid,"Sword of Allah, undefeated commander",Sahaba
+Salman al-Farsi,Persian companion who suggested the trench,Sahaba
+Abu Huraira,Companion who narrated the most Hadith,Sahaba
+Aisha,"Wife of the Prophet, daughter of Abu Bakr",Sahaba
 Khadija,First wife of the Prophet,Sahaba
-Fatima,Daughter of the Prophet,Sahaba
-Hassan,Grandson of the Prophet,Sahaba
-Hussain,Grandson of the Prophet,Sahaba
-Zaid,Adopted son of the Prophet,Sahaba
-Talha,Companion of the Prophet,Sahaba
-Zubair,Companion of the Prophet,Sahaba
-Saad,Companion of the Prophet,Sahaba
-Abdur Rahman,Companion of the Prophet,Sahaba
-Anas,Young companion,Sahaba
-Abdullah,Son of Umar,Sahaba
-Muadh,Scholar companion,Sahaba
-Usamah,Young commander,Sahaba
-Ammar,Early Muslim,Sahaba
-Suhaib,Roman companion,Sahaba
-Abu Ubaidah,Trustworthy companion,Sahaba
-Hamza,Uncle of the Prophet,Sahaba
-Abbas,Uncle of the Prophet,Sahaba
-Jafar,Cousin of the Prophet,Sahaba
-Adam,First Prophet,Prophets
-Noah,Prophet of the Ark,Prophets
-Abraham,Father of Prophets,Prophets
-Ishmael,Son of Abraham,Prophets
-Isaac,Son of Abraham,Prophets
-Jacob,Son of Isaac,Prophets
-Joseph,Prophet in Egypt,Prophets
-Moses,Prophet of the Torah,Prophets
-Aaron,Brother of Moses,Prophets
-David,Prophet King,Prophets
-Solomon,Wise Prophet King,Prophets
-Job,Patient Prophet,Prophets
-Jonah,Prophet of the Whale,Prophets
-Elijah,Prophet of Israel,Prophets
-Elisha,Prophet of Israel,Prophets
-Zachariah,Father of John,Prophets
-John,Prophet and cousin,Prophets
-Jesus,Prophet and Messiah,Prophets
-Muhammad,Final Prophet,Prophets
-Lot,Prophet to his people,Prophets
-Shuaib,Prophet of Midian,Prophets
-Hud,Prophet to Ad,Prophets
-Saleh,Prophet to Thamud,Prophets
-Idris,Early Prophet,Prophets
-Dhul-Kifl,Righteous Prophet,Prophets
-Yunus,Another name for Jonah,Prophets
-Allah,The One God,Islamic Terms
-Islam,The religion,Islamic Terms
-Muslim,A believer,Islamic Terms
-Quran,Holy Book,Islamic Terms
-Hadith,Prophetic sayings,Islamic Terms
-Sunnah,Prophetic tradition,Islamic Terms
-Salah,Prayer,Islamic Terms
-Zakat,Charity,Islamic Terms
-Sawm,Fasting,Islamic Terms
-Hajj,Pilgrimage,Islamic Terms
+Fatima,"Daughter of the Prophet, wife of Ali",Sahaba
+Hassan,Elder grandson of the Prophet,Sahaba
+Hussain,"Younger grandson of the Prophet, martyred at Karbala",Sahaba
+Zaid ibn Harithah,Freed slave raised by the Prophet; named in Quran,Sahaba
+Talha,Shielded the Prophet at Uhud; promised Paradise,Sahaba
+Zubair,"Son of Safiyya, called the Prophet's hawari",Sahaba
+Saad ibn Abi Waqqas,"Archer, victor at Qadisiyyah",Sahaba
+Abdur Rahman ibn Awf,"Wealthy merchant, promised Paradise",Sahaba
+Anas ibn Malik,Served the Prophet for ten years,Sahaba
+Abdullah ibn Masud,Companion famed for reciting the Quran,Sahaba
+Muadh ibn Jabal,Scholar companion sent to Yemen,Sahaba
+Usamah ibn Zaid,"Young commander, son of Zaid",Sahaba
+Ammar,Son of Yasir and Sumayyah,Sahaba
+Suhaib,Companion nicknamed 'the Roman',Sahaba
+Abu Ubaidah,Trustworthy one (Amin) of the Ummah,Sahaba
+Hamza,"Uncle of the Prophet, Lion of Allah",Sahaba
+Abbas ibn Abdul Muttalib,"Uncle of the Prophet, gave pilgrims water",Sahaba
+Jafar ibn Abi Talib,Prophet's cousin who spoke before Najashi,Sahaba
+Adam,First Prophet and first human,Prophets
+Noah,"Nuh, the Prophet who built the Ark",Prophets
+Abraham,"Ibrahim, father of Prophets, built the Kaaba",Prophets
+Ishmael,"Ismail, son of Ibrahim, helped build the Kaaba",Prophets
+Isaac,"Ishaq, son of Ibrahim, father of Yaqub",Prophets
+Jacob,"Yaqub, son of Ishaq, also called Israel",Prophets
+Joseph,"Yusuf, sold by his brothers, rose in Egypt",Prophets
+Moses,"Musa, received the Torah, parted the sea",Prophets
+Aaron,"Harun, brother and helper of Musa",Prophets
+David,"Dawud, prophet king given the Zabur",Prophets
+Solomon,"Sulaiman, king who understood birds and ants",Prophets
+Job,"Ayyub, Prophet famed for his patience",Prophets
+Elijah,Prophet called Ilyas in the Quran,Prophets
+Elisha,Prophet called Al-Yasa in the Quran,Prophets
+Zachariah,"Zakariya, father of Prophet Yahya",Prophets
+Yahya,"Son of Zakariya, cousin of Isa",Prophets
+Jesus,"Isa, son of Maryam, the Messiah",Prophets
+Prophet Muhammad (PBUH),"Final Prophet, Seal of the Prophets",Prophets
+Lot,"Lut, the Prophet sent to Sodom",Prophets
+Shuaib,Prophet sent to Madyan,Prophets
+Hud,Prophet sent to the people of Ad,Prophets
+Saleh,"Prophet of the she-camel, sent to Thamud",Prophets
+Idris,Early Prophet raised to a high station,Prophets
+Dhul-Kifl,Patient Prophet named with Ismail and Idris,Prophets
+Yunus,Prophet swallowed by a big fish,Prophets
+Allah,"The One God, Creator of all",Islamic Terms
+Islam,Religion of submission to Allah,Islamic Terms
+Muslim,One who submits to Allah,Islamic Terms
+Quran,Holy Book revealed to the Prophet,Islamic Terms
+Hadith,Recorded sayings of the Prophet,Islamic Terms
+Sunnah,Way and practice of the Prophet,Islamic Terms
+Salah,Five daily prayers,Islamic Terms
+Zakat,Obligatory yearly charity,Islamic Terms
+Sawm,Fasting from dawn until sunset,Islamic Terms
+Hajj,Yearly pilgrimage to Mecca in Dhul Hijjah,Islamic Terms
 Shahada,Declaration of faith,Islamic Terms
-Iman,Faith,Islamic Terms
-Taqwa,God-consciousness,Islamic Terms
-Dua,Supplication,Islamic Terms
-Dhikr,Remembrance,Islamic Terms
-Jannah,Paradise,Islamic Terms
-Jahannam,Hell,Islamic Terms
-Ramadan,Fasting month,Islamic Terms
-Eid,Islamic celebration,Islamic Terms
-Kaaba,Sacred house,Islamic Terms
-Mecca,Holy city,Islamic Terms
-Medina,City of the Prophet,Islamic Terms
-Masjid,Mosque,Islamic Terms
+Iman,"Belief in Allah, angels, books and Messengers",Islamic Terms
+Taqwa,Piety; staying mindful of Allah,Islamic Terms
+Dua,"Supplication, asking Allah",Islamic Terms
+Dhikr,Remembrance of Allah,Islamic Terms
+Jannah,"Eternal garden, reward of the believers",Islamic Terms
+Jahannam,The Fire of punishment in the Hereafter,Islamic Terms
+Ramadan,"Ninth month, the month of fasting",Islamic Terms
+Eid,"Festival ending Ramadan, or of sacrifice",Islamic Terms
+Masjid,"Mosque, place of prayer",Islamic Locations
 Imam,Prayer leader,Islamic Terms
-Wudu,Ablution,Islamic Terms
-Mecca,Holiest city in Islam,Islamic Locations
-Jerusalem,Third holiest site,Islamic Locations
-Kaaba,House of Allah,Islamic Locations
-Masjid al-Haram,Grand Mosque in Mecca,Islamic Locations
-Masjid al-Nabawi,Prophet's Mosque,Islamic Locations
-Al-Aqsa,Farthest Mosque,Islamic Locations
-Dome of the Rock,Islamic shrine,Islamic Locations
-Mount Arafat,Place of standing,Islamic Locations
-Mina,Valley near Mecca,Islamic Locations
-Muzdalifah,Sacred area,Islamic Locations
-Safa,Hill in Mecca,Islamic Locations
-Marwa,Hill in Mecca,Islamic Locations
-Zamzam,Sacred well,Islamic Locations
-Cave Hira,Place of revelation,Islamic Locations
-Cave Thawr,Refuge during migration,Islamic Locations
-Uhud,Mountain near Medina,Islamic Locations
-Badr,Historic battlefield,Islamic Locations
-Quba,First mosque,Islamic Locations
-Jannat al-Baqi,Cemetery in Medina,Islamic Locations
-Mount Uhud,Mountain of martyrs,Islamic Locations
-Hudaybiyyah,Treaty location,Islamic Locations
-Taif,City near Mecca,Islamic Locations
-Tabuk,Northern city,Islamic Locations
-Khaybar,Historic oasis,Islamic Locations
-Yemen,Land of faith,Islamic Locations
-Damascus,Historic Islamic city,Islamic Locations
+Wudu,Ritual washing before prayer,Islamic Terms
+Makkah,Holiest city in Islam,Islamic Locations
+Jerusalem,"Al-Quds, home of Al-Aqsa, first qibla",Islamic Locations
+Kaaba,Cube-shaped House of Allah,Islamic Locations
+Masjid al-Haram,Grand Mosque around the Kaaba,Islamic Locations
+Masjid al-Nabawi,Prophet's Mosque in Medina,Islamic Locations
+Al-Aqsa,"Farthest Mosque, in Jerusalem",Islamic Locations
+Dome of the Rock,Golden shrine in the Al-Aqsa compound,Islamic Locations
+Mount Arafat,Pilgrims stand here on 9 Dhul Hijjah,Islamic Locations
+Mina,Tent city of Hajj near Mecca,Islamic Locations
+Muzdalifah,Hajj stop where pebbles are collected,Islamic Locations
+Safa,Hill where Sa'i begins,Islamic Locations
+Marwa,Hill where Sa'i ends,Islamic Locations
+Zamzam,Sacred well in Mecca,Islamic Locations
+Cave Hira,"Site of the first revelation, Jabal al-Nour",Islamic Locations
+Cave Thawr,Hid here with Abu Bakr during Hijrah,Islamic Locations
+Uhud,Mountain and battle near Medina,Islamic Locations
+Badr,"First great battle, 17 Ramadan 2 AH",Islamic Locations
+Quba,First mosque built in Islam,Islamic Locations
+Jannat al-Baqi,Medina graveyard where many Sahaba rest,Islamic Locations
+Hudaybiyyah,Site of the treaty with Quraysh,Islamic Locations
+Taif,Hill city the Prophet visited to preach,Islamic Locations
+Tabuk,Site of the Prophet's last expedition,Islamic Locations
+Khaybar,"Fortified oasis north of Medina, conquered 7 AH",Islamic Locations
+Yemen,Land praised for faith and wisdom,Islamic Locations
+Damascus,Capital of the Umayyads,Islamic Locations
 Baghdad,Abbasid capital,Islamic Locations
-Cordoba,Islamic Spain,Islamic Locations
-Salahuddin,Liberator of Jerusalem,Muslim Historical Figures
-Ibn Sina,Renowned physician,Muslim Historical Figures
+Cordoba,Capital of Muslim Spain,Islamic Locations
+Salahuddin,Sultan who liberated Jerusalem,Muslim Historical Figures
+Ibn Sina,Author of The Canon of Medicine,Muslim Historical Figures
 Al-Khwarizmi,Father of algebra,Muslim Historical Figures
-Ibn Rushd,Great philosopher,Muslim Historical Figures
-Al-Ghazali,Islamic theologian,Muslim Historical Figures
-Ibn Battuta,Great traveler,Muslim Historical Figures
-Al-Biruni,Polymath scholar,Muslim Historical Figures
-Ibn Khaldun,Historian and sociologist,Muslim Historical Figures
-Harun al-Rashid,Abbasid Caliph,Muslim Historical Figures
-Tariq ibn Ziyad,Conqueror of Spain,Muslim Historical Figures
-Umar ibn Abdul Aziz,Pious Caliph,Muslim Historical Figures
-Imam Bukhari,Hadith compiler,Muslim Historical Figures
-Imam Muslim,Hadith compiler,Muslim Historical Figures
-Imam Abu Hanifa,Jurist and scholar,Muslim Historical Figures
-Imam Malik,Jurist and scholar,Muslim Historical Figures
-Imam Shafi,Jurist and scholar,Muslim Historical Figures
-Imam Ahmad,Jurist and scholar,Muslim Historical Figures
-Al-Farabi,Philosopher,Muslim Historical Figures
-Ibn Taymiyyah,Islamic scholar,Muslim Historical Figures
-Al-Razi,Physician and chemist,Muslim Historical Figures
-Omar Khayyam,Poet and mathematician,Muslim Historical Figures
-Fatima al-Fihri,Founder of university,Muslim Historical Figures
-Nusaybah,Female warrior,Muslim Historical Figures
-Sultan Mehmed,Conqueror of Constantinople,Muslim Historical Figures
+Ibn Rushd,"Cordoba judge, great commentator on Aristotle",Muslim Historical Figures
+Al-Ghazali,"Hujjat al-Islam, author of Ihya Ulum al-Din",Muslim Historical Figures
+Ibn Battuta,Moroccan who travelled from Tangier to China,Muslim Historical Figures
+Al-Biruni,"Measured Earth's radius at Nandana Fort, Jhelum",Muslim Historical Figures
+Ibn Khaldun,Historian who wrote the Muqaddimah,Muslim Historical Figures
+Harun al-Rashid,"Fifth Abbasid caliph, Baghdad at its peak",Muslim Historical Figures
+Tariq ibn Ziyad,Landed in Spain in 711; Gibraltar named after him,Muslim Historical Figures
+Umar ibn Abdul Aziz,"Pious Umayyad caliph, called the fifth rightly guided",Muslim Historical Figures
+Imam Bukhari,Compiled the most authentic hadith collection,Muslim Historical Figures
+Imam Muslim,Bukhari's student who compiled the second Sahih,Muslim Historical Figures
+Imam Abu Hanifa,Jurist whose fiqh most Pakistani Muslims follow,Muslim Historical Figures
+Imam Malik,"Medina jurist, author of the Muwatta",Muslim Historical Figures
+Imam Shafi,Jurist who wrote Al-Risala,Muslim Historical Figures
+Imam Ahmad,Founder of the Hanbali school,Muslim Historical Figures
+Al-Farabi,Philosopher called 'the Second Teacher',Muslim Historical Figures
+Ibn Taymiyyah,"Hanbali scholar of Damascus, died 1328",Muslim Historical Figures
+Al-Razi,Persian physician who described smallpox and measles,Muslim Historical Figures
+Omar Khayyam,Mathematician who reformed the Persian calendar,Muslim Historical Figures
+Fatima al-Fihri,Founded Al-Qarawiyyin in Fez,Muslim Historical Figures
+Nusaybah,Woman who defended the Prophet at Uhud,Muslim Historical Figures
+Sultan Mehmed Fatih,Conqueror of Constantinople,Muslim Historical Figures
+Engineer,Designs and builds machines or structures,Occupations
+Nurse,Cares for patients in a hospital,Occupations
+Shopkeeper,Dukandaar selling goods from behind a counter,Occupations
+Dentist,A doctor for teeth,Occupations
+Sadaqah,Voluntary charity,Islamic Terms
+Tahajjud,Voluntary prayer after waking late at night,Islamic Terms
+Iftar,Meal that breaks the fast at sunset,Islamic Terms
+Sehri,Pre-dawn meal before fasting,Islamic Terms
+Azan,The call to prayer,Islamic Terms
+Tawaf,Circling the Kaaba seven times,Islamic Terms
+Sugarcane Juice,"Sweet ganne ka ras, pressed fresh",Beverages
+Doodh Patti,"Tea leaves boiled in milk only, no water",Beverages
+Markhor,Pakistan's national animal with spiral horns,Animals
+Lizard,Chhipkali that crawls on walls,Animals
+Corn,"Bhutta, roasted on coals by street vendors",Vegetables
+Sweet Potato,"Shakarkandi, roasted and sold in winter",Vegetables
+Hijab,Headscarf worn by Muslim women,Clothing
+Mortar and Pestle,Hamam dasta for pounding garlic and spices,Kitchen Items
+Ginger,"Knobbly root, adrak, in chai and curries",Spices
+Kalonji,Tiny black seeds sprinkled on naan,Spices
+Gwadar,Balochistan's deep-sea port on the Arabian Sea,Pakistani Cities
+Skardu,"Baltistan town, gateway to K2",Pakistani Cities
+Loquat,"Small orange spring fruit with big seeds, lokat",Fruits
+Samosa,Fried pastry triangle stuffed with potato or mince,Traditional Dishes
+Ajwain,"Tiny carom seeds, eaten for digestion, in pakoras",Spices
+Custard Apple,"Bumpy green fruit with creamy white pulp, sharifa",Fruits
+Gol Gappay,Crisp hollow puris filled with tangy imli water,Traditional Dishes
+Shami Kabab,Pan-fried patty of mince and chana daal,Traditional Dishes
+Bun Kabab,Karachi street burger with egg-dipped patty,Traditional Dishes
+Vulture,Gidh; bald-headed bird that eats carcasses,Birds
+Cuckoo,Koel; lays eggs in crows' nests,Birds
+Bulbul,Small garden bird famed in Urdu poetry,Birds
+Camera,Device with a lens for taking photos,Electronics
+Shovel,Belcha; tool for digging soil,Tools
+Madinah,"Prophet's city, home of Masjid an-Nabawi",Islamic Locations
+Tinda,Round green apple gourd sabzi,Vegetables
+Mushroom,Khumbi; umbrella-shaped edible fungus,Vegetables
+Charpai,Woven rope cot on four legs,Furniture
+Abaya,Long loose black cloak worn by women,Clothing
+Khussa,Embroidered pointed-toe Punjabi shoe,Clothing
+Peshawari Chappal,Sturdy leather sandal from Khyber Pakhtunkhwa,Clothing
+Matka,Clay pot that keeps water cool,Kitchen Items
+Mosquito,Machar; biting insect that spreads dengue,Animals
+Leopard,Tendua; spotted big cat of Margalla Hills,Animals
+Crane,Koonj; long-necked bird migrating in winter,Birds
+Carrom,"Board game with striker, queen and pockets",Sports
+Gilli Danda,Strike a flipped wooden peg with a stick,Sports
+Makli Necropolis,"Huge UNESCO graveyard near Thatta, Sindh",Historical Places
+Shah Rukn-e-Alam,Blue-tiled Tughlaq-era tomb of a Multani saint,Historical Places
+Butcher,Qasai; cuts and sells gosht,Occupations
+Postman,Dakia who delivers letters and parcels,Occupations
+Chowkidar,Night guard at the gate,Occupations
+Dhobi,Washes and irons kapray for others,Occupations
+Mochi,Street cobbler who repairs and polishes joota,Occupations
+Doodhwala,Milkman delivering on a bicycle each morning,Occupations
+Cable Car,Gondola ride over the hills at Patriata,Transport
+Chalk,White stick for writing on blackboards,Stationery
+Geometry Box,"Compass, protractor and set squares for maths",Stationery
+Takhti,Wooden writing board coated with gaachni,Stationery
+Eyebrow,Bhaun; arch of hair above the ankh,Body Parts
+Heart,Dil; organ that pumps blood,Body Parts
+Generator,Noisy petrol machine powering homes in loadshedding,Electronics
+UPS,Battery backup that beeps in loadshedding,Electronics
+Washing Machine,Appliance that spins and cleans kapray,Electronics
+Rainbow,Dhanak; seven-colored arc in the sky,Nature
+Waterfall,Abshaar; river plunging over a cliff,Nature
+Desert,Sehra; sandy land like Thar,Nature
+Earthquake,"Zalzala; ground shaking, like Kashmir 2005",Nature
+Fog,Dhund; thick winter mist closing motorways,Nature
+Beard,Daarhi; Sunnah hair on the chin,Body Parts
+Sickle,Daranti; curved blade for cutting wheat,Tools
+Rasgulla,Spongy white cheese ball in syrup,Desserts
+Shahi Tukray,Fried bread slices topped with rabri,Desserts
+Firni,Ground-rice pudding set in clay bowls,Desserts
+Gola Ganda,Crushed ice on a stick with syrup,Desserts
+Nankhatai,Crumbly ghee biscuit from the bakery,Desserts
+Son-in-law,Damad; your daughter's husband,Family Relations
+Daughter-in-law,Bahu; your son's wife,Family Relations
+Trowel,Karni; mason's tool for spreading cement,Tools
+Umrah,"Lesser pilgrimage to Makkah, any time of year",Islamic Terms
+Jummah,Friday congregational prayer with khutbah,Islamic Terms
+Taraweeh,Night prayers in Ramadan after Isha,Islamic Terms
+Laylat al-Qadr,Night better than a thousand months,Islamic Terms
+Itikaf,Masjid seclusion in Ramadan's last ten days,Islamic Terms
+Abu Dharr al-Ghifari,"Ascetic, truthful Companion who died in Rabadhah",Sahaba
+Mus'ab ibn Umair,First envoy to Madinah; martyred at Uhud,Sahaba
+Abu Ayyub al-Ansari,Hosted the Prophet in Madinah; buried in Istanbul,Sahaba
+Masjid al-Qiblatain,Madinah mosque where prayer direction changed,Islamic Locations
+Twins,Jurwan; two siblings born together,Family Relations
+Qurbani,Animal sacrifice on Eid ul-Adha,Islamic Terms
+Fajr,Dawn prayer of two rakat,Islamic Terms
+Miswak,Sunnah twig for cleaning teeth,Islamic Terms
+Muazzin,Calls the Azan from the minaret,Occupations
+Chaiwala,Tea seller at a roadside dhaba,Occupations
+Sabziwala,Vegetable seller with a thela,Occupations
+Geyser,Tank that heats bathroom water using gas,Electronics
+Kulfi,Frozen milk dessert with pista,Desserts
+Allama Iqbal,National poet from Sialkot; Shaheen and Khudi,Muslim Historical Figures
+Muhammad bin Qasim,Young general who conquered Sindh in 712,Muslim Historical Figures
+Lungi,Tehband; cloth wrapped around the waist,Clothing
+Arvi,"Taro root, slimy when cooked",Vegetables
+Stove,Chulha; gas burner for cooking,Kitchen Items
+Thermos,Flask that keeps chai hot,Kitchen Items
+Moodha,Round cane stool,Furniture
+Bat,Chamgadar; flying mammal hanging upside down,Animals
+Hoopoe,Hudhud; crowned bird that brought news to Sulaiman,Birds
+Giraffe,"Tallest animal, very long neck",Animals
+Zebra,Striped African relative of the horse,Animals
+Chess,Shatranj; checkmate the king,Sports
+Tug of War,Two teams pulling a rope,Sports
+Wagah Border,Daily flag-lowering ceremony near Lahore,Historical Places
+Pakistan Monument,Petal-shaped national memorial in Islamabad,Historical Places
+Gardener,Mali who waters plants and trims hedges,Occupations
+Photographer,Takes pictures at shaadis and events,Occupations
+Firefighter,Puts out blazes with a hose,Occupations
+Moustache,Moonchh; hair above the upper lip,Body Parts
+Wrist,Kalai; where you wear a watch,Body Parts
+Eyelash,Palak; tiny hairs on the eyelid edge,Body Parts
+Brain,Dimagh; organ you think with,Body Parts
+Traffic Warden,Issues challans at signals,Occupations
+Hakeem,"Desi healer who checks nabz, gives herbs",Occupations
+Delivery Rider,Brings your Foodpanda order by bike,Occupations
+Coaster,Toyota minibus for baraats and trips,Transport
+Whitener,Correction fluid for pen mistakes,Stationery
+Khaki,Brownish-beige of army uniforms,Colors
+Power Bank,Portable battery to charge your mobile,Electronics
+WiFi,Wireless internet from a router,Electronics
+Solar Panel,Rooftop sheet turning sunlight into bijli,Electronics
+Stabilizer,Protects fridge and AC from voltage swings,Electronics
+Volcano,Mountain that erupts lava and ash,Nature
+Island,Jazeera; land surrounded by sea,Nature
+Glacier,"Huge river of ice, like Siachen",Nature
+Cave,Ghaar; dark hollow inside a mountain,Nature
+Toe,Pair ki ungli; five on each foot,Body Parts
+Wheelbarrow,One-wheeled cart for carrying cement and sand,Tools
+Kehwa,Peshawari green tea with elaichi,Beverages
+Badam Doodh,Warm almond milk for winter,Beverages
+Kunafa,Arab cheese pastry soaked in syrup,Desserts
+Baklava,Layered nutty pastry dripping with syrup,Desserts
+Samdhi,Parent of your child’s spouse,Family Relations
+Great-grandfather,Pardada or Parnana; father of your grandparent,Family Relations
+Sandpaper,Rough sheet for smoothing wood,Tools
+Soldering Iron,Hot pen tool that melts metal onto circuits,Tools
+Wash and Wear,Crease-resistant suiting for men’s shalwar kameez,Fabrics
+Qibla,"Direction Muslims face to pray, towards the Kaaba",Islamic Terms
+Nikah,"Marriage contract with mehr and ""qubool hai""",Islamic Terms
+Aqiqah,Sacrifice and haircut for a newborn on day seven,Islamic Terms
+Hafiz,Someone who knows the whole Quran by heart,Islamic Terms
+Maqam Ibrahim,Footprint stone near the Kaaba,Islamic Locations
+Hateem,Semicircular wall area beside the Kaaba,Islamic Locations
+Asma bint Abi Bakr,"""She of the two belts""; brought food to the cave during the Hijrah",Sahaba
+Hafsa,Umar’s daughter who kept the compiled Quran,Sahaba
+Sumayyah,"First martyr of Islam, mother of Ammar",Sahaba
+Only Child,Iklauta; no brothers or sisters,Family Relations
+Tipu Sultan,Tiger of Mysore who fought the British,Muslim Historical Figures
+Mahmud Ghaznavi,"Sultan famous for 17 raids into India, Somnath",Muslim Historical Figures
+Sir Syed Ahmed Khan,Founded Aligarh college for Muslims,Muslim Historical Figures
+Samarkand,Timur’s Silk Road city in Uzbekistan,Islamic Locations
+Cairo,"Egypt’s capital, home of Al-Azhar",Islamic Locations
+Janaza,Funeral prayer for the deceased,Islamic Terms
+Ihram,Unstitched white sheets for Hajj or Umrah,Islamic Terms
+Prayer Mat,Jaye namaz you pray on,Islamic Terms
+Halwai,Sweet-maker frying jalebi and mithai,Occupations
+Naanbai,Bakes naan in a tandoor,Occupations
+Maghrib,"Sunset prayer of three rakat, at iftar time",Islamic Terms
+Pakora,Besan-fried snack for rainy days and iftar,Traditional Dishes
+Dahi Bhallay,Lentil dumplings soaked in yogurt with imli,Traditional Dishes
+Raddi Wala,Buys old newspapers and bottles by the kilo,Occupations
+Remote,Button gadget for changing TV channels,Electronics
+Mongoose,Neola; small animal famous for fighting snakes,Animals
+Muhammad Ali Jinnah,"Quaid-e-Azam, founder of Pakistan",Muslim Historical Figures
+Liaquat Ali Khan,"First Prime Minister, Shaheed-e-Millat",Muslim Historical Figures
+Istanbul,"Former Constantinople, on the Bosphorus",Islamic Locations
+Gilgit,Northern city on the Karakoram Highway,Pakistani Cities
+Muzaffarabad,"Capital of Azad Kashmir, where rivers meet",Pakistani Cities
+Chiniot,Punjab city famous for carved wooden furniture,Pakistani Cities
+Paratha,"Flaky, ghee-layered flatbread for breakfast",Traditional Dishes
+Qeema,"Spiced minced meat, often with matar",Traditional Dishes
+Khichdi,Soft rice-and-daal dish for sick days,Traditional Dishes
+Chana Chaat,Tangy chickpea salad at iftar,Traditional Dishes
+Star Anise,Badiyan; eight-pointed spice in pulao,Spices
+Chikoo,"Brown, grainy-sweet fruit (sapodilla)",Fruits
+Persimmon,Japani phal; soft orange autumn fruit,Fruits
+Chopping Board,Wooden slab for cutting vegetables on,Kitchen Items
+Tandoor,Clay oven that bakes naan on its walls,Kitchen Items
+Kettle,Electric jug that boils water for chai,Kitchen Items
+Slippers,Casual chappal worn around the house,Clothing
+Pajama,Loose trousers worn for sleeping,Clothing
+Rhinoceros,Gainda; thick-skinned giant with a horn,Animals
+Dolphin,"Clever swimmer that clicks and whistles; the Indus has a blind kind, Bhulan",Animals
+Kangaroo,Australian hopper carrying its baby in a pouch,Animals
+Panda,Chinese bear that munches on bamboo all day,Animals
+Octopus,Eight-armed sea creature that squirts dark ink,Animals
+Butterfly,Colourful winged insect that was once a caterpillar,Animals
+Falcon,"Swift raptor, famous in Gulf hunting traditions",Birds
+Pelican,Large water bird with a huge throat pouch,Birds
+Kiwi,Fuzzy brown fruit with bright green flesh,Fruits
+Avocado,Creamy green fruit with one big seed,Fruits
+Broccoli,Green vegetable that looks like tiny trees,Vegetables
+Lightning,Bijli — bright flash in the sky before thunder,Nature
+Tsunami,Giant sea wave after an undersea earthquake,Nature
+Tornado,Violent spinning funnel of wind,Nature
+Astronaut,Person who travels beyond Earth's atmosphere,Occupations
+Pharmacist,Dawai wala who dispenses medicines at a chemist,Occupations
+Architect,Draws plans for houses and towers,Occupations
+Librarian,Looks after a quiet room full of books,Occupations
+Fisherman,Machhera — earns his living from river and sea catch,Occupations
+Submarine,"Vessel that dives and sails underwater, with a periscope",Transport
+Hot Air Balloon,Huge fabric bag lifting a basket with heated gas,Transport
+Crowbar,Long bent iron lever for prying things open,Tools
+Pickaxe,Miner's pointed tool for breaking hard ground,Tools
+Whisk,Wire kitchen tool for beating eggs,Kitchen Items
+Can Opener,Tool for getting into tinned food,Kitchen Items
+Drone,Small flying camera machine with spinning blades,Electronics
+Charger,Wall plug device that refills a phone's battery,Electronics
+Rowing,Pulling oars to move a boat,Sports
+Weightlifting,Olympic sport of hoisting heavy barbells overhead,Sports
+Scissors,Qainchi — two-bladed tool for cutting cloth and paper,Stationery
+Shark,Apex predator with sharp teeth in the sea,Animals
+Spider,Eight-legged creature spinning silk traps,Animals
+Bee,Insect that makes shahd and lives in a hive,Animals
+Cactus,Prickly desert plant storing water,Nature
+Planet,"Large body circling a star, like Earth",Nature
+Eclipse,Grehan — sun or moon appears blocked; special prayer offered,Nature
+Surgeon,Doctor who operates in a theatre,Occupations
+Referee,Match official who blows the whistle and gives cards,Occupations
+Lifeguard,Watches swimmers and saves them at the beach,Occupations
+Parachute,Fabric canopy that slows a skydiver's fall,Transport
+Spatula,Flat tool for flipping parathas and omelettes,Kitchen Items
+Hiking,"Long walk on mountain trails, like Margalla Hills",Sports
+Sabr,"Patient endurance through hardship, like Prophet Ayyub",Islamic Terms
+Shukr,Thankfulness to Allah for His blessings,Islamic Terms
+Tawakkul,Relying on Allah after doing your best,Islamic Terms
+Sila Rehmi,Maintaining good ties with family relatives,Islamic Terms
+Haya,Modesty and shyness; part of Iman,Islamic Terms
+Riba,"Interest-based gain, forbidden in Islam",Islamic Terms
+Israf,"Extravagance and waste, forbidden even in eating and drinking",Islamic Terms
+Barakah,Divine blessing that makes little go a long way,Islamic Terms
+Amanah,Something entrusted to you that must be returned safely,Islamic Terms
+Qana'at,Contentment with what Allah has given,Islamic Terms
+Tawbah,Sincerely turning back to Allah after sin,Islamic Terms
+Shepherd,Charwaha — grazes sheep and goats; many prophets did this,Occupations
+Calligrapher,Khattat — artist of beautiful Arabic lettering,Occupations
+Beekeeper,Raises honey-making insects in wooden boxes,Occupations
+Joint Family,"Several generations living in one home, common in Pakistan",Family Relations
+Orphan,Child who lost his father; Islam stresses kindness,Family Relations
+Neighbour,Hamsaya — person living next door,Family Relations
+Abdullah ibn Umar,Second Caliph's son who followed the Prophet's footsteps,Sahaba
+Abu Darda,Ansari companion famous for simple living in Damascus,Sahaba
+Umm Salamah,Mother of the Believers who advised at Hudaybiyyah,Sahaba
+Ibn al-Haytham,Father of optics; wrote the Book of Optics,Muslim Historical Figures
+Al-Zahrawi,Andalusian surgeon whose encyclopedia taught Europe surgery,Muslim Historical Figures
+Al-Jazari,Inventor of the elephant water clock and crank-slider,Muslim Historical Figures
+Mimar Sinan,Ottoman chief architect of the Selimiye mosque,Muslim Historical Figures
+Omar Mukhtar,Lion of the Desert who resisted Italian rule in Libya,Muslim Historical Figures
+House of Wisdom,Abbasid centre of learning in Baghdad,Islamic Locations
+Al-Azhar,Historic Cairo mosque and university,Islamic Locations
+Talbina,Barley porridge recommended for the grieving,Traditional Dishes
+Waqf,Charitable endowment given for lasting public benefit,Islamic Terms
+Qard Hasan,Beautiful loan with no interest,Islamic Terms
+Dastarkhwan,Cloth spread on the floor for meals,Kitchen Items
+Ibn al-Nafis,Physician who described pulmonary circulation,Muslim Historical Figures
+Ulugh Beg,Timurid ruler-astronomer of Samarkand,Muslim Historical Figures
+Hippopotamus,Huge African river animal with a wide mouth,Animals
+Cheetah,"Fastest land animal, a spotted big cat",Animals
+Porcupine,Sahi — spiny animal that raises sharp quills,Animals
+Ant,Cheenti — tiny insect that marches in lines,Animals
+Quail,Bater — small game bird sent as food to Bani Israel,Birds
+Ababil,Birds that pelted Abraha's army with pebbles; Surah Fil,Birds
+Raincoat,Barsati — waterproof layer worn in monsoon downpours,Clothing
+Mop,Pocha — wet cloth on a stick for floors,Tools
+Ferry,Boat shuttling people and vehicles across water,Transport
+Wheelchair,Rolling seat for someone who cannot walk,Transport
+Report Card,Sheet of marks parents sign after exams,Stationery
+Globe,Spinning model of the world on a stand,Stationery
+Oasis,Green patch with date palms amid sandy wastes,Nature
+Vacuum Cleaner,Appliance that sucks dust from carpets,Electronics
+Sewing Machine,Tailor's pedal or electric device for stitching clothes,Tools
+Air Cooler,Desi summer relief box with wet pads and fan,Electronics
+Water Motor,Pump that fills the rooftop tank,Electronics
+Tiffin,Stacked steel boxes carrying school lunch,Kitchen Items
+Pindi Chanay,Spicy chickpea curry served with kulcha,Traditional Dishes
+Rabri,Thickened sweetened milk with layers of malai,Desserts
+Halal,"Permissible in Islam, like zabiha meat",Islamic Terms
+Bismillah,Words said before starting any task or meal,Islamic Terms
+Walima,Groom's family feast after the nikah,Islamic Terms
+Guest,Mehman — visitor Islam teaches us to honour,Family Relations
+Elderly,Buzurg — wise senior whose dua we seek,Family Relations
+Pitthu Garam,Street game of toppling stacked stones with a ball,Sports
+Kite Flying,Rooftop pastime with patang and manjha string,Sports
+Hide and Seek,"Chupan Chupai — kids count, then find friends who vanished",Sports
+Scorpion,Bichoo — eight-legged creature with a stinging tail,Animals
+Whale,Largest sea mammal; spouts water from its back,Animals
+Umbrella,Chatri — opens above you against sun or showers,Clothing
+Broom,Jharu — bundle of stiff strands for sweeping,Tools
+Suitcase,Zipped bag carrying clothes for a journey,Transport
+Passport,Green booklet needed to cross borders abroad,Transport
+Razai,Heavy cotton-filled winter cover for cold nights,Furniture
+Bucket,Balti; carries water for bathing and mopping,Kitchen Items
+Homework,Ghar ka kaam — school task done after class,Stationery
+Airport,"Where planes land, like Jinnah International in Karachi",Transport
+Kidney,Gurda; bean-shaped organ that cleans your blood,Body Parts
+Liver,"Kaleji; big organ on the right, makes bile",Body Parts
+Lungs,Phephray; breathe air through these two organs,Body Parts
+Skin,"Jild; body's outer covering, largest organ",Body Parts
+Blood,Khoon; red fluid pumped by the heart,Body Parts
+Monsoon,Barsaati season bringing heavy rain to South Asia in summer,Nature
+Mirage,"Desert illusion of water far ahead, Sarab",Nature
+Fossil,Ancient animal or plant remains preserved in rock,Nature
+Gravity,Force pulling apples down; Newton explained it,Nature
+Chameleon,Lizard that changes its colour to blend in,Animals
+Snow Leopard,Spotted mountain cat of Gilgit-Baltistan's high peaks,Animals
+Microscope,Lab device showing tiny cells up close,Tools
+Telescope,Tube for viewing distant stars and planets,Tools
+Alhambra,"Red palace-fortress of Muslim rulers in Granada, Spain",Historical Places
+Hagia Sophia,"Istanbul's great domed church, a mosque again today",Historical Places
+Taj Mahal,White marble tomb in Agra built by Emperor Shah Jahan,Historical Places
+Mansa Musa,"Mali’s 14th-century king, famed for gold and his Hajj",Muslim Historical Figures
+Al-Kindi,Early Arab philosopher called 'philosopher of the Arabs',Muslim Historical Figures
+Abdul Sattar Edhi,Karachi's beloved humanitarian with free ambulances and shelters,Muslim Historical Figures
+Fatima Jinnah,"Quaid-e-Azam's sister, called Madar-e-Millat",Muslim Historical Figures
+Al-Idrisi,Muslim geographer who drew world map for King Roger of Sicily,Muslim Historical Figures
+Ghibah,Backbiting; speaking ill of someone behind their back,Islamic Terms
+Hasad,Jealousy; wishing another person's blessings would vanish,Islamic Terms
+Ikhlas,Sincerity; doing deeds purely for Allah,Islamic Terms
+Fitrana,Charity paid before Eid prayer after Ramadan,Islamic Terms
+Abu Talha al-Ansari,Madinan archer who gave away his garden Bayruha,Sahaba
+Zaid ibn Thabit,Companion who was chief scribe of Quran compilation,Sahaba
+Archaeologist,Digs up ruins like Mohenjo-daro to study the past,Occupations
+Astronomer,Studies stars and planets through big instruments,Occupations
+Caravan,Line of camels crossing desert on Silk Road,Transport
+Babur,"Founder of the Mughal empire, won at Panipat 1526",Muslim Historical Figures
+Sher Shah Suri,Defeated Humayun and rebuilt the Grand Trunk Road,Muslim Historical Figures
+Zheng He,Chinese Muslim admiral who led giant treasure fleets in 1400s,Muslim Historical Figures
+Echo,Your own voice bouncing back from a mountain or well,Nature
+Sandstorm,"Aandhi in Thar or Balochistan deserts, blowing dust everywhere",Nature
+Magnet,Sticks to iron and has two poles,Tools
+Fingerprint,Unique ridged mark left on glass; used by NADRA and police,Body Parts
+Adl,Justice; giving everyone their due fairly,Islamic Terms
+Lady Health Worker,Woman visiting village homes for vaccines and mother-baby care,Occupations
+Cashier,Takes your payment at the shop counter,Occupations
+Journalist,Reports news for papers and TV channels,Occupations
+Mason,Lays bricks and builds walls (Raj mistri),Occupations
+Midwife,Helps women deliver babies; Dai in villages,Occupations
+Labourer,Works daily wages doing heavy physical jobs,Occupations
+Influencer,"Famous online, promotes products to followers",Occupations
+ATM,Machine that gives cash from your bank card,Electronics
+Blue Mosque,Six-minaret Istanbul landmark with Iznik tiles,Historical Places
+Sheikh Zayed Mosque,Huge white marble masjid in Abu Dhabi,Historical Places
+Inheritance,Wealth passed to heirs after death; Wirasat,Islamic Terms
+Mehr,Gift from groom to bride at nikah,Islamic Terms
+Wasiyyah,Islamic will; limited to one third of estate,Islamic Terms
+Sadaqah Jariyah,"Ongoing charity, like building a well",Islamic Terms
+Debt,Money owed; Quran urges writing it down,Islamic Terms
+Rizq,Provision and sustenance granted by Allah,Islamic Terms
+Eidi,Cash gift elders give children on Eid,Islamic Terms
+Foster Mother,Woman who raises a child not her own,Family Relations
+Widow,Woman whose husband has passed away,Family Relations
+Rishta Aunty,Matchmaking lady who suggests proposals for marriage,Family Relations
+Sarajevo,"Capital of Bosnia, called Europe's Jerusalem",Islamic Locations
+Indonesia,World's most populous Muslim-majority country,Islamic Locations
+Timbuktu,"Mali's desert city, famed medieval centre of Islamic learning",Islamic Locations
+Konya,Turkish city where Rumi is buried,Islamic Locations
+Baibars,Mamluk commander who helped defeat Mongols at Ain Jalut,Muslim Historical Figures
+Imam Nawawi,Scholar who compiled the Forty Hadith,Muslim Historical Figures
+Abdullah ibn Abbas,"Prophet's young cousin, called scholar of the Ummah",Sahaba
+Kohat,Khyber Pakhtunkhwa city famous for its tunnel and cantonment,Pakistani Cities
+Attock,Punjab city where the Indus meets Kabul river,Pakistani Cities
+Sultan Suleiman,"Ottoman ruler called the Magnificent, also the Lawgiver",Muslim Historical Figures
+Property Dealer,Agent who buys and sells plots and houses,Occupations
+Home Tutor,Teacher who gives private lessons at students' houses,Occupations
+Bukhara,"Uzbek city, birthplace of the compiler of Sahih hadith",Islamic Locations
+Swat,"Scenic northern valley, called Switzerland of Pakistan",Pakistani Cities
+Jackal,Gidar; wild scavenger that howls at night,Animals
+Fish,Machli; swims with fins and scales,Animals
+Crab,Kekra; walks sideways with two claws,Animals
+Tent Pegging,Horseback sport of lifting a ground target on a lance,Sports
+Javelin,Long spear thrown in athletics; Arshad Nadeem’s event,Sports
+Bala Hisar Fort,Peshawar’s ancient stronghold above the old city,Historical Places
+Pyramids,Egypt’s giant tombs of the pharaohs,Historical Places
+Potter,Kumhar; shapes clay on a wheel,Occupations
+Blacksmith,Lohar; hammers hot iron into tools,Occupations
+School Bag,Carried on shoulders with books (Bastah),Stationery
+Crayon,Waxy colouring stick used by kids,Stationery
+Palm,Inner part of the hand (Hatheli),Body Parts
+Spine,Backbone down your back (Reerh),Body Parts
+Jaw,Bone you chew with (Jabra),Body Parts
+Ankle,Joint between foot and leg (Takhna),Body Parts
+Qari,Recites the Quran with tajweed,Occupations
+Clerk,Office worker who handles files (Babu),Occupations
+Principal,Head of a school,Occupations
+Motorway,Toll expressway like the M2,Transport
+Jhoomar,Bridal ornament pinned on one side of the head,Jewelry
+Flood,Rising river water covering villages (Sailab),Nature
+Canal,Man-made waterway for irrigation (Nehar),Nature
+Dust,Fine dry grit on furniture (Dhool),Nature
+Extension Board,Multi-socket strip for plugs,Electronics
+Hair Dryer,Blows hot air to dry wet hair,Electronics
+Needle,Thin sharp tool for sewing (Sui),Tools
+Rope,Thick twisted cord for tying (Rassi),Tools
+Malmal,"Soft, thin cotton used for summer dupattas",Fabrics
+Karandi,Warm textured winter suit fabric,Fabrics
+Jaljeera,Sour green mint drink served in summer,Beverages
+Peda,Round milk sweet flavoured with elaichi,Desserts
+Imarti,Orange flower-shaped syrupy sweet like jalebi,Desserts
+Saad ibn Muadh,Ansari leader whose death shook the Throne (Arsh),Sahaba
+Khabbab ibn al-Aratt,Blacksmith companion tortured on hot coals,Sahaba
+Hudhayfah ibn al-Yaman,Keeper of the Prophet's secrets about hypocrites,Sahaba
+Abdullah ibn Rawahah,Poet-companion martyred at Mu'tah,Sahaba
+Amr ibn al-As,General who conquered Egypt,Sahaba
+Ubay ibn Kab,"Ansari companion, best Quran reciter",Sahaba
+Khutbah,Sermon the imam gives on Friday,Islamic Terms
+Hijrah,Migration of the Prophet from Makkah to Madinah,Islamic Terms
+Niyyah,Intention made in the heart before an act,Islamic Terms
+Sajdah,Placing the forehead on the ground in prayer,Islamic Terms
+Tafsir,Commentary explaining the Quran,Islamic Terms
+Tayammum,Cleansing with clean dust when water is unavailable,Islamic Terms
+Karbala,Iraqi city where Imam Hussain was martyred,Islamic Locations
+Muharram,First month of the Hijri calendar,Islamic Terms
+Tasbeeh,String of beads used to count dhikr,Islamic Terms
+Ghusl,Full-body ritual purification bath,Islamic Terms
+Ruku,Bowing with hands on knees in prayer,Islamic Terms
+Zuhr,Midday prayer of four rakat,Islamic Terms
+Bus Conductor,Collects fares and calls out stops (Kiraya),Occupations
+Welder,Joins metal with sparks and a mask,Occupations
+Kachori,Fried stuffed breakfast snack with daal,Traditional Dishes
+Hunza,Scenic Karakoram valley famed for apricots,Pakistani Cities
+Hajar al-Aswad,Pilgrims try to kiss it at the Kaaba's corner during tawaf,Islamic Locations
+Aurangzeb Alamgir,Sixth Mughal emperor who built the Badshahi Mosque,Muslim Historical Figures
+Shah Jahan,Mughal emperor who built the Taj Mahal,Muslim Historical Figures
+Jibreel,Angel who brought revelation to the Prophets,Islamic Terms
+Ludo,Family board game with dice and tokens,Sports
+Fairy Meadows,Green meadow below Nanga Parbat,Nature
+Deosai,High plateau near Skardu with wildflowers,Nature
+Candle,"Wax stick with a wick, lit during power cuts",Tools
+Lantern,Handheld oil lamp with a glass shade (Laltain),Tools
+Stethoscope,Doctor's listening device hung on the neck,Tools
+Helmet,Hard head protection for bike riders,Clothing
+Bridge,Structure that carries a road over a river (Pul),Transport
+Minaret,Tall tower of a mosque from which azan is called,Islamic Locations
+Madrasa,School where students learn Quran and hifz,Islamic Locations
+Khandaq,Defence dug on Salman al-Farsi's advice at Madinah,Islamic Locations
+Soap,Foamy bar used to wash hands,Tools
+Thunder,Loud rumble in the sky after lightning (Garaj),Nature
+Dew,Cold drops on grass in the morning (Shabnam),Nature
+Sunset,Evening sky at Maghrib time,Nature
+Thermometer,Device that measures fever or temperature,Tools
+Hedgehog,Small spiny animal that curls into a ball,Animals
+Imam Tirmidhi,Hadith scholar who compiled the Jami,Muslim Historical Figures
+Chitral,Town near Tirich Mir and the Kalash valleys,Pakistani Cities
+Barzakh,Waiting state between death and Qiyamah,Islamic Terms
+Mihrab,Arched niche showing the direction of prayer,Islamic Terms
+Minbar,Steps in a mosque where the khutbah is given,Islamic Terms
+Ayat ul Kursi,"Verse 255 of Surah Baqarah, recited before sleep",Islamic Terms
+Surah Al-Fatiha,"First chapter of the Quran, recited in every rakat",Islamic Terms
+Dhul Hijjah,Twelfth Hijri month of Hajj and Qurbani,Islamic Terms
+Hilal,New crescent sighted to start a month,Islamic Terms
+Thatta,Sindh town with Makli graveyard and Shah Jahan Mosque,Pakistani Cities
+Neelum Valley,River valley of Kashmir with Arang Kel,Nature
+Roti,Round flatbread cooked on a tawa,Traditional Dishes
+Matchbox,Small box of sticks struck to make a flame (Diyasalai),Tools
+Naan,Oven-baked flatbread from the tandoor,Traditional Dishes
+Kaleji,"Fried liver, an Eid and Qurbani favourite",Traditional Dishes
+Dera Ghazi Khan,Southern Punjab city near Fort Munro hill station,Pakistani Cities
+Mianwali,Punjab city of the Niazis near Chashma,Pakistani Cities
+Nankana Sahib,Birthplace city of Guru Nanak,Pakistani Cities
+Jackfruit,Huge spiky fruit also cooked as sabzi (Kathal),Fruits
+Mosambi,"Green sweet citrus, popular as juice for the sick",Fruits
+Ber,"Small sweet fruit with a stone, also called jujube",Fruits
+Dragon Fruit,Pink cactus fruit with scales (Pitaya),Fruits
+Tori,Ribbed green summer sabzi (ridge gourd),Vegetables
+Gharara,Flared wide-legged bridal outfit,Clothing
+Rehal,Folding wooden stand for reading the Quran,Furniture
+Takht Posh,Low wooden platform for sitting or sleeping,Furniture
+Bunk Bed,"Two beds stacked with a ladder, loved by siblings",Furniture
+Chakla,Round board on which roti dough is rolled,Kitchen Items
+Hot Case,Insulated box that keeps rotis warm,Kitchen Items
+Hyena,Spotted scavenger famous for its laugh (Lakar Baggha),Animals
+Bull,Male of the cow with horns (Saand),Animals
+Seagull,White seaside bird seen at Karachi beach,Birds
+Yak,Shaggy mountain ox of the far north,Animals
+Marbles,Street game of flicking glass balls (Kanchay),Sports
+Mountaineering,Climbing peaks like K2 with ropes,Sports
+Uch Sharif,Ancient Punjab town of shrines and blue-tiled tombs,Historical Places
+Takht-i-Bahi,Buddhist monastery ruins near Mardan,Historical Places
+Waiter,Brings food and bills to restaurant tables,Occupations
+Mufti,Scholar who gives rulings on Islamic questions,Occupations
+Speed Breaker,Raised hump on a road that slows cars,Transport
+Pickup,Open-backed goods vehicle like a Suzuki Bolan,Transport
+Bail Gari,Village cart pulled by oxen,Transport
+Duster,Wipes chalk off the classroom board,Stationery
+Whiteboard,Teacher writes on it with markers,Stationery
+Pencil Case,Zip box for a student's geometry set,Stationery
+Sticky Notes,Yellow peel-off paper reminders,Stationery
+Lavender,"Pale purple shade, also a fragrant flower",Colors
+Knuckle,Finger joint that cracks when you make a fist,Body Parts
+Throat,Where a sore feels when you swallow (Gala),Body Parts
+Hail,Icy stones that fall in a storm (Olay),Nature
+Canyon,Deep gorge carved by a river,Nature
+Bamboo,Tall green hollow-stemmed grass (Baans),Nature
+Coral,Colourful sea formations that make reefs,Nature
+Pebble,Small smooth river stone,Nature
+Plough,Farmer's tool pulled by bulls to turn soil (Hal),Tools
+Light Bulb,Glows in a room when you flick the switch,Electronics
+Plug,Pronged end that goes into a socket,Electronics
+Phulkari,Colourful flower embroidery of Punjab,Fabrics
+Chikankari,White thread embroidery from Lucknow on kurtas,Fabrics
+Goli Soda,Fizzy bottle sealed with a glass marble,Beverages
+Gajar ka Halwa,Winter sweet of grated orange roots cooked in ghee and khoya,Desserts
+Mithai,Box of sweets shared on Eid and weddings,Desserts
+Dulha,Groom wearing a sehra at his shaadi,Family Relations
+Dulhan,Bride with mehndi on her wedding day,Family Relations
+Bhabhi,Your brother's wife,Family Relations
+Ruqayyah,Prophet's daughter who migrated to Abyssinia,Sahaba
+Asr,Afternoon prayer of four rakat,Islamic Terms
+Isha,Night prayer that ends with Witr,Islamic Terms
+Israfil,Angel who will blow the trumpet on Judgement Day,Islamic Terms
+Mikail,Angel in charge of rain and provision,Islamic Terms
+Miraj,Night journey through the heavens when prayers were gifted,Islamic Terms
+Ashura,"Tenth of Muharram, a day of fasting",Islamic Terms
+Sirat,Bridge every soul must cross on Judgement Day,Islamic Terms
+Rumi,Persian poet of the Mathnawi buried in Konya,Muslim Historical Figures
+Dr Abdul Qadeer Khan,"Nuclear scientist of Kahuta, called Mohsin-e-Pakistan",Muslim Historical Figures
+Chaudhry Rahmat Ali,Cambridge student who coined the name Pakistan,Muslim Historical Figures
+Goldsmith,Makes rings and necklaces from precious metal (Sonar),Occupations
+Jamarat,Pillars at Mina where pilgrims throw pebbles,Islamic Locations
+Shawwal,Tenth Hijri month that begins with Eid,Islamic Terms
+Balushahi,Flaky fried sweet dipped in syrup,Desserts
+Fruit Chaat,Iftar bowl of cut apples and bananas with tangy spice,Traditional Dishes
+Sil Batta,Flat stone for grinding chutney and masala,Kitchen Items
+Amla,Sour green gooseberry used in murabba,Fruits
+Pakol,Round woollen cap of Chitral and the north,Clothing
+Dimple,Little hollow in the cheek when you smile (Gaal),Body Parts
+Smog,Thick winter haze of pollution over Lahore,Nature
+Electric Meter,Box that counts units for the bijli bill,Electronics
+Firefly,Insect that glows in the night (Jugnu),Animals
+Jellyfish,Floating see-through sea animal that stings,Animals
+Hourglass,Two bulbs with falling sand that measure time,Tools
+Ihsan,Worshipping as though you see Allah,Islamic Terms
+Zuhd,Keeping the heart free from love of the dunya,Islamic Terms
+Mizan,Scale on which deeds will be weighed,Islamic Terms
+Kaffarah,Expiation for deliberately breaking a Ramadan fast,Islamic Terms
+Gas Cylinder,Heavy refillable tank that fuels the stove,Kitchen Items
+K2,"World's second-highest peak, in the Karakoram",Nature
+Truck Art,Bright flowers and poetry painted on lorries,Transport
+Cockroach,Kitchen pest that scurries away at night,Animals
+Lighthouse,Coastal tower that guides ships with a beam,Historical Places
+Ruqyah,Reciting Quran as a cure against nazar,Islamic Terms
+Hijama,Sunnah cupping therapy done on the back,Islamic Terms
+Surma,Sunnah black eye powder applied with a stick,Islamic Terms
+Iceberg,Giant floating polar mass with only its tip visible,Nature
+Ajwa Dates,"Black sweet fruit of Madinah, a Sunnah favourite",Fruits
+Takbeer,Saying Allahu Akbar with hands raised,Islamic Terms
+Qiyamah,Day of Judgement when Israfil blows the trumpet,Islamic Terms
+Fidya,Feeding a poor person for a missed fast,Islamic Terms
+Tashahhud,Sitting recitation of Attahiyyat in salah,Islamic Terms
+Khubayb ibn Adi,Captive companion who prayed two rakat before martyrdom,Sahaba
+Sawdah bint Zamah,Mother of the Believers who migrated to Abyssinia,Sahaba
+Jacobabad,Sindh city famed as one of the hottest on Earth,Pakistani Cities
+Padlock,"Hangs on shop shutters, opened with a key (Taala)",Tools
+Drought,Long dry spell with no rain that ruins crops,Nature
+Cliff,Steep rocky edge where the ground drops away,Nature
+Dajjal,One-eyed deceiver foretold before the end of time,Islamic Terms
+Munkar Nakir,Two angels who question the dead in the grave,Islamic Terms
+Kawthar,River in Jannah given to the Prophet,Islamic Terms
+Shirk,"Associating partners with Allah, the gravest sin",Islamic Terms
+Tawheed,Belief in the oneness of Allah,Islamic Terms
+Kafan,White cloth a body is wrapped in for burial,Islamic Terms
+Eidgah,Open ground for the two festival prayers,Islamic Locations
+Jhang,Punjab city of the Heer-Ranjha legend on the Chenab,Pakistani Cities
+Mansehra,Hazara town on the Karakoram Highway,Pakistani Cities
+Narowal,Border city near the Kartarpur gurdwara,Pakistani Cities
+Kabuli Pulao,"Afghan rice with raisins, carrots and lamb",Traditional Dishes
+Namkeen Gosht,Peshawari mutton cooked simply with just salt,Traditional Dishes
+Lahori Fish,Crispy besan-coated fried fish of Lahore winters,Traditional Dishes
+Sheermal,Saffron-tinted sweet tandoori bread,Traditional Dishes
+Hing,Pungent resin used in tarka for daal,Spices
+Lettuce,Leafy green salad vegetable,Vegetables
+Spring Onion,"Hara pyaaz, green stalks used as garnish",Vegetables
+Hanger,Holds clothes in the wardrobe,Clothing
+Hammock,Rope bed hung between trees,Furniture
+Saucer,Small plate under a tea cup,Kitchen Items
+Basket,"Tokri, woven carrier for fruit",Kitchen Items
+Snail,"Ghonga, slow with a shell on its back",Animals
+Calf,"Bachra, a baby cow",Animals
+Goose,Large white farm bird that honks,Birds
+Stork,"Laglag, long-legged migrating bird",Birds
+Horse Riding,Ghora sawari with a saddle and reins,Sports
+Software Developer,Writes programs on a laptop all day,Occupations
+Veterinarian,Doctor who treats cows and pets,Occupations
+Shah Jahan Mosque,Mughal mosque in Thatta famed for its echo,Historical Places
+Mahabat Khan Mosque,Mughal mosque in Peshawar near Qissa Khwani,Historical Places
+Flyover,"Pul, raised road over a busy junction",Transport
+Donkey Cart,Gadha gaari carrying heavy loads,Transport
+Stretcher,Carries a patient in an emergency,Transport
+Stamp,Small sticker that pays for posting a letter,Stationery
+Blackboard,Teacher writes on it with chalk,Stationery
+Heel,"Back of the foot, often cracked in winter",Body Parts
+Fist,Closed hand ready to punch,Body Parts
+Golden,"Sunehri, shiny like gold",Colors
+Waist,"Naap for the belt, middle of the body",Body Parts
+Aqeeq,Red stone set in a ring,Jewelry
+Paranda,Tasselled braid ornament for a bride's hair,Jewelry
+Sunrise,Morning sky glowing in the east,Nature
+Comet,Space object with a long glowing tail,Nature
+Monitor,Desktop computer's display,Electronics
+Projector,Beams slides onto a classroom wall,Electronics
+Gamepad,Handheld controller with buttons for video games,Electronics
+Hacksaw,Toothed blade for cutting metal pipes,Tools
+Boski,Shiny cream cloth for men's wedding kameez,Fabrics
+Cambric,Fine light cotton for summer dupattas,Fabrics
+Lab-e-Shireen,Creamy fruit and jelly dessert for shaadi tables,Desserts
+Shakarpara,Crispy diamond-cut fried sweet snack for Eid,Desserts
+Jethani,Wife of your husband's elder brother,Family Relations
+Devrani,Wife of your husband's younger brother,Family Relations
+Muawiya,"First Umayyad caliph, ruled from Damascus",Sahaba
+Abu Sufyan,Quraysh leader who later accepted Islam at the conquest of Makkah,Sahaba
+Abdullah ibn Zubair,"Son of Asma, ruled from Makkah after Yazid",Sahaba
+Buraq,White heavenly steed of the night journey,Islamic Terms
+Iqamah,Second call just before the congregational prayer begins,Islamic Terms
+Tajweed,Rules for reciting the Quran correctly,Islamic Terms
+Ashab al-Kahf,Youths who slept for ages in a cave,Islamic Terms
+Yajooj Majooj,Tribes held behind a wall by Dhul-Qarnayn,Islamic Terms
+Surah Yaseen,"Called the heart of the Quran, chapter 36",Islamic Terms
+Surah Al-Kahf,Chapter recited on Fridays about the cave,Islamic Terms
+Luqman,Wise man who advised his son in the Quran,Muslim Historical Figures
+Zainab bint Jahsh,"Generous Mother of the Believers, cousin of the Prophet",Sahaba
+Sidrat al-Muntaha,Lote tree marking the limit reached on the Miraj,Islamic Locations
+Sweeper,Cleans the streets with a long broom,Occupations
+Jinn,Unseen beings created from smokeless fire,Islamic Terms
+Naat,"Poem praising the Prophet, recited at gatherings",Islamic Terms
+Witr,Odd-numbered prayer offered after Isha,Islamic Terms
+Dawah,Inviting people to Islam with kindness,Islamic Terms
+Najashi,Just king of Abyssinia who sheltered early Muslims,Muslim Historical Figures
+Miqdad ibn al-Aswad,Early Muslim famous as a horse rider at Badr,Sahaba
+Jabir ibn Abdullah,Ansari companion and major narrator of hadith,Sahaba
+Bulleh Shah,Sufi poet of Kasur who wrote Punjabi kafis,Muslim Historical Figures
+Mirza Ghalib,Great Urdu poet of Delhi,Muslim Historical Figures
+Kulcha,Soft tandoor bread eaten with chanay,Traditional Dishes
+Lobia,Black-eyed beans cooked as a salan,Traditional Dishes
+Bakarkhani,Round layered crisp bread eaten with chai,Traditional Dishes
+Yasir ibn Amir,"Early martyr, husband of Sumayyah and father of Ammar",Sahaba
+Kiswah,Black cloth embroidered in gold that covers the Kaaba,Islamic Terms
+Multazam,Wall between the Black Stone and the Kaaba door,Islamic Locations
+Mataf,Marble circle where pilgrims perform tawaf,Islamic Locations
+Sundial,Garden dial that tells time by a shadow,Tools
+Hand Pump,"Nalka, press its handle to draw village water",Tools
+Akbar the Great,Mughal emperor who built Fatehpur Sikri,Muslim Historical Figures
+Chakki,Village stone mill that turns wheat into flour,Kitchen Items
+Pulse,"Nabz, felt at the wrist and counted by doctors",Body Parts
+Ribs,"Pasli, curved bones guarding the chest",Body Parts
+Locust,"Tiddi, swarming insect that devours green crops",Animals
+Alp Arslan,Seljuk sultan who won at Manzikert,Muslim Historical Figures
+Data Darbar,Lahore's famous Sufi shrine with free langar,Historical Places
+Wicket,Three wooden stumps the bowler aims at,Sports
+Cricket Bat,"Balla, flat willow blade for hitting sixes",Sports
+Nile,"Longest river, flows through Egypt to the sea",Nature
+Indus,"Sindhu, Pakistan's mighty river from the mountains",Nature
