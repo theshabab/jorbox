@@ -28,6 +28,13 @@ Production URL: https://jorbox.haseebshah.workers.dev
 
 ## Local development
 
+Large-deck progress is stored separately from the shuffled card IDs, so moving
+between cards does not repeatedly parse and rewrite the entire deck. Existing
+saved progress migrates on deck load. Direct deck links start downloading cards
+alongside the game list and session; the service worker writes sanitized offline
+copies in the background using `waitUntil`, allowing network responses to reach
+the player immediately.
+
 Requires Node.js 22 and npm.
 
 The Miniflare-scoped Undici override pins the patched 7.x HTTP client until Miniflare updates its exact dependency; review or remove this override when upgrading Miniflare.

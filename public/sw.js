@@ -49,14 +49,16 @@ self.addEventListener('fetch', (event) => {
   // Only app pages are the shell. Opening an API address in a tab (for example
   // an administrator report) must never be saved as the home page.
   if (request.mode === 'navigate' && !url.pathname.startsWith('/api/'))
-    event.respondWith(networkFirst(request, SHELL, isPage));
+    event.respondWith(networkFirst(request, SHELL, isPage, undefined, event));
   else if (
     url.pathname.startsWith('/assets/') ||
     url.pathname.startsWith('/icons/')
   )
-    event.respondWith(cacheFirst(request));
+    event.respondWith(cacheFirst(request, event));
   else if (playerData(url))
-    event.respondWith(networkFirst(request, request, isJson, offlineSnapshot));
+    event.respondWith(
+      networkFirst(request, request, isJson, offlineSnapshot, event),
+    );
 });
 
 const isPage = (response) =>
@@ -103,6 +105,7 @@ async function networkFirst(
   key = request,
   accept = () => true,
   snapshot = (response) => response,
+  event,
 ) {
   let response;
   try {
@@ -112,30 +115,40 @@ async function networkFirst(
     if (saved) return saved;
     throw error;
   }
-  try {
-    const cache = await caches.open(CACHE);
-    if (storable(response) && accept(response))
-      await cache.put(key, await snapshot(response.clone(), request));
-    // A deck removed on the server must not reappear on the next offline visit.
-    else if ([404, 410].includes(response.status)) await cache.delete(key);
-  } catch {
-    // Offline support is optional when storage is unavailable or full.
-  }
+  // Clone before returning the response: the page may consume its body while
+  // the sanitized offline snapshot is written in the background.
+  const copy = storable(response) && accept(response) ? response.clone() : null;
+  const update = (async () => {
+    try {
+      const cache = await caches.open(CACHE);
+      if (copy) await cache.put(key, await snapshot(copy, request));
+      // A deck removed on the server must not reappear on the next offline visit.
+      else if ([404, 410].includes(response.status)) await cache.delete(key);
+    } catch {
+      // Offline support is optional when storage is unavailable or full.
+    }
+  })();
+  event.waitUntil(update);
   return response;
 }
 
 // Built assets have content hashes in their names, so a saved copy never goes stale.
-async function cacheFirst(request) {
+async function cacheFirst(request, event) {
   const saved = await savedResponse(request);
   if (saved) return saved;
   const response = await fetch(request);
   if (storable(response)) {
-    try {
-      const cache = await caches.open(CACHE);
-      await cache.put(request, response.clone());
-    } catch {
-      // Deliver the downloaded asset even when the cache is full.
-    }
+    const copy = response.clone();
+    event.waitUntil(
+      (async () => {
+        try {
+          const cache = await caches.open(CACHE);
+          await cache.put(request, copy);
+        } catch {
+          // Deliver the downloaded asset even when the cache is full.
+        }
+      })(),
+    );
   }
   return response;
 }
